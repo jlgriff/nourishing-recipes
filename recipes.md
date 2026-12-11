@@ -126,11 +126,11 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 #### Ingredients
 
-- ½ teaspoon organic sweet paprika
-- ¼ teaspoon organic ground celery seed
-- ¼ teaspoon fine sea salt
-- ¼ teaspoon organic dry mustard powder
-- ⅛ teaspoon organic ground black pepper
-- Small pinch organic cayenne pepper
-- Tiny pinch organic ground bay leaf
-- Tiny pinch organic ground nutmeg or allspice
+- 1½ teaspoons organic sweet paprika
+- ¾ teaspoon organic ground celery seed
+- ¾ teaspoon fine sea salt
+- ¾ teaspoon organic dry mustard powder
+- ⅜ teaspoon organic ground black pepper
+- 3 small pinches organic cayenne pepper
+- 1½ teaspoons organic ground bay leaf
+- 3 tiny pinches organic ground nutmeg or allspice
