@@ -29,8 +29,9 @@ above its first recipe. Let longer recipes flow onto additional pages with
 readable type. Keep headings with the following text, and keep each ingredient
 or instruction item together when it fits. Preserve text as selectable text.
 
-Use US Letter with generous margins, serif titles, legible body type, and a
-muted green accent that also reads well in grayscale. The print stylesheet in
+Use US Letter with generous margins, serif titles, dark teal text accents,
+and light aquamarine panels. Preserve contrast in grayscale. Set ingredient
+groups in two columns when space allows. The print stylesheet in
 build-pdf.sh controls the layout. Keep generated files out of commits.
 
 Run from the repository root with Pandoc and Google Chrome or Chromium installed:

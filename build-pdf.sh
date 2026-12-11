@@ -50,26 +50,75 @@ trap 'exit 143' TERM
 
 cat > "$build_dir/print.css" <<'CSS'
 @page { size: letter; margin: 0.65in 0.75in; }
+:root {
+  --ink: #203638;
+  --teal-dark: #103f43;
+  --teal: #225f63;
+  --aquamarine: #78cdb9;
+  --wash: #e5f6f1;
+  --rule: #a4c9c3;
+}
 body {
   max-width: 7in;
   margin: 2rem auto;
   padding: 0 1rem;
-  color: #232823;
-  font: 11pt/1.35 system-ui, sans-serif;
+  color: var(--ink);
+  font: 11pt/1.38 system-ui, sans-serif;
+  print-color-adjust: exact;
 }
-h1, h3 { font-family: Georgia, serif; color: #253c2e; line-height: 1.12; }
-h1 { font-size: 36pt; margin: 0 0 0.7em; }
-h2 { font-size: 13pt; color: #425d49; margin: 0 0 0.55em; }
-h3 { font-size: 25pt; margin: 0 0 0.35em; }
-h4 { font-size: 13pt; margin: 0.9em 0 0.3em; border-bottom: 1px solid #afaead; }
-h5 { font-size: 11pt; margin: 0.55em 0 0.2em; }
-p { margin: 0 0 0.55em; }
+h1, h3 {
+  font-family: Georgia, serif;
+  color: var(--teal-dark);
+  line-height: 1.08;
+}
+h1 {
+  margin: 0 0 0.62em;
+  padding: 0.9em 0.65em 0.75em;
+  border-top: 0.14in solid var(--teal);
+  border-bottom: 2pt solid var(--aquamarine);
+  background: var(--wash);
+  font-size: 47pt;
+  letter-spacing: -0.025em;
+}
+h2, h4 {
+  color: var(--teal);
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h2 { margin: 0 0 0.65em; }
+h3 { margin: 0 0 0.32em; font-size: 30pt; letter-spacing: -0.015em; }
+h4 { margin: 0.8em 0 0.48em; padding-bottom: 0.32em; border-bottom: 1pt solid var(--rule); }
+h5 { margin: 0.3em 0 0.16em; color: var(--teal-dark); font-size: 10.5pt; }
+p { margin: 0 0 0.58em; }
 ul, ol { margin: 0 0 0.45em; padding-inline-start: 1.4em; }
-li { margin: 0 0 0.12em; }
-#table-of-contents ul ul { margin-top: 0.25em; }
-a { color: #315642; text-underline-offset: 0.15em; }
+li { margin: 0 0 0.16em; }
+li::marker { color: var(--teal); }
+a { color: var(--teal-dark); text-underline-offset: 0.18em; }
+#table-of-contents > ul { list-style: none; padding: 0; }
+#table-of-contents > ul > li {
+  border-top: 1pt solid var(--rule);
+  padding: 0.65em 0.15em;
+}
+#table-of-contents > ul > li > a { font-weight: 700; }
+#table-of-contents ul ul { margin: 0.35em 0 0; }
+section.level3 > p:has(> strong:first-child) {
+  margin: 0.75em 0;
+  padding: 0.55em 0.75em;
+  border-inline-start: 3pt solid var(--teal);
+  background: var(--wash);
+}
+section[id="ingredients"], section[id^="ingredients-"] {
+  columns: 2 2.5in;
+  column-gap: 0.38in;
+  column-rule: 1pt solid var(--rule);
+}
+section[id="ingredients"] > h4, section[id^="ingredients-"] > h4 { column-span: all; }
+section.level5 { break-inside: avoid-column; }
+section[id="instructions"] li, section[id^="instructions-"] li { margin-bottom: 0.35em; }
 @media print {
-  body { max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.27; }
+  body { max-width: none; margin: 0; padding: 0; }
   section.level2 + section.level2,
   section.level3 + section.level3 { break-before: page; }
   h1, h2, h3, h4, h5 { break-after: avoid; }
