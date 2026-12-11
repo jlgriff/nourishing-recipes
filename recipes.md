@@ -62,6 +62,8 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 #### Stage 1: Homemade beef stock
 
+**Note:** The soup in Stage 2 needs additional carrots, celery, onion, and garlic, plus Russet potatoes.
+
 ##### Ingredients
 
 - 2 lbs bone-in oxtails

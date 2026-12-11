@@ -90,6 +90,7 @@ h2, h4 {
 h2 { margin: 0 0 0.65em; }
 h3 { margin: 0 0 0.32em; font-size: 30pt; letter-spacing: -0.015em; }
 h4 { margin: 0.8em 0 0.48em; padding-bottom: 0.32em; border-bottom: 1pt solid var(--rule); }
+section.level4[id^="stage-"] > h4 { font-size: 13pt; }
 h5 { margin: 0.3em 0 0.16em; color: var(--teal-dark); font-size: 10.5pt; }
 p { margin: 0 0 0.58em; }
 ul, ol { margin: 0 0 0.45em; padding-inline-start: 1.4em; }
