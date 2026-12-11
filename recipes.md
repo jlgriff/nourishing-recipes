@@ -4,6 +4,7 @@
 
 - [Main Dishes](#main-dishes)
   - [Homemade Sloppy Joes (No Ketchup)](#homemade-sloppy-joes-no-ketchup)
+  - [Beef Stock & Beef Soup](#beef-stock--beef-soup)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
@@ -54,6 +55,68 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 5. **Simmer:** Cook uncovered over medium-low heat for 20–30 minutes, stirring occasionally, until the sauce thickens and coats the meat.
 6. **Taste and adjust:** Adjust salt, sweetness and acidity as needed.
 7. **Serve:** Spoon onto toasted, buttered burger buns.
+
+### Beef Stock & Beef Soup
+
+**Prep time:** 20 minutes · **Cook time:** 3–4 hours · **Servings:** 6–8
+
+#### Stage 1: Homemade beef stock
+
+##### Ingredients
+
+- 2 lbs bone-in oxtails
+- 2 lbs bone-in short ribs
+- 2 lb beef stew meat
+- 2 carrots, roughly chopped
+- bunch of celery stalks, roughly chopped
+- 1 large onion, quartered
+- 5 garlic cloves
+- 2 bay leaves
+- 1 tsp whole black peppercorns
+- 1 tsp dried thyme
+- 2 tsp salt (or less if using less water)
+- 3–4 quarts water, or enough to just cover the meat and veggies
+
+##### Instructions
+
+1. Trim excessive chunks of fat from the meat and save them for rendering into tallow.
+2. Dry meat thoroughly & lightly salt.
+3. Brown meat in batches in a large stockpot.
+4. Drain excessive rendered fat, leaving the browned bits in the pot.
+5. Add all the remaining ingredients and water.
+6. Bring to a gentle simmer and skim off any foam.
+7. Simmer covered for 3 hours, or until the meat is fork-tender, stirring occasionally.
+8. Remove all the meat and set aside. Strain the stock through a colander and discard the spent vegetables.
+9. Divide the stock into smaller containers, cool promptly, and refrigerate overnight. Refrigerate the meat separately within two hours.
+10. Once cooled, remove the hardened fat from the stock and save it for cooking.
+11. Optional: Reserve a jar or two of stock by passing it through a fine-mesh strainer. Refrigerate for up to 3–4 days or freeze for future recipes.
+
+#### Stage 2: Beef vegetable soup
+
+##### Ingredients
+
+- Remaining homemade beef stock
+- All the cooked beef, removed from the bones
+- 3 carrots, sliced
+- 3 celery stalks, sliced
+- 2 Pounds Russet Potatoes, cut into 2 inch pieces
+- 1 onion, diced
+- 3 garlic cloves, minced
+- 1 Tablespoon Tomato Paste
+- 1½ Tablespoons Worcestershire Sauce
+- ½ tsp dried thyme
+- Tallow for sauteing veggies
+- Salt and black pepper to taste
+- Fresh parsley (optional)
+- (OPTIONAL) Slurry to thicken: 4 Tbsp Flour + 1 Cup Hot stock, whisk until smooth
+
+##### Instructions
+
+1. Heat tallow in your stockpot.
+2. Sauté the onions, carrots, celery and garlic for 5 minutes.
+3. Add the homemade stock, meat, potatoes and seasonings.
+4. Bring to a boil, (add the flour slurry if wanting a thicker soup), gently simmer for 20–30 minutes, until the vegetables are tender.
+5. Adjust salt and seasonings to taste.
 
 ## Spice Blends
 

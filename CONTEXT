@@ -12,7 +12,10 @@ links are easy to maintain.
 Under each recipe title, put the description and then a single line for prep
 time, cook time, and servings when supplied. Use H4 headings for Ingredients,
 Instructions, and optional Notes. Use H5 headings for ingredient groups when
-helpful. List ingredients with bullets and instructions as a numbered list.
+helpful. For recipes with separate stages, use H4 stage headings that start
+with “Stage” and H5 headings for each stage’s Ingredients and Instructions.
+Each stage after the first starts on a fresh page. List ingredients with
+bullets and instructions as a numbered list.
 Preserve the author's quantities, units, temperatures, timing, wording, and
 substitutions. Leave unspecified details open for the author to supply.
 
