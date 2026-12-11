@@ -131,6 +131,11 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 - ¾ teaspoon fine sea salt
 - ¾ teaspoon organic dry mustard powder
 - ⅜ teaspoon organic ground black pepper
-- 3 small pinches organic cayenne pepper
+- 1 small pinch organic cayenne pepper
 - 1½ teaspoons organic ground bay leaf
 - 3 tiny pinches organic ground nutmeg or allspice
+- ½ teaspoon Sucanat
+
+#### Instructions
+
+1. Blend all ingredients together.
