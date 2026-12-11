@@ -128,23 +128,23 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pears.
 
-**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 6 muffins
+**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins
 
 #### Ingredients
 
-- 1¼ cups oat flour
-- ⅔ cup sour cream
-- ¼ cup pure maple syrup or honey
-- ¼ cup melted butter
-- 1 large egg
-- 1 tbsp flax meal
-- 2 tsp baking powder
-- 1 tsp vanilla extract
-- 1½ tsp cinnamon
-- ¼ tsp salt
-- 1 cup finely diced fresh pears
-- ⅛ tsp nutmeg (optional)
-- ¼ cup chopped pecans or walnuts (optional)
+- 2½ cups oat flour
+- 1⅓ cups sour cream
+- ½ cup pure maple syrup or honey
+- ½ cup melted butter
+- 2 large eggs
+- 2 tbsp flax meal
+- 4 tsp baking powder
+- 2 tsp vanilla extract
+- 3 tsp cinnamon
+- ½ tsp salt
+- 2 cups finely diced fresh pears
+- ¼ tsp nutmeg (optional)
+- ½ cup chopped pecans or walnuts (optional)
 
 #### Instructions
 
