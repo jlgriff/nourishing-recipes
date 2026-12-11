@@ -5,6 +5,8 @@
 - [Main Dishes](#main-dishes)
   - [Homemade Sloppy Joes (No Ketchup)](#homemade-sloppy-joes-no-ketchup)
   - [Beef Stock & Beef Soup](#beef-stock--beef-soup)
+- [Baked Goods](#baked-goods)
+  - [Gluten-Free Maple Cinnamon Pear Muffins](#gluten-free-maple-cinnamon-pear-muffins)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
@@ -119,6 +121,42 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 3. Add the homemade stock, meat, potatoes and seasonings.
 4. Bring to a boil, (add the flour slurry if wanting a thicker soup), gently simmer for 20–30 minutes, until the vegetables are tender.
 5. Adjust salt and seasonings to taste.
+
+## Baked Goods
+
+### Gluten-Free Maple Cinnamon Pear Muffins
+
+Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pears.
+
+**Prep time:** 15 minutes · **Bake time:** 23–28 minutes · **Temperature:** 375°F · **Yield:** 6 muffins
+
+#### Ingredients
+
+- 1¼ cups oat flour
+- ⅔ cup sour cream
+- ¼ cup pure maple syrup or honey
+- ¼ cup melted butter
+- 1 large egg
+- 1 tbsp flax meal
+- 2 tsp baking powder
+- 1 tsp vanilla extract
+- 1½ tsp cinnamon
+- ¼ tsp salt
+- 1 cup finely diced fresh pears
+- ⅛ tsp nutmeg (optional)
+- ¼ cup chopped pecans or walnuts (optional)
+
+#### Instructions
+
+1. Preheat oven to 375°F. Grease or line a muffin tin.
+2. Blend your oats into a fine flour, then measure.
+3. Whisk together the sour cream, maple syrup, melted butter, eggs and vanilla.
+4. Stir in the oat flour, flax meal, baking powder, cinnamon, salt and optional nutmeg.
+5. Let the batter rest for 5–10 minutes to absorb moisture.
+6. Fold in the diced pears and optional nuts.
+7. Divide the batter evenly among the muffin cups. Sprinkle a little extra cinnamon on top.
+8. Bake for 23–28 minutes, or until a toothpick comes out without wet batter.
+9. Cool in the pan for 15 minutes before removing.
 
 ## Spice Blends
 
