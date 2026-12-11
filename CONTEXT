@@ -1,0 +1,75 @@
+Clean Recipes
+=============
+
+Editing recipes.md
+------------------
+
+Keep every recipe in recipes.md. Use one H1 for the collection title, an H2
+for the table of contents, an H2 for each category, and an H3 for each recipe.
+Add a category when a recipe needs it. Give recipes distinct titles so their
+links are easy to maintain.
+
+Under each recipe title, put the description and then a single line for prep
+time, cook time, and servings when supplied. Use H4 headings for Ingredients,
+Instructions, and optional Notes. Use H5 headings for ingredient groups when
+helpful. List ingredients with bullets and instructions as a numbered list.
+Preserve the author's quantities, units, temperatures, timing, wording, and
+substitutions. Leave unspecified details open for the author to supply.
+
+Keep the linked table of contents in document order, with one bullet per
+category and an indented bullet per recipe. Use GitHub-generated heading
+anchors. Update links whenever headings change and verify them in the render.
+
+Exporting one PDF
+-----------------
+
+Use the Markdown as the source for the whole book. Put the title and linked
+contents first, then start each recipe on a fresh page. Put the category heading
+above its first recipe. Let longer recipes flow onto additional pages with
+readable type. Keep headings with the following text, and keep each ingredient
+or instruction item together when it fits. Preserve text as selectable text.
+
+Use US Letter with generous margins, serif titles, legible body type, and a
+muted green accent that also reads well in grayscale. Use the print stylesheet
+below as a starting point. Keep generated HTML and CSS outside the repository.
+
+Run from the repository root with Pandoc installed:
+
+    export_dir="$(mktemp -d)"
+    cat > "$export_dir/print.css" <<'CSS'
+    @page { size: letter; margin: 0.65in 0.75in; }
+    body {
+      max-width: 7in;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #232823;
+      font: 11pt/1.35 system-ui, sans-serif;
+    }
+    h1, h3 { font-family: Georgia, serif; color: #253c2e; line-height: 1.12; }
+    h1 { font-size: 36pt; margin: 0 0 0.7em; }
+    h2 { font-size: 13pt; color: #425d49; margin: 0 0 0.55em; }
+    h3 { font-size: 25pt; margin: 0 0 0.35em; }
+    h4 { font-size: 13pt; margin: 0.9em 0 0.3em; border-bottom: 1px solid #afaead; }
+    h5 { font-size: 11pt; margin: 0.55em 0 0.2em; }
+    p { margin: 0 0 0.55em; }
+    ul, ol { margin: 0 0 0.45em; padding-inline-start: 1.4em; }
+    li { margin: 0 0 0.12em; }
+    #table-of-contents ul ul { margin-top: 0.25em; }
+    a { color: #315642; text-underline-offset: 0.15em; }
+    @media print {
+      body { max-width: none; margin: 0; padding: 0; }
+      section.level2 + section.level2,
+      section.level3 + section.level3 { break-before: page; }
+      h1, h2, h3, h4, h5 { break-after: avoid; }
+      li { break-inside: avoid; }
+    }
+    CSS
+    pandoc recipes.md --from=gfm+gfm_auto_identifiers --to=html5 \
+      --standalone --section-divs --metadata pagetitle='Clean Recipes' \
+      --css=print.css --output="$export_dir/clean-recipes.html"
+    open -a 'Google Chrome' "$export_dir/clean-recipes.html"
+
+In Chrome, print the complete document to Save as PDF. Use US Letter, 100% scale,
+and turn off browser headers and footers. Save as clean-recipes.pdf. Open the
+PDF and confirm the TOC links, recipe order, page breaks, fractions, and degree
+symbols. Check each page for clipped content, isolated headings, or blank pages.
