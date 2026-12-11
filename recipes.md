@@ -128,7 +128,7 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pears.
 
-**Prep time:** 15 minutes · **Bake time:** 23–28 minutes · **Temperature:** 375°F · **Yield:** 6 muffins
+**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 6 muffins
 
 #### Ingredients
 
@@ -155,7 +155,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 5. Let the batter rest for 5–10 minutes to absorb moisture.
 6. Fold in the diced pears and optional nuts.
 7. Divide the batter evenly among the muffin cups. Sprinkle a little extra cinnamon on top.
-8. Bake for 23–28 minutes, or until a toothpick comes out without wet batter.
+8. Bake for 15 minutes, or until a toothpick comes out without wet batter.
 9. Cool in the pan for 15 minutes before removing.
 
 ## Spice Blends
