@@ -109,14 +109,21 @@ section.level3 > p:has(> strong:first-child) {
   border-inline-start: 3pt solid var(--teal);
   background: var(--wash);
 }
-section[id="ingredients"], section[id^="ingredients-"] {
-  columns: 2 2.5in;
-  column-gap: 0.38in;
-  column-rule: 1pt solid var(--rule);
-}
-section[id="ingredients"] > h4, section[id^="ingredients-"] > h4 { column-span: all; }
-section.level5 { break-inside: avoid-column; }
 section[id="instructions"] li, section[id^="instructions-"] li { margin-bottom: 0.35em; }
+@media (min-width: 6in) {
+  section.level3:has(> section:is([id="ingredients"], [id^="ingredients-"]) +
+                       section:is([id="instructions"], [id^="instructions-"])) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: 0.32in;
+    align-items: start;
+  }
+  section.level3 > * { grid-column: 1 / -1; }
+  section.level3 > section:is([id="ingredients"], [id^="ingredients-"]) +
+    section:is([id="instructions"], [id^="instructions-"]) { grid-column: 2; }
+  section.level3 > section:is([id="ingredients"], [id^="ingredients-"]):has(+
+    section:is([id="instructions"], [id^="instructions-"])) { grid-column: 1; }
+}
 @media print {
   body { max-width: none; margin: 0; padding: 0; }
   section.level2 + section.level2,

@@ -30,9 +30,11 @@ readable type. Keep headings with the following text, and keep each ingredient
 or instruction item together when it fits. Preserve text as selectable text.
 
 Use US Letter with generous margins, serif titles, dark teal text accents,
-and light aquamarine panels. Preserve contrast in grayscale. Set ingredient
-groups in two columns when space allows. The print stylesheet in
-build-pdf.sh controls the layout. Keep generated files out of commits.
+and light aquamarine panels. Preserve contrast in grayscale. Stack all
+ingredient groups in one column. Place instructions to the right of the
+ingredients when both sections are present and space allows. The print
+stylesheet in build-pdf.sh controls the layout. Keep generated files out of
+commits.
 
 Run from the repository root with Pandoc and Google Chrome or Chromium installed:
 
