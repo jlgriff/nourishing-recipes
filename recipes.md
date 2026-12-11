@@ -1,4 +1,4 @@
-# Clean Recipes
+# Nourishing Recipes
 
 ## Table of Contents
 

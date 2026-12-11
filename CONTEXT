@@ -1,5 +1,5 @@
-Clean Recipes
-=============
+Nourishing Recipes
+==================
 
 Editing recipes.md
 ------------------
@@ -38,7 +38,7 @@ Run from the repository root with Pandoc and Google Chrome or Chromium installed
 
     ./build-pdf.sh
 
-This saves clean-recipes.pdf in the current directory. To choose another output
+This saves nourishing-recipes.pdf in the current directory. To choose another output
 path, pass it as the only argument. If the browser is in a custom location, set
 CHROME_BIN to its executable path. The script renders locally and uses temporary
 files for the HTML, CSS, and browser profile.

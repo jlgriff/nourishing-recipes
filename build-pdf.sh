@@ -7,7 +7,7 @@ if [ "$#" -gt 1 ]; then
 fi
 
 repo_dir=$(CDPATH='' cd "$(dirname "$0")" && pwd)
-output=${1:-clean-recipes.pdf}
+output=${1:-nourishing-recipes.pdf}
 case "$output" in
   /*) ;;
   *) output="$PWD/$output" ;;
@@ -35,7 +35,7 @@ if [ -z "$chrome" ] || ! command -v "$chrome" >/dev/null 2>&1; then
   exit 1
 fi
 
-build_dir=$(mktemp -d /tmp/clean-recipes.XXXXXX)
+build_dir=$(mktemp -d /tmp/nourishing-recipes.XXXXXX)
 chrome_pid=
 cleanup() {
   if [ -n "$chrome_pid" ]; then
@@ -127,7 +127,7 @@ section[id="instructions"] li, section[id^="instructions-"] li { margin-bottom: 
 CSS
 
 pandoc "$repo_dir/recipes.md" --from=gfm+gfm_auto_identifiers --to=html5 \
-  --standalone --section-divs --metadata pagetitle='Clean Recipes' \
+  --standalone --section-divs --metadata pagetitle='Nourishing Recipes' \
   --css=print.css --output="$build_dir/recipes.html"
 
 "$chrome" --headless --disable-background-networking --no-pdf-header-footer \
