@@ -4,6 +4,8 @@
 
 - [Main Dishes](#main-dishes)
   - [Homemade Sloppy Joes (No Ketchup)](#homemade-sloppy-joes-no-ketchup)
+- [Spice Blends](#spice-blends)
+  - [Old Bay Seasoning](#old-bay-seasoning)
 
 ## Main Dishes
 
@@ -52,3 +54,18 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 5. **Simmer:** Cook uncovered over medium-low heat for 20–30 minutes, stirring occasionally, until the sauce thickens and coats the meat.
 6. **Taste and adjust:** Adjust salt, sweetness and acidity as needed.
 7. **Serve:** Spoon onto toasted, buttered burger buns.
+
+## Spice Blends
+
+### Old Bay Seasoning
+
+#### Ingredients
+
+- ½ teaspoon organic sweet paprika
+- ¼ teaspoon organic ground celery seed
+- ¼ teaspoon fine sea salt
+- ¼ teaspoon organic dry mustard powder
+- ⅛ teaspoon organic ground black pepper
+- Small pinch organic cayenne pepper
+- Tiny pinch organic ground bay leaf
+- Tiny pinch organic ground nutmeg or allspice
