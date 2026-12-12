@@ -37,80 +37,179 @@ fi
 
 build_dir=$(mktemp -d /tmp/nourishing-recipes.XXXXXX)
 chrome_pid=
-cleanup() {
+stop_chrome() {
   if [ -n "$chrome_pid" ]; then
     kill -KILL "$chrome_pid" 2>/dev/null || true
     wait "$chrome_pid" 2>/dev/null || true
+    chrome_pid=
   fi
+}
+cleanup() {
+  stop_chrome
   rm -rf "$build_dir"
 }
 trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 
+cp "$repo_dir/artwork/pear.png" "$build_dir/pear.png"
 cat > "$build_dir/print.css" <<'CSS'
-@page { size: letter; margin: 0.65in 0.75in; }
+@page {
+  size: letter;
+  margin: 0.65in 0.7in 0.72in;
+  @bottom-left {
+    content: "Nourishing Recipes";
+    width: 50%;
+    margin-top: 12pt;
+    padding-top: 6pt;
+    border-top: 0.6pt solid #a6bab1;
+    vertical-align: top;
+    color: #355950;
+    font: italic 9pt Georgia, serif;
+  }
+  @bottom-right {
+    content: counter(page);
+    width: 50%;
+    margin-top: 12pt;
+    padding-top: 6pt;
+    border-top: 0.6pt solid #a6bab1;
+    vertical-align: top;
+    color: #355950;
+    font: 9pt Georgia, serif;
+  }
+}
 :root {
-  --ink: #203638;
-  --teal-dark: #103f43;
-  --teal: #225f63;
-  --aquamarine: #78cdb9;
-  --wash: #e5f6f1;
-  --rule: #a4c9c3;
+  --ink: #202f2b;
+  --forest: #174c45;
+  --moss: #52634b;
+  --wash: #eef5f0;
+  --rule: #b8c8bb;
+  --brass: #99733f;
+  --display: Baskerville, "Iowan Old Style", Georgia, serif;
+  --text: "STIX Two Text", Georgia, serif;
+  --sans: "Helvetica Neue", Arial, sans-serif;
 }
 body {
-  max-width: 7in;
+  max-width: 7.1in;
   margin: 2rem auto;
   padding: 0 1rem;
   color: var(--ink);
-  font: 11pt/1.38 system-ui, sans-serif;
+  font: 12pt/1.38 var(--text);
   print-color-adjust: exact;
 }
-h1, h3 {
-  font-family: Georgia, serif;
-  color: var(--teal-dark);
-  line-height: 1.08;
-}
+h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
+h1, h3, h4, h5 { color: var(--forest); }
 h1 {
-  margin: 0 0 0.62em;
-  padding: 0.9em 0.65em 0.75em;
-  border-top: 0.14in solid var(--teal);
-  border-bottom: 2pt solid var(--aquamarine);
-  background: var(--wash);
-  font-size: 47pt;
-  letter-spacing: -0.025em;
+  box-sizing: border-box;
+  min-height: 3.8in;
+  display: flex;
+  align-items: center;
+  padding: 0.2in 40% 0.28in 0.34in;
+  border-block: 1pt solid var(--forest);
+  background: #f3f4e9 url(pear.png) no-repeat right 0.28in center / auto 86%;
+  font: 54pt/0.93 var(--display);
+  letter-spacing: -0.045em;
 }
-h2, h4 {
-  color: var(--teal);
-  font-size: 10pt;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+h2 {
+  margin-bottom: 9pt;
+  color: var(--moss);
+  font: 700 9pt/1.2 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+h3 {
+  margin-bottom: 9pt;
+  font: 36pt/1.02 var(--display);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.level3 > p {
+  margin-bottom: 12pt;
+  font: italic 14pt/1.28 var(--display);
+}
+.level3 > p:has(> strong:first-child) {
+  padding-block: 8pt;
+  margin: 2pt 0 15pt;
+  border-block: 0.6pt solid var(--rule);
+  font: 10pt/1.45 var(--sans);
+}
+.level3 > p > strong { color: var(--forest); }
+section[id^="stage-"] > h4 {
+  margin: 2pt 0 10pt;
+  font: 23pt/1.1 var(--display);
+}
+section[id^="stage-"] > p {
+  margin: 0 0 12pt;
+  padding-left: 9pt;
+  border-left: 2pt solid var(--brass);
+  font: 11pt/1.35 var(--text);
+}
+ul, ol { padding-inline-start: 1.15em; }
+li { margin-bottom: 3pt; }
+li::marker { color: var(--forest); }
+a { color: inherit; }
+#table-of-contents { margin-top: 0.35in; }
+#table-of-contents > h2 {
+  margin-bottom: 13pt;
+  font: italic 23pt/1.2 var(--display);
+  color: var(--forest);
+  letter-spacing: normal;
+  text-transform: none;
+}
+#table-of-contents ul { list-style: none; padding: 0; }
+#table-of-contents > ul > li {
+  display: grid;
+  grid-template-columns: 29% 1fr;
+  align-items: baseline;
+  padding-block: 12pt;
+  margin: 0;
+  border-top: 0.6pt solid var(--rule);
+}
+#table-of-contents > ul > li:last-child { border-bottom: 0.6pt solid var(--rule); }
+#table-of-contents a { text-decoration: none; }
+#table-of-contents a:hover { text-decoration: underline; }
+#table-of-contents > ul > li > a {
+  font: 700 9pt/1.4 var(--sans);
+  color: var(--moss);
+  letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-h2 { margin: 0 0 0.65em; }
-h3 { margin: 0 0 0.32em; font-size: 30pt; letter-spacing: -0.015em; }
-h4 { margin: 0.8em 0 0.48em; padding-bottom: 0.32em; border-bottom: 1pt solid var(--rule); }
-section.level4[id^="stage-"] > h4 { font-size: 13pt; }
-h5 { margin: 0.3em 0 0.16em; color: var(--teal-dark); font-size: 10.5pt; }
-p { margin: 0 0 0.58em; }
-ul, ol { margin: 0 0 0.45em; padding-inline-start: 1.4em; }
-li { margin: 0 0 0.16em; }
-li::marker { color: var(--teal); }
-a { color: var(--teal-dark); text-underline-offset: 0.18em; }
-#table-of-contents > ul { list-style: none; padding: 0; }
-#table-of-contents > ul > li {
-  border-top: 1pt solid var(--rule);
-  padding: 0.65em 0.15em;
+#table-of-contents ul ul li { margin: 0 0 4pt; font: 15pt/1.25 var(--display); }
+#table-of-contents ul ul a {
+  display: block;
+  position: relative;
+  padding-right: 2.5em;
 }
-#table-of-contents > ul > li > a { font-weight: 700; }
-#table-of-contents ul ul { margin: 0.35em 0 0; }
-section.level3 > p:has(> strong:first-child) {
-  margin: 0.75em 0;
-  padding: 0.55em 0.75em;
-  border-inline-start: 3pt solid var(--teal);
+#table-of-contents ul ul a::after {
+  position: absolute;
+  right: 0;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--forest);
+}
+#table-of-contents ul ul li:last-child { margin-bottom: 0; }
+
+section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding: 10pt 12pt 12pt;
+  border-top: 1.4pt solid var(--forest);
   background: var(--wash);
+  font: 11.3pt/1.37 var(--text);
 }
-section[id="instructions"] li, section[id^="instructions-"] li { margin-bottom: 0.35em; }
+section:is([id="instructions"], [id^="instructions-"]) {
+  padding-top: 10pt;
+  border-top: 1.4pt solid var(--forest);
+}
+section:is([id="ingredients"], [id^="ingredients-"], [id="instructions"], [id^="instructions-"]) > :is(h4, h5) {
+  font: italic 18pt/1.05 var(--display);
+  margin: 0 0 9pt;
+}
+section:is([id="ingredients"], [id^="ingredients-"]) > .level5 > h5 { font: 700 10.7pt/1.25 var(--text); margin: 0 0 3pt; }
+section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 { margin-top: 8pt; }
+section:is([id="ingredients"], [id^="ingredients-"]) ul { padding-inline-start: 10pt; }
+section:is([id="ingredients"], [id^="ingredients-"]) li::marker { font-size: 0.78em; }
+ol { padding-inline-start: 1.55em; }
+ol > li { margin-bottom: 6pt; padding-left: 2pt; }
+ol > li::marker { font: 700 10pt var(--sans); }
+li:last-child { margin-bottom: 0; }
 @media (min-width: 6in) {
   section:is(.level3, .level4):has(> section:is([id="ingredients"], [id^="ingredients-"]) +
                        section:is([id="instructions"], [id^="instructions-"])) {
@@ -118,6 +217,9 @@ section[id="instructions"] li, section[id^="instructions-"] li { margin-bottom: 
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     column-gap: 0.32in;
     align-items: start;
+  }
+  section.level3:has(> section:is([id="instructions"], [id^="instructions-"]) > ol > li:only-child) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   }
   section:is(.level3, .level4) > * { grid-column: 1 / -1; }
   section:is(.level3, .level4) > section:is([id="ingredients"], [id^="ingredients-"]) +
@@ -139,31 +241,47 @@ pandoc "$repo_dir/recipes.md" --from=gfm+gfm_auto_identifiers --to=html5 \
   --standalone --section-divs --metadata pagetitle='Nourishing Recipes' \
   --css=print.css --output="$build_dir/recipes.html"
 
-"$chrome" --headless --disable-background-networking --no-pdf-header-footer \
-  --user-data-dir="$build_dir/chrome" \
-  --print-to-pdf="$build_dir/recipes.pdf" "file://$build_dir/recipes.html" \
-  > "$build_dir/chrome.log" 2>&1 &
-chrome_pid=$!
+render_pdf() {
+  rendered_pdf="$build_dir/$1.pdf"
+  "$chrome" --headless --disable-background-networking --no-pdf-header-footer \
+    --user-data-dir="$build_dir/profile-$1" \
+    --print-to-pdf="$rendered_pdf" "file://$build_dir/recipes.html" \
+    > "$build_dir/chrome.log" 2>&1 &
+  chrome_pid=$!
 
-# Chrome can keep running after printing. Wait for the PDF end marker so we
-# can save a complete file even if this isolated browser does not exit.
-rendered_pdf="$build_dir/recipes.pdf"
-seconds=0
-while [ "$seconds" -lt 60 ]; do
-  if [ -s "$rendered_pdf" ] && tail -n 1 "$rendered_pdf" | grep -qx '%%EOF'; then
-    cp "$rendered_pdf" "$output"
-    printf '%s\n' "$output"
-    exit 0
-  fi
-  if ! kill -0 "$chrome_pid" 2>/dev/null; then
-    wait "$chrome_pid" || true
-    chrome_pid=
-    break
-  fi
-  sleep 1
-  seconds=$((seconds + 1))
-done
+  # Chrome can keep running after printing. Wait for a complete file.
+  seconds=0
+  while [ "$seconds" -lt 60 ]; do
+    if [ -s "$rendered_pdf" ] && tail -n 1 "$rendered_pdf" | grep -qx '%%EOF'; then
+      stop_chrome
+      return 0
+    fi
+    if ! kill -0 "$chrome_pid" 2>/dev/null; then
+      break
+    fi
+    sleep 1
+    seconds=$((seconds + 1))
+  done
+  printf 'Chrome could not produce a complete recipe PDF.\n' >&2
+  cat "$build_dir/chrome.log" >&2
+  return 1
+}
 
-printf 'Chrome could not produce a complete recipe PDF.\n' >&2
-cat "$build_dir/chrome.log" >&2
-exit 1
+render_pdf recipes
+
+# Use the PDF's named destinations when Poppler is installed. The page
+# numbers occupy reserved space, so printing them cannot shift the recipes.
+if command -v pdfinfo >/dev/null 2>&1 && pdfinfo -dests "$rendered_pdf" > "$build_dir/destinations"; then
+  awk '
+    $1 ~ /^[0-9]+$/ && $NF ~ /^"[[:alnum:]_-]+"$/ {
+      id = substr($NF, 2, length($NF) - 2)
+      printf "#table-of-contents ul ul a[href=\"#%s\"]::after { content: \"%d\"; }\n", id, $1
+    }
+  ' "$build_dir/destinations" > "$build_dir/page-numbers.css"
+  if [ -s "$build_dir/page-numbers.css" ]; then
+    cat "$build_dir/page-numbers.css" >> "$build_dir/print.css"
+    render_pdf numbered
+  fi
+fi
+cp "$rendered_pdf" "$output"
+printf '%s\n' "$output"
