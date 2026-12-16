@@ -141,7 +141,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 | ½ cup | Melted butter | 1 cup |
 | 2 | Large eggs | 4 |
 | 2 tbsp | Flax meal | 4 tbsp |
-| 4 tsp | Baking powder | 8 tsp |
+| 4 tsp | Baking powder | 2 tbsp + 2 tsp |
 | 2 tsp | Vanilla extract | 4 tsp |
 | 3 tsp | Cinnamon | 6 tsp |
 | ½ tsp | Salt | 1 tsp |
