@@ -8,6 +8,8 @@
 - [Baked Goods](#baked-goods)
   - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
+- [Sauces](#sauces)
+  - [Homemade Maple BBQ Sauce Recipe](#homemade-maple-bbq-sauce-recipe)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
@@ -198,6 +200,33 @@ By Jennifer Hall.
 7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
 8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
+
+## Sauces
+
+### Homemade Maple BBQ Sauce Recipe
+
+#### Ingredients
+
+- 2 cups tomato sauce (or one 14.5 oz can)
+- 1 can (6 oz) of tomato paste
+- ⅓ cup apple cider vinegar (how to make your own)
+- ¼ cup real maple syrup
+- ¼ cup molasses
+- 2 tablespoons worcestershire sauce
+- 1 teaspoon garlic powder
+- 1 teaspoon paprika
+- 1 teaspoon dijon mustard
+- ½ teaspoon onion powder
+- ½ teaspoon salt (I use this one)
+- ½ teaspoon black pepper
+- 1–2 teaspoons liquid smoke (optional, but nice if you’re wanting the smokey flavor)
+- ⅛ teaspoon cayenne pepper (optional– use only if you want a kick)
+
+#### Instructions
+
+1. Combine all ingredients in a medium saucepan, and bring to a simmer over medium heat.
+2. Continue to mix and simmer for 10-15 minutes so all the ingredients can meld together.
+3. Transfer to a jar and store in the refrigerator for up to several weeks. You can also freeze it for longer storage.
 
 ## Spice Blends
 
