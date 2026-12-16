@@ -223,7 +223,7 @@ section.level4:has(> table) {
 section.level4:has(> table) > h4 { margin-bottom: 4pt; }
 section.level4 > table {
   width: 84%;
-  margin-inline: auto;
+  margin-inline: 0;
   border-collapse: collapse;
   table-layout: fixed;
 }
