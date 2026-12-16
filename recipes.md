@@ -165,7 +165,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 
 By Jennifer Hall.
 
-**Prep time:** 10 minutes · **Cook time:** 18 minutes · **Total time:** 28 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits (1×) or 16 large biscuits (2×)
+**Prep time:** 10 minutes · **Cook time:** 13 minutes · **Total time:** 23 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits (1×) or 16 large biscuits (2×)
 
 **Course:** Breakfast, Side Dish · **Cuisine:** American
 
@@ -175,9 +175,8 @@ By Jennifer Hall.
 
 | Ingredient | 1× · 8 biscuits | 2× · 16 biscuits |
 |:---|:---|:---|
-| All-purpose einkorn flour (Jovial brand recommended for this recipe) | 300g (2½ cups) | 600g (5 cups) |
+| All-purpose einkorn flour | 300g (2½ cups) | 600g (5 cups) |
 | Baking powder (aluminum free) | 1 tbsp | 2 tbsp |
-| Granulated sugar | 1½ tsp | 3 tsp |
 | Fine sea salt | ½ tsp | 1 tsp |
 | Baking soda | ½ tsp | 1 tsp |
 | Garlic powder | ¼ tsp | ½ tsp |
@@ -185,18 +184,19 @@ By Jennifer Hall.
 | Very cold salted butter | 84g (6 tbsp) | 168g (12 tbsp) |
 | Shredded cheddar cheese | 90g (1 cup) | 180g (2 cups) |
 | Freshly chopped chives (optional) | 1 tbsp | 2 tbsp |
+| Honey | 1½ tsp | 3 tsp |
 | Cold buttermilk | 230g (just under 1 cup, or 1 cup minus 1 tbsp) | 460g (2 cups minus 2 tbsp) |
 
 #### Instructions
 
 1. **Preheat your oven to 425°F.** Line a baking sheet with parchment paper.
-2. **Mix the dry ingredients:** In a large bowl, whisk together the einkorn flour, sugar, baking powder, baking soda, salt, onion powder, and garlic powder.
+2. **Mix the dry ingredients:** In a large bowl, whisk together the einkorn flour, baking powder, baking soda, salt, onion powder, and garlic powder.
 3. **Cut in the butter:** Cut in butter with hands or pastry cutter until small crumbles about pea size.
 4. **Add cheese and chives:** Mix in shredded cheddar cheese and chives.
-5. **Add buttermilk:** Slowly pour in cold buttermilk until the dough starts to come together, mix until no more dry flour remains, but be careful not to overmix or add too much buttermilk. You want a wet, but firm batter.
+5. **Add buttermilk:** Stir the honey into the cold buttermilk. Slowly pour in the mixture until the dough starts to come together, mix until no more dry flour remains, but be careful not to overmix or add too much buttermilk. You want a wet, but firm batter.
 6. **Spoon onto pan:** Use a spoon to drop the biscuits onto your parchment lined pan, I measure out about 80-90g per biscuit with the first biscuit, then try and match the same size for the rest.
 7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
-8. **Bake:** At 425°F for 15-18 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
+8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
 
 ## Spice Blends
