@@ -161,7 +161,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 
 ### Einkorn Cheddar Drop Biscuits
 
-By Jennifer Hall. These einkorn cheddar drop biscuits are soft, fluffy, and baked until perfectly golden brown, with crisp edges and a tender interior. Unlike traditional biscuits, there’s no folding, laminating, or shaping required—making them ideal for beginners or anyone looking for an easy einkorn biscuit recipe. Simply mix the batter, scoop it onto a baking sheet, and bake.
+By Jennifer Hall.
 
 **Prep time:** 10 minutes · **Cook time:** 18 minutes · **Total time:** 28 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits
 
