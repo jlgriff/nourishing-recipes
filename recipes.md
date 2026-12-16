@@ -129,23 +129,23 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pears.
 
-**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins
+**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins (1×) or 24 muffins (2×)
 
 #### Ingredients
 
-- 2½ cups oat flour
-- 1⅓ cups sour cream
-- ½ cup pure maple syrup or honey
-- ½ cup melted butter
-- 2 large eggs
-- 2 tbsp flax meal
-- 4 tsp baking powder
-- 2 tsp vanilla extract
-- 3 tsp cinnamon
-- ½ tsp salt
-- 2 cups finely diced fresh pears
-- ¼ tsp nutmeg (optional)
-- ½ cup chopped pecans or walnuts (optional)
+- 2½ cups oat flour · 2× 5 cups
+- 1⅓ cups sour cream · 2× 2⅔ cups
+- ½ cup pure maple syrup or honey · 2× 1 cup
+- ½ cup melted butter · 2× 1 cup
+- 2 large eggs · 2× 4 eggs
+- 2 tbsp flax meal · 2× 4 tbsp
+- 4 tsp baking powder · 2× 8 tsp
+- 2 tsp vanilla extract · 2× 4 tsp
+- 3 tsp cinnamon · 2× 6 tsp
+- ½ tsp salt · 2× 1 tsp
+- 2 cups finely diced fresh pears · 2× 4 cups
+- ¼ tsp nutmeg (optional) · 2× ½ tsp
+- ½ cup chopped pecans or walnuts (optional) · 2× 1 cup
 
 #### Instructions
 
@@ -163,7 +163,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 
 By Jennifer Hall.
 
-**Prep time:** 10 minutes · **Cook time:** 18 minutes · **Total time:** 28 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits
+**Prep time:** 10 minutes · **Cook time:** 18 minutes · **Total time:** 28 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits (1×) or 16 large biscuits (2×)
 
 **Course:** Breakfast, Side Dish · **Cuisine:** American
 
@@ -171,17 +171,17 @@ By Jennifer Hall.
 
 #### Ingredients
 
-- 300g (2½ cups) all-purpose einkorn flour (Jovial brand recommended for this recipe)
-- 1 tbsp baking powder (aluminum free)
-- 1½ tsp granulated sugar
-- ½ tsp fine sea salt
-- ½ tsp baking soda
-- ¼ tsp garlic powder
-- ¼ tsp onion powder
-- 84g (6 tbsp) very cold salted butter
-- 90g (1 cup) shredded cheddar cheese
-- 1 tbsp freshly chopped chives (optional)
-- 230g (just under 1 cup) cold buttermilk (230g = 1 cup minus 1 tbsp)
+- 300g (2½ cups) all-purpose einkorn flour (Jovial brand recommended for this recipe) · 2× 600g (5 cups)
+- 1 tbsp baking powder (aluminum free) · 2× 2 tbsp
+- 1½ tsp granulated sugar · 2× 3 tsp
+- ½ tsp fine sea salt · 2× 1 tsp
+- ½ tsp baking soda · 2× 1 tsp
+- ¼ tsp garlic powder · 2× ½ tsp
+- ¼ tsp onion powder · 2× ½ tsp
+- 84g (6 tbsp) very cold salted butter · 2× 168g (12 tbsp)
+- 90g (1 cup) shredded cheddar cheese · 2× 180g (2 cups)
+- 1 tbsp freshly chopped chives (optional) · 2× 2 tbsp
+- 230g (just under 1 cup) cold buttermilk (230g = 1 cup minus 1 tbsp) · 2× 460g (2 cups minus 2 tbsp)
 
 #### Instructions
 
