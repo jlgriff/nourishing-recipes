@@ -215,6 +215,41 @@ section:is([id="ingredients"], [id^="ingredients-"]) > .level5 > h5 { font: 700 
 section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 { margin-top: 8pt; }
 section:is([id="ingredients"], [id^="ingredients-"]) ul { padding-inline-start: 10pt; }
 section:is([id="ingredients"], [id^="ingredients-"]) li::marker { font-size: 0.78em; }
+section.level4:has(> table) {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+section.level4:has(> table) > h4 { margin-bottom: 4pt; }
+section.level4 > table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+section.level4 > table th:first-child,
+section.level4 > table td:first-child { width: 54%; }
+section.level4 > table th,
+section.level4 > table td {
+  padding: 1.5pt 7pt;
+  border-bottom: 0.5pt solid var(--rule);
+  vertical-align: top;
+}
+section.level4 > table th {
+  background: var(--wash);
+  color: var(--forest);
+  font: 700 9pt/1.2 var(--sans);
+  text-align: left;
+}
+section.level4 > table td { font: 10pt/1.22 var(--text); }
+section.level4 > table tr { break-inside: avoid; }
+section.level3:has(> section.level4 > table) > section.level4:has(> ol) {
+  margin-top: 8pt;
+  padding-top: 6pt;
+}
+section.level3:has(> section.level4 > table) > section.level4:has(> ol) li { margin-bottom: 3pt; }
+#einkorn-cheddar-drop-biscuits > section.level4:has(> ol) ol {
+  font: 11pt/1.25 var(--text);
+}
 ol { padding-inline-start: 1.55em; }
 ol > li { margin-bottom: 6pt; padding-left: 2pt; }
 ol > li::marker { font: 700 10pt var(--sans); }
@@ -235,6 +270,8 @@ li:last-child { margin-bottom: 0; }
     section:is([id="instructions"], [id^="instructions-"]) { grid-column: 2; }
   section:is(.level3, .level4) > section:is([id="ingredients"], [id^="ingredients-"]):has(+
     section:is([id="instructions"], [id^="instructions-"])) { grid-column: 1; }
+  #gluten-free-maple-cinnamon-fruit-muffins,
+  #einkorn-cheddar-drop-biscuits { display: block; }
 }
 @media print {
   body { max-width: none; margin: 0; padding: 0; }

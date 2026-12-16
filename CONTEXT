@@ -15,7 +15,8 @@ Instructions, and optional Notes. Use H5 headings for ingredient groups when
 helpful. For recipes with separate stages, use H4 stage headings that start
 with “Stage” and H5 headings for each stage’s Ingredients and Instructions.
 Each stage after the first starts on a fresh page. List ingredients with
-bullets and instructions as a numbered list.
+bullets. Use one ingredient table with 1× and 2× columns when both batch
+sizes are shown. List instructions as a numbered list.
 Preserve the author's quantities, units, temperatures, timing, wording, and
 substitutions. Leave unspecified details open for the author to supply.
 
@@ -35,9 +36,9 @@ or instruction item together when it fits. Preserve text as selectable text.
 Use US Letter with generous margins, serif titles, dark teal text accents,
 and light aquamarine panels. Preserve contrast in grayscale. Stack all
 ingredient groups in one column. Place instructions to the right of the
-ingredients when both sections are present and space allows. The print
-stylesheet in build-pdf.sh controls the layout. Keep generated files out of
-commits.
+ingredients when both sections are present and space allows. Put instructions
+below scaled ingredient tables. The print stylesheet in build-pdf.sh controls
+the layout. Keep generated files out of commits.
 
 Run from the repository root with Pandoc and Google Chrome or Chromium installed:
 

@@ -6,7 +6,7 @@
   - [Homemade Sloppy Joes (No Ketchup)](#homemade-sloppy-joes-no-ketchup)
   - [Beef Stock & Beef Soup](#beef-stock--beef-soup)
 - [Baked Goods](#baked-goods)
-  - [Gluten-Free Maple Cinnamon Pear Muffins](#gluten-free-maple-cinnamon-pear-muffins)
+  - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
@@ -125,27 +125,29 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 ## Baked Goods
 
-### Gluten-Free Maple Cinnamon Pear Muffins
+### Gluten-Free Maple Cinnamon Fruit Muffins
 
-Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pears.
+Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pear or other fruit.
 
-**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins (1×) or 24 muffins (2×)
+**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 6 muffins (1×) or 12 muffins (2×)
 
 #### Ingredients
 
-- 2½ cups oat flour · 2× 5 cups
-- 1⅓ cups sour cream · 2× 2⅔ cups
-- ½ cup pure maple syrup or honey · 2× 1 cup
-- ½ cup melted butter · 2× 1 cup
-- 2 large eggs · 2× 4 eggs
-- 2 tbsp flax meal · 2× 4 tbsp
-- 4 tsp baking powder · 2× 8 tsp
-- 2 tsp vanilla extract · 2× 4 tsp
-- 3 tsp cinnamon · 2× 6 tsp
-- ½ tsp salt · 2× 1 tsp
-- 2 cups finely diced fresh pears · 2× 4 cups
-- ¼ tsp nutmeg (optional) · 2× ½ tsp
-- ½ cup chopped pecans or walnuts (optional) · 2× 1 cup
+| Ingredient | 1× · 6 muffins | 2× · 12 muffins |
+|:---|:---|:---|
+| Oat flour | 1¼ cups | 2½ cups |
+| Sour cream | ⅔ cup | 1⅓ cups |
+| Pure maple syrup or honey | ¼ cup | ½ cup |
+| Melted butter | ¼ cup | ½ cup |
+| Large eggs | 1 | 2 |
+| Flax meal | 1 tbsp | 2 tbsp |
+| Baking powder | 2 tsp | 4 tsp |
+| Vanilla extract | 1 tsp | 2 tsp |
+| Cinnamon | 1½ tsp | 3 tsp |
+| Salt | ¼ tsp | ½ tsp |
+| Finely diced fresh pear or other fruit | 1 cup | 2 cups |
+| Nutmeg (optional) | ⅛ tsp | ¼ tsp |
+| Chopped pecans or walnuts (optional) | ¼ cup | ½ cup |
 
 #### Instructions
 
@@ -154,7 +156,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 3. Whisk together the sour cream, maple syrup, melted butter, eggs and vanilla.
 4. Stir in the oat flour, flax meal, baking powder, cinnamon, salt and optional nutmeg.
 5. Let the batter rest for 5–10 minutes to absorb moisture.
-6. Fold in the diced pears and optional nuts.
+6. Fold in the diced pear or other fruit and optional nuts.
 7. Divide the batter evenly among the muffin cups. Sprinkle a little extra cinnamon on top.
 8. Bake for 15 minutes, or until a toothpick comes out without wet batter.
 9. Cool in the pan for 15 minutes before removing.
@@ -171,17 +173,19 @@ By Jennifer Hall.
 
 #### Ingredients
 
-- 300g (2½ cups) all-purpose einkorn flour (Jovial brand recommended for this recipe) · 2× 600g (5 cups)
-- 1 tbsp baking powder (aluminum free) · 2× 2 tbsp
-- 1½ tsp granulated sugar · 2× 3 tsp
-- ½ tsp fine sea salt · 2× 1 tsp
-- ½ tsp baking soda · 2× 1 tsp
-- ¼ tsp garlic powder · 2× ½ tsp
-- ¼ tsp onion powder · 2× ½ tsp
-- 84g (6 tbsp) very cold salted butter · 2× 168g (12 tbsp)
-- 90g (1 cup) shredded cheddar cheese · 2× 180g (2 cups)
-- 1 tbsp freshly chopped chives (optional) · 2× 2 tbsp
-- 230g (just under 1 cup) cold buttermilk (230g = 1 cup minus 1 tbsp) · 2× 460g (2 cups minus 2 tbsp)
+| Ingredient | 1× · 8 biscuits | 2× · 16 biscuits |
+|:---|:---|:---|
+| All-purpose einkorn flour (Jovial brand recommended for this recipe) | 300g (2½ cups) | 600g (5 cups) |
+| Baking powder (aluminum free) | 1 tbsp | 2 tbsp |
+| Granulated sugar | 1½ tsp | 3 tsp |
+| Fine sea salt | ½ tsp | 1 tsp |
+| Baking soda | ½ tsp | 1 tsp |
+| Garlic powder | ¼ tsp | ½ tsp |
+| Onion powder | ¼ tsp | ½ tsp |
+| Very cold salted butter | 84g (6 tbsp) | 168g (12 tbsp) |
+| Shredded cheddar cheese | 90g (1 cup) | 180g (2 cups) |
+| Freshly chopped chives (optional) | 1 tbsp | 2 tbsp |
+| Cold buttermilk | 230g (just under 1 cup, or 1 cup minus 1 tbsp) | 460g (2 cups minus 2 tbsp) |
 
 #### Instructions
 
