@@ -129,25 +129,25 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pear or other fruit.
 
-**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 6 muffins (1×) or 12 muffins (2×)
+**Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins (1×) or 24 muffins (2×)
 
 #### Ingredients
 
-| Ingredient | 1× · 6 muffins | 2× · 12 muffins |
+| Ingredient | 1× · 12 muffins | 2× · 24 muffins |
 |:---|:---|:---|
-| Oat flour | 1¼ cups | 2½ cups |
-| Sour cream | ⅔ cup | 1⅓ cups |
-| Pure maple syrup or honey | ¼ cup | ½ cup |
-| Melted butter | ¼ cup | ½ cup |
-| Large eggs | 1 | 2 |
-| Flax meal | 1 tbsp | 2 tbsp |
-| Baking powder | 2 tsp | 4 tsp |
-| Vanilla extract | 1 tsp | 2 tsp |
-| Cinnamon | 1½ tsp | 3 tsp |
-| Salt | ¼ tsp | ½ tsp |
-| Finely diced fresh pear or other fruit | 1 cup | 2 cups |
-| Nutmeg (optional) | ⅛ tsp | ¼ tsp |
-| Chopped pecans or walnuts (optional) | ¼ cup | ½ cup |
+| Oat flour | 2½ cups | 5 cups |
+| Sour cream | 1⅓ cups | 2⅔ cups |
+| Pure maple syrup or honey | ½ cup | 1 cup |
+| Melted butter | ½ cup | 1 cup |
+| Large eggs | 2 | 4 |
+| Flax meal | 2 tbsp | 4 tbsp |
+| Baking powder | 4 tsp | 8 tsp |
+| Vanilla extract | 2 tsp | 4 tsp |
+| Cinnamon | 3 tsp | 6 tsp |
+| Salt | ½ tsp | 1 tsp |
+| Finely diced fresh pear or other fruit | 2 cups | 4 cups |
+| Nutmeg (optional) | ¼ tsp | ½ tsp |
+| Chopped pecans or walnuts (optional) | ½ cup | 1 cup |
 
 #### Instructions
 
