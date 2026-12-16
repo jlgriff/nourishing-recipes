@@ -7,6 +7,7 @@
   - [Beef Stock & Beef Soup](#beef-stock--beef-soup)
 - [Baked Goods](#baked-goods)
   - [Gluten-Free Maple Cinnamon Pear Muffins](#gluten-free-maple-cinnamon-pear-muffins)
+  - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
@@ -157,6 +158,42 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 7. Divide the batter evenly among the muffin cups. Sprinkle a little extra cinnamon on top.
 8. Bake for 15 minutes, or until a toothpick comes out without wet batter.
 9. Cool in the pan for 15 minutes before removing.
+
+### Einkorn Cheddar Drop Biscuits
+
+By Jennifer Hall. These einkorn cheddar drop biscuits are soft, fluffy, and baked until perfectly golden brown, with crisp edges and a tender interior. Unlike traditional biscuits, there’s no folding, laminating, or shaping required—making them ideal for beginners or anyone looking for an easy einkorn biscuit recipe. Simply mix the batter, scoop it onto a baking sheet, and bake.
+
+**Prep time:** 10 minutes · **Cook time:** 18 minutes · **Total time:** 28 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits
+
+**Course:** Breakfast, Side Dish · **Cuisine:** American
+
+**Equipment:** 1 bowl · 1 Danish dough hook whisk · 1 large baking sheet
+
+#### Ingredients
+
+- 300g (2½ cups) all-purpose einkorn flour (Jovial brand recommended for this recipe)
+- 1 tbsp baking powder (aluminum free)
+- 1½ tsp granulated sugar
+- ½ tsp fine sea salt
+- ½ tsp baking soda
+- ¼ tsp garlic powder
+- ¼ tsp onion powder
+- 84g (6 tbsp) very cold salted butter
+- 90g (1 cup) shredded cheddar cheese
+- 1 tbsp freshly chopped chives (optional)
+- 230g (just under 1 cup) cold buttermilk (230g = 1 cup minus 1 tbsp)
+
+#### Instructions
+
+1. **Preheat your oven to 425°F.** Line a baking sheet with parchment paper.
+2. **Mix the dry ingredients:** In a large bowl, whisk together the einkorn flour, sugar, baking powder, baking soda, salt, onion powder, and garlic powder.
+3. **Cut in the butter:** Cut in butter with hands or pastry cutter until small crumbles about pea size.
+4. **Add cheese and chives:** Mix in shredded cheddar cheese and chives.
+5. **Add buttermilk:** Slowly pour in cold buttermilk until the dough starts to come together, mix until no more dry flour remains, but be careful not to overmix or add too much buttermilk. You want a wet, but firm batter.
+6. **Spoon onto pan:** Use a spoon to drop the biscuits onto your parchment lined pan, I measure out about 80-90g per biscuit with the first biscuit, then try and match the same size for the rest.
+7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
+8. **Bake:** At 425°F for 15-18 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
+9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
 
 ## Spice Blends
 
