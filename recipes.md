@@ -165,7 +165,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 
 By Jennifer Hall.
 
-**Prep time:** 10 minutes · **Cook time:** 13 minutes · **Total time:** 23 minutes · **Temperature:** 425°F · **Servings:** 8 large biscuits (1×) or 16 large biscuits (2×)
+**Prep time:** 10 minutes · **Cook time:** 13 minutes · **Total time:** 23 minutes · **Temperature:** 425°F · **Servings:** 12 biscuits (1×) or 24 biscuits (2×)
 
 **Course:** Breakfast, Side Dish · **Cuisine:** American
 
@@ -173,7 +173,7 @@ By Jennifer Hall.
 
 #### Ingredients
 
-| 1× · 8 biscuits | Ingredient | 2× · 16 biscuits |
+| 1× · 12 biscuits | Ingredient | 2× · 24 biscuits |
 | :--- | :--- | :--- |
 | 300g (2½ cups) | All-purpose einkorn flour | 600g (5 cups) |
 | 1 tbsp | Baking powder (aluminum free) | 2 tbsp |
