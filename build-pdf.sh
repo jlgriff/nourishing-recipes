@@ -134,6 +134,15 @@ h3 {
   font: 10pt/1.45 var(--sans);
 }
 .level3 > p > strong { color: var(--forest); }
+#einkorn-cheddar-drop-biscuits > h3 { margin-bottom: 4pt; }
+#einkorn-cheddar-drop-biscuits > p { margin-bottom: 5pt; }
+#einkorn-cheddar-drop-biscuits > p:has(> strong:first-child) {
+  padding: 0;
+  border: 0;
+  margin: 0 0 4pt;
+  font: 10pt/1.3 var(--sans);
+}
+#einkorn-cheddar-drop-biscuits > p:last-of-type { margin-bottom: 12pt; }
 section[id^="stage-"] > h4 {
   margin: 2pt 0 10pt;
   font: 23pt/1.1 var(--display);
