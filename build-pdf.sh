@@ -226,10 +226,8 @@ section.level4 > table {
   border-collapse: collapse;
   table-layout: fixed;
 }
-section.level4 > table th:first-child,
-section.level4 > table td:first-child { width: 46%; }
-#einkorn-cheddar-drop-biscuits table th:first-child,
-#einkorn-cheddar-drop-biscuits table td:first-child { width: 36%; }
+section.level4 > table th:nth-child(2),
+section.level4 > table td:nth-child(2) { width: 44%; }
 section.level4 > table th,
 section.level4 > table td {
   padding: 1.5pt 7pt;

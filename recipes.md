@@ -133,21 +133,21 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 
 #### Ingredients
 
-| Ingredient | 1× · 12 muffins | 2× · 24 muffins |
-|:---|:---|:---|
-| Oat flour | 2½ cups | 5 cups |
-| Sour cream | 1⅓ cups | 2⅔ cups |
-| Pure maple syrup or honey | ½ cup | 1 cup |
-| Melted butter | ½ cup | 1 cup |
-| Large eggs | 2 | 4 |
-| Flax meal | 2 tbsp | 4 tbsp |
-| Baking powder | 4 tsp | 8 tsp |
-| Vanilla extract | 2 tsp | 4 tsp |
-| Cinnamon | 3 tsp | 6 tsp |
-| Salt | ½ tsp | 1 tsp |
-| Finely diced fresh pear or other fruit | 2 cups | 4 cups |
-| Nutmeg (optional) | ¼ tsp | ½ tsp |
-| Chopped pecans or walnuts (optional) | ½ cup | 1 cup |
+| 1× · 12 muffins | Ingredient | 2× · 24 muffins |
+| :--- | :--- | :--- |
+| 2½ cups | Oat flour | 5 cups |
+| 1⅓ cups | Sour cream | 2⅔ cups |
+| ½ cup | Pure maple syrup or honey | 1 cup |
+| ½ cup | Melted butter | 1 cup |
+| 2 | Large eggs | 4 |
+| 2 tbsp | Flax meal | 4 tbsp |
+| 4 tsp | Baking powder | 8 tsp |
+| 2 tsp | Vanilla extract | 4 tsp |
+| 3 tsp | Cinnamon | 6 tsp |
+| ½ tsp | Salt | 1 tsp |
+| 2 cups | Finely diced fresh pear or other fruit | 4 cups |
+| ¼ tsp | Nutmeg (optional) | ½ tsp |
+| ½ cup | Chopped pecans or walnuts (optional) | 1 cup |
 
 #### Instructions
 
@@ -173,19 +173,19 @@ By Jennifer Hall.
 
 #### Ingredients
 
-| Ingredient | 1× · 8 biscuits | 2× · 16 biscuits |
-|:---|:---|:---|
-| All-purpose einkorn flour | 300g (2½ cups) | 600g (5 cups) |
-| Baking powder (aluminum free) | 1 tbsp | 2 tbsp |
-| Fine sea salt | ½ tsp | 1 tsp |
-| Baking soda | ½ tsp | 1 tsp |
-| Garlic powder | ¼ tsp | ½ tsp |
-| Onion powder | ¼ tsp | ½ tsp |
-| Very cold salted butter | 84g (6 tbsp) | 168g (12 tbsp) |
-| Shredded cheddar cheese | 90g (1 cup) | 180g (2 cups) |
-| Freshly chopped chives (optional) | 1 tbsp | 2 tbsp |
-| Honey | 1½ tsp | 3 tsp |
-| Cold buttermilk | 230g (just under 1 cup, or 1 cup minus 1 tbsp) | 460g (2 cups minus 2 tbsp) |
+| 1× · 8 biscuits | Ingredient | 2× · 16 biscuits |
+| :--- | :--- | :--- |
+| 300g (2½ cups) | All-purpose einkorn flour | 600g (5 cups) |
+| 1 tbsp | Baking powder (aluminum free) | 2 tbsp |
+| ½ tsp | Fine sea salt | 1 tsp |
+| ½ tsp | Baking soda | 1 tsp |
+| ¼ tsp | Garlic powder | ½ tsp |
+| ¼ tsp | Onion powder | ½ tsp |
+| 84g (6 tbsp) | Very cold salted butter | 168g (12 tbsp) |
+| 90g (1 cup) | Shredded cheddar cheese | 180g (2 cups) |
+| 1 tbsp | Freshly chopped chives (optional) | 2 tbsp |
+| 1½ tsp | Honey | 3 tsp |
+| 230g (just under 1 cup, or 1 cup minus 1 tbsp) | Cold buttermilk | 460g (2 cups minus 2 tbsp) |
 
 #### Instructions
 
