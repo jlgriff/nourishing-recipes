@@ -227,7 +227,7 @@ section.level4 > table {
   table-layout: fixed;
 }
 section.level4 > table th:first-child,
-section.level4 > table td:first-child { width: 54%; }
+section.level4 > table td:first-child { width: 46%; }
 section.level4 > table th,
 section.level4 > table td {
   padding: 1.5pt 7pt;
