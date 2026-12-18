@@ -8,6 +8,8 @@
 - [Baked Goods](#baked-goods)
   - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
+- [Frostings](#frostings)
+  - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Sauces](#sauces)
   - [Homemade Maple BBQ Sauce Recipe](#homemade-maple-bbq-sauce-recipe)
 - [Spice Blends](#spice-blends)
@@ -200,6 +202,43 @@ By Jennifer Hall.
 7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
 8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
+
+## Frostings
+
+### Vanilla Einkorn Ermine Frosting
+
+Light, silky and less sweet than traditional buttercream. No powdered sugar or eggs required.
+
+**Total time:** 60 minutes · **Yield:** Approximately 2½ cups
+
+#### Ingredients
+
+- ¼ cup (30 g) all-purpose einkorn flour
+- ¾ cup (150 g) granulated sugar
+- 1 cup whole milk
+- ¾ cup (170 g) unsalted butter, softened
+- 2 teaspoons vanilla extract
+- ⅛ teaspoon fine sea salt
+
+#### Instructions
+
+1. Whisk the einkorn flour, sugar and salt together in a saucepan.
+2. Gradually whisk in the milk until smooth.
+3. Cook over medium-low heat, stirring continuously, until the mixture bubbles and resembles thick pudding. Continue cooking for another minute.
+4. Transfer to a bowl and press plastic wrap directly against the surface. Allow to cool completely to room temperature.
+5. Beat the softened butter for 4–5 minutes until pale and fluffy.
+6. Add the cooled flour mixture one tablespoon at a time, beating well between additions.
+7. Add vanilla and whip for another 3–5 minutes until smooth and airy.
+
+#### Notes
+
+**Tips for using einkorn**
+
+- All-purpose einkorn: Preferred for a smooth, delicate frosting.
+- Freshly milled whole-grain einkorn: Sift out the coarse bran for a finer texture.
+- Runny frosting: Refrigerate for 15 minutes, then whip again.
+- Curdled frosting: Gently warm the mixing bowl and continue whipping.
+- Storage: Refrigerate in an airtight container and bring to room temperature before rewhipping.
 
 ## Sauces
 
