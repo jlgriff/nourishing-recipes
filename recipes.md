@@ -8,6 +8,7 @@
 - [Baked Goods](#baked-goods)
   - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
+  - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Sauces](#sauces)
@@ -202,6 +203,36 @@ By Jennifer Hall.
 7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
 8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
+
+### Vanilla Einkorn Cake
+
+**Bake time:** 40–45 minutes · **Temperature:** 350°F
+
+#### Ingredients
+
+- 4 cups all-purpose einkorn flour (480g)
+- 2 sticks butter, room temperature
+- 2 cups sugar
+- 4 eggs
+- 2½ tsp baking powder
+- ½ tsp baking soda
+- 1 tsp salt
+- 2 tsp vanilla extract
+- 1 cup milk (I use raw)
+- 3 egg whites, whipped to stiff peaks
+
+#### Instructions
+
+1. Preheat oven to 350 degrees.
+2. Butter two tall, straight-sided cake pans. I used 8 inch pans, but you could use 9 inch or even a square or rectangular pan… just make sure it has high sides!
+3. Once your pans are buttered, dust with flour. Be sure to remove the excess flour!
+4. In your mixer, cream the butter and sugar until light and fluffy. I creamed the butter alone until very smooth before adding the sugar, then beat on med-high for another 5 minutes.
+5. Add in the eggs, one at a time, mixing well until each is incorporated.
+6. Add the vanilla extract to the milk.
+7. Alternating between the dry ingredients and the wet ones, add to the butter and sugar. Mix until combined after each addition. Beginning and ending with the dry mix works best!
+8. Using a spatula (not your mixer), gently fold in the egg whites. Stop when the egg whites are combined, but not completely incorporated.
+9. Pour the batter evenly into your pans. Bang the cake firmly on the counter (keep pan flat) to make sure there are no air pockets.
+10. Bake for 40 to 45 minutes or until a toothpick cake comes out clean.
 
 ## Frostings
 
