@@ -101,7 +101,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 3.8in;
+  min-height: 2.8in;
   display: flex;
   align-items: center;
   padding: 0.2in 40% 0.28in 0.34in;
@@ -157,9 +157,9 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.35in; }
+#table-of-contents { margin-top: 0.25in; }
 #table-of-contents > h2 {
-  margin-bottom: 13pt;
+  margin-bottom: 9pt;
   font: italic 23pt/1.2 var(--display);
   color: var(--forest);
   letter-spacing: normal;
@@ -170,7 +170,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: 29% 1fr;
   align-items: baseline;
-  padding-block: 12pt;
+  padding-block: 6pt;
   margin: 0;
   border-top: 0.6pt solid var(--rule);
 }
@@ -196,6 +196,27 @@ a { color: inherit; }
   color: var(--forest);
 }
 #table-of-contents ul ul li:last-child { margin-bottom: 0; }
+#table-of-contents > p {
+  margin: 11pt 0 5pt;
+  color: var(--forest);
+  font: 700 9pt/1.2 var(--sans);
+  letter-spacing: 0.04em;
+}
+#table-of-contents > table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+#table-of-contents > table th,
+#table-of-contents > table td {
+  padding: 2.5pt 0;
+  border-top: 0.5pt solid var(--rule);
+  text-align: left;
+  font: 9.5pt/1.2 var(--sans);
+}
+#table-of-contents > table th { color: var(--forest); font-weight: 700; }
+#table-of-contents > table th + th,
+#table-of-contents > table td + td { padding-left: 12pt; }
 
 section:is([id="ingredients"], [id^="ingredients-"]) {
   padding: 10pt 12pt 12pt;

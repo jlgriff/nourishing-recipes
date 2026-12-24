@@ -18,6 +18,17 @@
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
+**Quick kitchen conversions · U.S. measures; metric values rounded**
+
+| Butter | Spoons and cups |
+| :--- | :--- |
+| 1 tbsp ≈ 14 g | 1 tsp ≈ 5 mL |
+| ¼ cup = ½ stick = 4 tbsp ≈ 57 g | 1 tbsp = 3 tsp ≈ 15 mL |
+| ⅓ cup = ⅔ stick = 5 tbsp + 1 tsp ≈ 76 g | ¼ cup = 4 tbsp ≈ 60 mL |
+| ½ cup = 1 stick = 8 tbsp ≈ 113 g | ⅓ cup = 5 tbsp + 1 tsp ≈ 80 mL |
+| ¾ cup = 1½ sticks = 12 tbsp ≈ 170 g | ½ cup = 8 tbsp ≈ 120 mL |
+| 1 cup = 2 sticks = 16 tbsp ≈ 227 g | 1 cup = 16 tbsp = 8 fl oz ≈ 240 mL |
+
 ## Main Dishes
 
 ### Homemade Sloppy Joes (No Ketchup)
