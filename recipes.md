@@ -9,7 +9,7 @@
   - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
   - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
-  - [Slow-Fermented Gooey Einkorn Cinnamon Rolls](#slow-fermented-gooey-einkorn-cinnamon-rolls)
+  - [Gooey Einkorn Cinnamon Rolls](#gooey-einkorn-cinnamon-rolls)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Sauces](#sauces)
@@ -235,7 +235,7 @@ By Jennifer Hall.
 9. Pour the batter evenly into your pans. Bang the cake firmly on the counter (keep pan flat) to make sure there are no air pockets.
 10. Bake for 40 to 45 minutes or until a toothpick cake comes out clean.
 
-### Slow-Fermented Gooey Einkorn Cinnamon Rolls
+### Gooey Einkorn Cinnamon Rolls
 
 Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked on Christmas Eve, gently reheated with heavy cream on Christmas morning, and finished with a generous, pourable vanilla cream cheese frosting. Sweet and decadent without being overly sugary or tart.
 

@@ -213,10 +213,10 @@ section:is([id="ingredients"], [id^="ingredients-"], [id="instructions"], [id^="
 }
 section:is([id="ingredients"], [id^="ingredients-"]) > .level5 > h5 { font: 700 10.7pt/1.25 var(--text); margin: 0 0 3pt; }
 section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 { margin-top: 8pt; }
-#slow-fermented-gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
+#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
   break-inside: avoid;
 }
-#slow-fermented-gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) {
+#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) {
   font: 11.3pt/1.32 var(--text);
 }
 section:is([id="ingredients"], [id^="ingredients-"]) ul { padding-inline-start: 10pt; }
