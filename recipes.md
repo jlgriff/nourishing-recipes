@@ -10,7 +10,7 @@
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
   - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
   - [Gooey Einkorn Cinnamon Rolls](#gooey-einkorn-cinnamon-rolls)
-  - [Maple Gingerbread Men](#maple-gingerbread-men)
+  - [Einkorn Gingerbread Cookies](#einkorn-gingerbread-cookies)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Sauces](#sauces)
@@ -426,9 +426,9 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     Serve immediately.
 
-### Maple Gingerbread Men
+### Einkorn Gingerbread Cookies
 
-Ginger and maple pair beautifully together in this easy recipe for Maple Gingerbread Men. This version also includes both fresh ginger and powdered ginger which amplifies the pronounced aromatic flavor of these cookies. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
+Ginger and maple pair beautifully together in this easy recipe for Einkorn Gingerbread Cookies. This version also includes both fresh ginger and powdered ginger which amplifies the pronounced aromatic flavor of these cookies. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
 
 **Prep time:** 20 minutes · **Cook time:** 10 minutes · **Total time:** 1 hour 30 minutes
 
