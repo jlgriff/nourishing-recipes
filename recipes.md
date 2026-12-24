@@ -257,7 +257,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 ##### Buttery panela cinnamon filling
 
-- ½ cup (100 g) finely ground panela
+- ⅔ cup (130 g) finely ground panela
 - 7 tbsp (99 g) unsalted butter, very soft
 - 1 tbsp ground cinnamon
 - 1 tbsp all-purpose einkorn flour
@@ -274,7 +274,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 - 2 oz (57 g) full-fat cream cheese, softened
 - 5 tbsp (71 g) unsalted butter, softened
-- 1 cup (120 g) powdered sugar, plus up to ¼ cup to taste
+- 1 cup (120 g) powdered sugar, increasing to 1¼ cups if desired
 - 5–6 tbsp heavy whipping cream, added gradually
 - 2 tsp vanilla extract
 - Generous pinch fine sea salt
@@ -327,7 +327,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 5. **Prepare the cinnamon filling.** Combine:
 
     - 7 tbsp very soft butter
-    - ½ cup finely ground panela
+    - ⅔ cup finely ground panela
     - 1 tbsp cinnamon
     - 1 tbsp einkorn flour
     - 1 tsp vanilla
