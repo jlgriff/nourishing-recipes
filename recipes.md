@@ -9,6 +9,7 @@
   - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
   - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
   - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
+  - [Slow-Fermented Gooey Einkorn Cinnamon Rolls](#slow-fermented-gooey-einkorn-cinnamon-rolls)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Sauces](#sauces)
@@ -233,6 +234,221 @@ By Jennifer Hall.
 8. Using a spatula (not your mixer), gently fold in the egg whites. Stop when the egg whites are combined, but not completely incorporated.
 9. Pour the batter evenly into your pans. Bang the cake firmly on the counter (keep pan flat) to make sure there are no air pockets.
 10. Bake for 40 to 45 minutes or until a toothpick cake comes out clean.
+
+### Slow-Fermented Gooey Einkorn Cinnamon Rolls
+
+Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked on Christmas Eve, gently reheated with heavy cream on Christmas morning, and finished with a generous, pourable vanilla cream cheese frosting. Sweet and decadent without being overly sugary or tart.
+
+**Yield:** 12 large rolls · **Cold fermentation:** Approximately 8 hours · **Baking temperature:** 375°F · **Estimated baking time:** 18–26 minutes · **Baking pan:** 9 × 13-inch metal pan · **Reheating:** 325°F for 10–15 minutes
+
+#### Ingredients
+
+##### Orange juice and panela dough
+
+- 5 cups (600 g) all-purpose einkorn flour
+- 1½ tsp (approximately 4.5 g) instant yeast
+- 1 cup (245 g) 100% orange juice, room temperature
+- 2 large eggs, room temperature
+- ¼ cup (50 g) finely ground panela
+- 6 tbsp (85 g) unsalted butter, melted and cooled
+- 1 tsp fine sea salt
+- 1½ tsp vanilla extract
+- 1–3 tbsp additional orange juice, as needed
+
+##### Buttery panela cinnamon filling
+
+- ½ cup (100 g) finely ground panela
+- 7 tbsp (99 g) unsalted butter, very soft
+- 1 tbsp ground cinnamon
+- 1 tbsp all-purpose einkorn flour
+- 1 tsp vanilla extract
+- ⅛ tsp fine sea salt
+
+##### Cream treatment for Christmas morning
+
+- ¼ cup (60 ml) heavy whipping cream
+- 1 tbsp melted unsalted butter (optional)
+- ½ tsp vanilla extract (optional)
+
+##### Generous, pourable vanilla cream cheese frosting
+
+- 2 oz (57 g) full-fat cream cheese, softened
+- 5 tbsp (71 g) unsalted butter, softened
+- 1 cup (120 g) powdered sugar, plus up to ¼ cup to taste
+- 5–6 tbsp heavy whipping cream, added gradually
+- 2 tsp vanilla extract
+- Generous pinch fine sea salt
+
+#### Stage 1: Christmas Eve morning
+
+##### Instructions
+
+1. **Prepare the ingredients.** Approximately 30 minutes before mixing:
+
+    - Bring the eggs and orange juice to room temperature.
+    - Melt the butter and allow it to cool until lukewarm.
+    - Grind the panela finely.
+    - Weigh the einkorn flour and measure the remaining ingredients.
+
+    There is no need to activate the instant yeast or warm the orange juice.
+
+2. **Mix the dough.** In a large mixing bowl, whisk together the einkorn flour, instant yeast and salt.
+
+    In a separate bowl, whisk together the orange juice, eggs, panela and vanilla extract until the eggs are incorporated and the panela is mostly dissolved.
+
+    Pour the wet ingredients into the flour mixture. Stir with a sturdy spatula or Danish dough whisk until no pockets of dry flour remain.
+
+    Gradually incorporate the melted, cooled butter until evenly distributed.
+
+    The dough may initially look rough and sticky.
+
+3. **Rest and gently fold.** Cover the bowl and let the dough rest for 25 minutes. This allows the einkorn flour to absorb the moisture.
+
+    With slightly damp or buttered hands, gently lift one edge of the dough and fold it toward the center. Rotate the bowl and repeat on all four sides.
+
+    Check the hydration: The dough should be soft, pliable and slightly sticky rather than firm and dry.
+
+    If it feels stiff, incorporate additional orange juice one tablespoon at a time. Allow the dough to absorb the liquid before adding more.
+
+    Do not knead extensively. Einkorn has a delicate gluten structure.
+
+4. **Slow cold fermentation.** Transfer the dough to a lightly buttered bowl or container with room for expansion.
+
+    Cover tightly and refrigerate at approximately 37°F for 7–9 hours.
+
+    There is no need for an additional room-temperature rise before refrigerating.
+
+    The extended cold fermentation will help develop flavor and give the einkorn more time to hydrate.
+
+#### Stage 2: Christmas Eve evening
+
+##### Instructions
+
+5. **Prepare the cinnamon filling.** Combine:
+
+    - 7 tbsp very soft butter
+    - ½ cup finely ground panela
+    - 1 tbsp cinnamon
+    - 1 tbsp einkorn flour
+    - 1 tsp vanilla
+    - ⅛ tsp salt
+
+    Mix until a uniform, spreadable paste forms.
+
+    The butter should be very soft but not melted. Mixing everything into a paste helps distribute the filling evenly, and the flour helps prevent excessive leakage during baking.
+
+6. **Roll and assemble.** Remove the dough from the refrigerator. It should show some signs of fermentation. If it has barely expanded and feels dense, allow it to sit covered at room temperature until slightly aerated before shaping.
+
+    Turn the dough onto lightly floured parchment paper or a silicone baking mat.
+
+    Roll into an approximately 12 × 18-inch rectangle.
+
+    Spread the filling evenly over the dough, leaving a small bare border along one long edge.
+
+    Starting from the opposite long edge, gently roll the dough into an 18-inch log. Roll snugly but not so tightly that you compress the layers.
+
+    Pinch the seam closed and cut into 12 equal pieces, approximately 1½ inches wide, using unflavored dental floss or a sharp knife.
+
+    Arrange in a generously buttered, light-colored metal 9 × 13-inch baking pan.
+
+7. **Allow the final rise.** Cover the pan and place it somewhere comfortably warm, ideally 75–80°F.
+
+    Allow approximately 1½–2½ hours for rising, or longer if necessary.
+
+    **Not ready to bake:** Compact rolls with tight spirals and substantial gaps between them.
+
+    **Ready to bake:** Soft, noticeably expanded, rounded and puffy, with much smaller gaps between the rolls.
+
+    Aim for approximately 40–50% expansion as an initial guide rather than insisting that they double.
+
+    Proper proofing is essential for the fluffy, melt-in-your-mouth interior.
+
+8. **Bake briefly — without heavy cream.** Fully preheat the oven to 375°F, using the conventional bake setting with a rack in the middle.
+
+    Do not add any heavy cream before baking today. We are saving it for tomorrow's reheating.
+
+    Bake for approximately 18–26 minutes, checking early to avoid overbaking.
+
+    **Baking checkpoints:**
+
+    - **18 min:** Begin checking browning and internal temperature.
+    - **20–26 min:** Estimated finishing window. Check frequently.
+
+    **Target internal temperature: 188–190°F.** Measure the bread portion of a center roll, avoiding the cinnamon filling and the bottom of the pan.
+
+    Remove the rolls promptly once the center dough is fully set and reaches the target temperature.
+
+    - The tops should be lightly golden, not deeply browned.
+    - Loosely tent with foil if the tops brown prematurely.
+    - Allow additional baking time if the center is not fully cooked.
+    - Do not intentionally underbake them because you will be reheating tomorrow.
+
+    Optionally, lightly brush the tops with an additional tablespoon of melted butter immediately after baking to keep the crust soft.
+
+9. **Cool and store overnight.** Place the baking pan on a wire rack and allow the rolls to cool completely.
+
+    Once cooled, seal the pan tightly with plastic wrap or an airtight lid.
+
+    Store at room temperature overnight.
+
+    Do not add heavy cream or frosting tonight, and do not leave the rolls uncovered overnight.
+
+#### Stage 3: Prepare the frosting tonight
+
+##### Instructions
+
+10. **Make the mild vanilla cream cheese frosting.** This frosting is intentionally more buttery and vanilla-forward than traditional cream cheese frosting, with just enough cream cheese to add richness.
+
+    1. Beat the softened butter until smooth and creamy.
+    2. Add the softened cream cheese and beat until completely smooth.
+    3. Gradually incorporate 1 cup powdered sugar.
+    4. Add the vanilla extract and salt.
+    5. Slowly whisk in the heavy cream, starting with 3–4 tablespoons and adding more until it is pourable.
+    6. Taste before adding any additional powdered sugar.
+
+    The finished consistency should resemble a thick, glossy, pourable custard.
+
+    **Desired consistency:** Thick enough to generously coat the rolls but thin enough to flow into the spirals and down the sides.
+
+    Transfer to an airtight container and refrigerate overnight.
+
+#### Stage 4: Christmas morning — after church
+
+There is nothing you need to do with the rolls before leaving for church.
+
+##### Instructions
+
+11. **Prepare the cream treatment.** When you return home at 10:30 AM, preheat the oven to 325°F.
+
+    Gently warm together:
+
+    - ¼ cup heavy whipping cream
+    - 1 tbsp melted butter, optional
+    - ½ tsp vanilla extract, optional
+
+    The mixture should be comfortably warm, not boiling.
+
+    Remove the covering from the cinnamon rolls and slowly drizzle the cream into the cinnamon spirals and spaces between the rolls.
+
+    Distribute it evenly rather than letting it pool in one area.
+
+12. **Reheat gently.** Cover the baking pan with aluminum foil.
+
+    Reheat at 325°F for approximately 10–15 minutes, or just until warm throughout.
+
+    The foil traps moisture and helps prevent the bread from drying out.
+
+    While the rolls are reheating, remove the frosting from the refrigerator. Place its container in a bowl of lukewarm water and stir periodically until it returns to a smooth, pourable consistency.
+
+    Add a small splash of cream if necessary.
+
+13. **Apply the frosting twice.**
+
+    **First application:** Spread approximately one-third of the frosting over the hot rolls immediately after reheating. Let it melt into the spirals for about 5 minutes.
+
+    **Second application:** Pour the remaining frosting generously over the warm rolls, allowing it to run down the sides and between the layers.
+
+    Serve immediately.
 
 ## Frostings
 
