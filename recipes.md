@@ -452,6 +452,8 @@ Ginger and maple pair beautifully together in this easy recipe for Einkorn Ginge
 - ¼ cup dark maple syrup
 - 3 cups all-purpose einkorn flour
 - 3 tablespoons powdered ginger
+- 1 tablespoon ground cinnamon
+- ½ teaspoon ground nutmeg
 - 1 teaspoon baking soda
 - ¾ teaspoon fine sea salt
 - 1 egg
@@ -460,7 +462,7 @@ Ginger and maple pair beautifully together in this easy recipe for Einkorn Ginge
 
 1. Line two baking sheets with parchment paper.
 2. Place the fresh ginger, butter, Sucanat, molasses and maple syrup together in a small saucepan set over low heat. Whisk them together until the butter melts, and then turn off the heat.
-3. Add the flour, powdered ginger, baking soda and sea salt to the bowl of a stand mixer, and then pour the liquid ingredients and the egg into the dry ingredients. Using the paddle attachment, beat the dry ingredients together with the wet ingredients until they form a firm dough.
+3. Add the flour, powdered ginger, cinnamon, nutmeg, baking soda and sea salt to the bowl of a stand mixer, and then pour the liquid ingredients and the egg into the dry ingredients. Using the paddle attachment, beat the dry ingredients together with the wet ingredients until they form a firm dough.
 4. Turn the dough out onto a piece of parchment paper or plastic wrap, wrap the dough well and refrigerate it for 1 hour.
 5. Heat the oven to 350°F and line two baking sheets with parchment paper.
 6. Turn the chilled dough out onto a floured work surface, and roll it out until it's about ¼-inch thick. Cut out the cookies, and place them on the lined baking sheets. Bake the cookies about 10 minutes. Allow the cookies to cool for 5 minutes on their baking sheets, and then transfer them to a wire rack to cool completely before serving.
