@@ -439,17 +439,17 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 ### Einkorn Gingerbread Cookies
 
-Ginger and maple pair beautifully together in this easy recipe for Einkorn Gingerbread Cookies. This version also includes both fresh ginger and powdered ginger which amplifies the pronounced aromatic flavor of these cookies. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
+Ginger and maple pair beautifully together in this easy recipe for Einkorn Gingerbread Cookies. A touch of orange extract complements the powdered ginger, cinnamon and nutmeg. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
 
 **Prep time:** 20 minutes · **Cook time:** 10 minutes · **Total time:** 1 hour 30 minutes
 
 #### Ingredients
 
-- 2 teaspoons freshly grated ginger
 - ¾ cup salted butter
 - ½ cup Sucanat
 - ¼ cup blackstrap molasses
 - ¼ cup dark maple syrup
+- ¼ teaspoon orange extract
 - 3 cups all-purpose einkorn flour
 - 3 tablespoons powdered ginger
 - 1 tablespoon ground cinnamon
@@ -461,7 +461,7 @@ Ginger and maple pair beautifully together in this easy recipe for Einkorn Ginge
 #### Instructions
 
 1. Line two baking sheets with parchment paper.
-2. Place the fresh ginger, butter, Sucanat, molasses and maple syrup together in a small saucepan set over low heat. Whisk them together until the butter melts, and then turn off the heat.
+2. Place the butter, Sucanat, molasses and maple syrup together in a small saucepan set over low heat. Whisk them together until the butter melts, and then turn off the heat. Stir ¼ teaspoon orange extract into the liquid mixture.
 3. Add the flour, powdered ginger, cinnamon, nutmeg, baking soda and sea salt to the bowl of a stand mixer, and then pour the liquid ingredients and the egg into the dry ingredients. Using the paddle attachment, beat the dry ingredients together with the wet ingredients until they form a firm dough.
 4. Turn the dough out onto a piece of parchment paper or plastic wrap, wrap the dough well and refrigerate it for 1 hour.
 5. Heat the oven to 350°F and line two baking sheets with parchment paper.
