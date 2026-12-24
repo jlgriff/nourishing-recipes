@@ -237,7 +237,7 @@ By Jennifer Hall.
 
 ### Gooey Einkorn Cinnamon Rolls
 
-Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked ahead, gently reheated with heavy cream the next day, and finished with a generous, pourable vanilla cream cheese icing. Sweet and decadent without being overly sugary or tart.
+Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked ahead, gently reheated with heavy cream the next day, and finished with a generous layer of vanilla cream cheese icing.
 
 **Yield:** 12 large rolls · **Cold fermentation:** Approximately 8 hours · **Baking temperature:** 375°F · **Estimated baking time:** 18–26 minutes · **Baking pan:** 9 × 13-inch metal pan · **Reheating:** 325°F for 10–15 minutes
 
@@ -270,12 +270,11 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 ##### Cream cheese icing
 
-- 2 oz (57 g) full-fat cream cheese, softened
-- 5 tbsp (71 g) unsalted butter, softened
-- 1 cup (120 g) powdered sugar, increasing to 1¼ cups if desired
-- 5–6 tbsp heavy whipping cream, added gradually
-- 2 tsp vanilla extract
-- Generous pinch fine sea salt
+- ½ cup cream cheese, softened
+- ¼ cup unsalted butter, softened
+- 2 cups powdered sugar
+- 1 teaspoon vanilla extract
+- 2 tablespoons heavy cream or milk
 
 #### Stage 1: Day 1 — morning
 
@@ -386,18 +385,15 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 ##### Instructions
 
-10. **Make the mild vanilla cream cheese icing.** This icing is intentionally more buttery and vanilla-forward than traditional cream cheese icing, with just enough cream cheese to add richness.
+10. **Make the vanilla cream cheese icing.**
 
     1. Beat the softened butter until smooth and creamy.
     2. Add the softened cream cheese and beat until completely smooth.
-    3. Gradually incorporate 1 cup powdered sugar.
-    4. Add the vanilla extract and salt.
-    5. Slowly whisk in the heavy cream, starting with 3–4 tablespoons and adding more until it is pourable.
-    6. Taste before adding any additional powdered sugar.
+    3. Gradually incorporate 2 cups powdered sugar.
+    4. Add the vanilla extract.
+    5. Whisk in 2 tablespoons heavy cream or milk until smooth and spreadable.
 
-    The finished consistency should resemble a thick, glossy, pourable custard.
-
-    **Desired consistency:** Thick enough to generously coat the rolls but thin enough to flow into the spirals and down the sides.
+    The finished consistency should be smooth and spreadable.
 
     Transfer to an airtight container and refrigerate overnight.
 
@@ -419,15 +415,13 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     The foil traps moisture and helps prevent the bread from drying out.
 
-    While the rolls are reheating, remove the icing from the refrigerator. Place its container in a bowl of lukewarm water and stir periodically until it returns to a smooth, pourable consistency.
-
-    Add a small splash of cream if necessary.
+    While the rolls are reheating, remove the icing from the refrigerator. Place its container in a bowl of lukewarm water and stir periodically until it returns to a smooth, spreadable consistency.
 
 13. **Apply the icing twice.**
 
     **First application:** Spread approximately one-third of the icing over the hot rolls immediately after reheating. Let it melt into the spirals for about 5 minutes.
 
-    **Second application:** Pour the remaining icing generously over the warm rolls, allowing it to run down the sides and between the layers.
+    **Second application:** Spread the remaining icing generously over the warm rolls, coating the tops and spirals.
 
     Serve immediately.
 
