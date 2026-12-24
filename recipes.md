@@ -237,13 +237,13 @@ By Jennifer Hall.
 
 ### Gooey Einkorn Cinnamon Rolls
 
-Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked on Christmas Eve, gently reheated with heavy cream on Christmas morning, and finished with a generous, pourable vanilla cream cheese frosting. Sweet and decadent without being overly sugary or tart.
+Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked ahead, gently reheated with heavy cream the next day, and finished with a generous, pourable vanilla cream cheese icing. Sweet and decadent without being overly sugary or tart.
 
 **Yield:** 12 large rolls · **Cold fermentation:** Approximately 8 hours · **Baking temperature:** 375°F · **Estimated baking time:** 18–26 minutes · **Baking pan:** 9 × 13-inch metal pan · **Reheating:** 325°F for 10–15 minutes
 
 #### Ingredients
 
-##### Orange juice and panela dough
+##### Dough
 
 - 5 cups (600 g) all-purpose einkorn flour
 - 1½ tsp (approximately 4.5 g) instant yeast
@@ -255,7 +255,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 - 1½ tsp vanilla extract
 - 1–3 tbsp additional orange juice, as needed
 
-##### Buttery panela cinnamon filling
+##### Filling
 
 - ⅔ cup (130 g) finely ground panela
 - 7 tbsp (99 g) unsalted butter, very soft
@@ -264,13 +264,11 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 - 1 tsp vanilla extract
 - ⅛ tsp fine sea salt
 
-##### Cream treatment for Christmas morning
+##### Heavy cream for reheating
 
 - ¼ cup (60 ml) heavy whipping cream
-- 1 tbsp melted unsalted butter (optional)
-- ½ tsp vanilla extract (optional)
 
-##### Generous, pourable vanilla cream cheese frosting
+##### Cream cheese icing
 
 - 2 oz (57 g) full-fat cream cheese, softened
 - 5 tbsp (71 g) unsalted butter, softened
@@ -279,7 +277,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 - 2 tsp vanilla extract
 - Generous pinch fine sea salt
 
-#### Stage 1: Christmas Eve morning
+#### Stage 1: Day 1 — morning
 
 ##### Instructions
 
@@ -320,20 +318,11 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     The extended cold fermentation will help develop flavor and give the einkorn more time to hydrate.
 
-#### Stage 2: Christmas Eve evening
+#### Stage 2: Day 1 — evening
 
 ##### Instructions
 
-5. **Prepare the cinnamon filling.** Combine:
-
-    - 7 tbsp very soft butter
-    - ⅔ cup finely ground panela
-    - 1 tbsp cinnamon
-    - 1 tbsp einkorn flour
-    - 1 tsp vanilla
-    - ⅛ tsp salt
-
-    Mix until a uniform, spreadable paste forms.
+5. **Prepare the cinnamon filling.** Combine 7 tbsp very soft butter, ⅔ cup finely ground panela, 1 tbsp cinnamon, 1 tbsp einkorn flour, 1 tsp vanilla and ⅛ tsp salt. Mix until a uniform, spreadable paste forms.
 
     The butter should be very soft but not melted. Mixing everything into a paste helps distribute the filling evenly, and the flour helps prevent excessive leakage during baking.
 
@@ -365,7 +354,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
 8. **Bake briefly — without heavy cream.** Fully preheat the oven to 375°F, using the conventional bake setting with a rack in the middle.
 
-    Do not add any heavy cream before baking today. We are saving it for tomorrow's reheating.
+    Do not add any heavy cream before baking. Save it for reheating the next day.
 
     Bake for approximately 18–26 minutes, checking early to avoid overbaking.
 
@@ -381,7 +370,7 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
     - The tops should be lightly golden, not deeply browned.
     - Loosely tent with foil if the tops brown prematurely.
     - Allow additional baking time if the center is not fully cooked.
-    - Do not intentionally underbake them because you will be reheating tomorrow.
+    - Do not intentionally underbake them because you will be reheating the next day.
 
     Optionally, lightly brush the tops with an additional tablespoon of melted butter immediately after baking to keep the crust soft.
 
@@ -391,13 +380,13 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     Store at room temperature overnight.
 
-    Do not add heavy cream or frosting tonight, and do not leave the rolls uncovered overnight.
+    Do not add heavy cream or icing before storing, and do not leave the rolls uncovered overnight.
 
-#### Stage 3: Prepare the frosting tonight
+#### Stage 3: Make the icing
 
 ##### Instructions
 
-10. **Make the mild vanilla cream cheese frosting.** This frosting is intentionally more buttery and vanilla-forward than traditional cream cheese frosting, with just enough cream cheese to add richness.
+10. **Make the mild vanilla cream cheese icing.** This icing is intentionally more buttery and vanilla-forward than traditional cream cheese icing, with just enough cream cheese to add richness.
 
     1. Beat the softened butter until smooth and creamy.
     2. Add the softened cream cheese and beat until completely smooth.
@@ -412,21 +401,13 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     Transfer to an airtight container and refrigerate overnight.
 
-#### Stage 4: Christmas morning — after church
-
-There is nothing you need to do with the rolls before leaving for church.
+#### Stage 4: Day 2 — reheat and serve
 
 ##### Instructions
 
-11. **Prepare the cream treatment.** When you return home at 10:30 AM, preheat the oven to 325°F.
+11. **Prepare the heavy cream.** When ready to serve, preheat the oven to 325°F.
 
-    Gently warm together:
-
-    - ¼ cup heavy whipping cream
-    - 1 tbsp melted butter, optional
-    - ½ tsp vanilla extract, optional
-
-    The mixture should be comfortably warm, not boiling.
+    Gently warm ¼ cup heavy whipping cream until comfortably warm, not boiling.
 
     Remove the covering from the cinnamon rolls and slowly drizzle the cream into the cinnamon spirals and spaces between the rolls.
 
@@ -438,15 +419,15 @@ There is nothing you need to do with the rolls before leaving for church.
 
     The foil traps moisture and helps prevent the bread from drying out.
 
-    While the rolls are reheating, remove the frosting from the refrigerator. Place its container in a bowl of lukewarm water and stir periodically until it returns to a smooth, pourable consistency.
+    While the rolls are reheating, remove the icing from the refrigerator. Place its container in a bowl of lukewarm water and stir periodically until it returns to a smooth, pourable consistency.
 
     Add a small splash of cream if necessary.
 
-13. **Apply the frosting twice.**
+13. **Apply the icing twice.**
 
-    **First application:** Spread approximately one-third of the frosting over the hot rolls immediately after reheating. Let it melt into the spirals for about 5 minutes.
+    **First application:** Spread approximately one-third of the icing over the hot rolls immediately after reheating. Let it melt into the spirals for about 5 minutes.
 
-    **Second application:** Pour the remaining frosting generously over the warm rolls, allowing it to run down the sides and between the layers.
+    **Second application:** Pour the remaining icing generously over the warm rolls, allowing it to run down the sides and between the layers.
 
     Serve immediately.
 

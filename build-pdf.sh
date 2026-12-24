@@ -216,6 +216,15 @@ section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 { margi
 #gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
   break-inside: avoid;
 }
+#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding-block: 8pt;
+}
+#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+  margin-top: 5pt;
+}
+#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) li {
+  margin-bottom: 1.5pt;
+}
 #gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) {
   font: 11.3pt/1.32 var(--text);
 }
@@ -261,6 +270,11 @@ ol { padding-inline-start: 1.55em; }
 ol > li { margin-bottom: 6pt; padding-left: 2pt; }
 ol > li::marker { font: 700 10pt var(--sans); }
 li:last-child { margin-bottom: 0; }
+#gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
+#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
+#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
+#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) ol > li { margin-bottom: 3pt; }
+#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) ol > li:last-child { margin-bottom: 0; }
 @media (min-width: 6in) {
   section:is(.level3, .level4):has(> section:is([id="ingredients"], [id^="ingredients-"]) +
                        section:is([id="instructions"], [id^="instructions-"])) {
@@ -285,6 +299,9 @@ li:last-child { margin-bottom: 0; }
   section.level2 + section.level2,
   section.level3 + section.level3,
   section.level4[id^="stage-"] + section.level4[id^="stage-"] { break-before: page; }
+  #gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
+    break-before: auto;
+  }
   h1, h2, h3, h4, h5 { break-after: avoid; }
   li { break-inside: avoid; }
 }
