@@ -11,6 +11,8 @@
   - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
   - [Gooey Einkorn Cinnamon Rolls](#gooey-einkorn-cinnamon-rolls)
   - [Einkorn Gingerbread Cookies](#einkorn-gingerbread-cookies)
+- [Breakfast](#breakfast)
+  - [Crock Pot Soft Granola](#crock-pot-soft-granola)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
 - [Dairy](#dairy)
@@ -469,6 +471,46 @@ Ginger and maple pair beautifully together in this easy recipe for Einkorn Ginge
 4. Turn the dough out onto a piece of parchment paper or plastic wrap, wrap the dough well and refrigerate it for 1 hour.
 5. Heat the oven to 350°F and line two baking sheets with parchment paper.
 6. Turn the chilled dough out onto a floured work surface, and roll it out until it's about ¼-inch thick. Cut out the cookies, and place them on the lined baking sheets. Bake the cookies about 10 minutes. Allow the cookies to cool for 5 minutes on their baking sheets, and then transfer them to a wire rack to cool completely before serving.
+
+## Breakfast
+
+### Crock Pot Soft Granola
+
+By Kathleen Pope. Soft, hearty and chewy granola, delicious with milk or in a yogurt bowl or parfait. Easily customizable to your tastes.
+
+**Prep time:** 20 minutes · **Cook time:** 1 hour 30 minutes · **Total time:** 1 hour 50 minutes · **Servings:** 24 (⅓ cup each)
+
+#### Ingredients
+
+##### Basic soft granola
+
+- 5–6 cups rolled oats (not quick oats; gluten-free if needed)
+- ½ cup butter, melted (or ¼ cup melted butter + ¼ cup oil; or ½ cup oil of choice, such as coconut oil)
+- 2 tablespoons flax seeds or flax meal (optional)
+- 1 tablespoon chia seeds (optional)
+- ¼ cup organic hemp hearts (optional)
+- 1–2 teaspoons vanilla extract
+- 1 teaspoon salt
+- ½ cup honey
+
+##### Optional add-ins
+
+- ½ cup slivered almonds or another nut or seed
+- ½ cup unsweetened shredded coconut
+- 1–2 teaspoons cinnamon (or pumpkin pie spice or apple spice)
+- ½ cup dried fruit (cranberries, raisins, chopped dates, dried cherries, etc.)
+- ¼ cup maple syrup (reduce the honey by ¼ cup)
+
+#### Instructions
+
+1. Use a 6-quart or other large slow cooker for this batch; reduce the amounts for a small cooker, or double the recipe in a large cooker. Spray the crock with oil.
+2. Add the oats, salt and any dry seeds, nuts, coconut or spices to the slow cooker. Stir together.
+3. Add the melted butter or oil, vanilla and honey (or ¼ cup honey plus ¼ cup maple syrup). Stir well. Turn the slow cooker to high, venting the lid with a wooden spoon. Stir every 15 minutes and cook for 1½ hours, watching closely near the end so it does not burn.
+4. Spread the granola on wax paper, parchment paper or a cookie sheet to cool. Add dried fruit and any other after-cooling mix-ins, such as chocolate chips or chunks. Package unused portions in quart-size freezer bags and freeze.
+
+#### Notes
+
+**Storage:** Store soft granola in an airtight container at room temperature for up to 1 week, or in the fridge for up to 2 weeks. For longer storage, freeze in a sealed bag or container for up to 3 months; thaw at room temperature before serving.
 
 ## Frostings
 

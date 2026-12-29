@@ -101,7 +101,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 2.7in;
+  min-height: 2.45in;
   display: flex;
   align-items: center;
   padding: 0.2in 40% 0.28in 0.34in;
@@ -174,7 +174,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: 29% 1fr;
   align-items: baseline;
-  padding-block: 3pt;
+  padding-block: 2pt;
   margin: 0;
   border-top: 0.6pt solid var(--rule);
 }
@@ -305,6 +305,26 @@ li:last-child { margin-bottom: 0; }
 #easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
+#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding-block: 8pt;
+  font: 10.7pt/1.25 var(--text);
+}
+#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+  margin-top: 5pt;
+}
+#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) li {
+  margin-bottom: 1pt;
+}
+#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) {
+  padding-top: 7pt;
+  font: 11.2pt/1.3 var(--text);
+}
+#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) > h4 {
+  margin-bottom: 6pt;
+}
+#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) ol > li {
+  margin-bottom: 3pt;
+}
 #gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
 #gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
 #gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
@@ -328,6 +348,7 @@ li:last-child { margin-bottom: 0; }
     section:is([id="instructions"], [id^="instructions-"])) { grid-column: 1; }
   #gluten-free-maple-cinnamon-fruit-muffins,
   #einkorn-cheddar-drop-biscuits,
+  #crock-pot-soft-granola,
   #easy-homemade-raw-milk-cottage-cheese { display: block; }
 }
 @media print {
