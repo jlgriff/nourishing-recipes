@@ -143,6 +143,10 @@ h3 {
   font: 10pt/1.3 var(--sans);
 }
 #einkorn-cheddar-drop-biscuits > p:last-of-type { margin-bottom: 12pt; }
+#easy-homemade-raw-milk-cottage-cheese > p:has(> strong:first-child) {
+  padding-block: 5pt;
+  margin-bottom: 8pt;
+}
 section[id^="stage-"] > h4 {
   margin: 2pt 0 10pt;
   font: 23pt/1.1 var(--display);
@@ -170,7 +174,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: 29% 1fr;
   align-items: baseline;
-  padding-block: 6pt;
+  padding-block: 4pt;
   margin: 0;
   border-top: 0.6pt solid var(--rule);
 }
@@ -291,6 +295,16 @@ ol { padding-inline-start: 1.55em; }
 ol > li { margin-bottom: 6pt; padding-left: 2pt; }
 ol > li::marker { font: 700 10pt var(--sans); }
 li:last-child { margin-bottom: 0; }
+#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) {
+  padding-top: 7pt;
+  font: 11.2pt/1.3 var(--text);
+}
+#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) > h4 {
+  margin-bottom: 6pt;
+}
+#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) ol > li {
+  margin-bottom: 3pt;
+}
 #gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
 #gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
 #gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
@@ -313,7 +327,8 @@ li:last-child { margin-bottom: 0; }
   section:is(.level3, .level4) > section:is([id="ingredients"], [id^="ingredients-"]):has(+
     section:is([id="instructions"], [id^="instructions-"])) { grid-column: 1; }
   #gluten-free-maple-cinnamon-fruit-muffins,
-  #einkorn-cheddar-drop-biscuits { display: block; }
+  #einkorn-cheddar-drop-biscuits,
+  #easy-homemade-raw-milk-cottage-cheese { display: block; }
 }
 @media print {
   body { max-width: none; margin: 0; padding: 0; }

@@ -13,6 +13,8 @@
   - [Einkorn Gingerbread Cookies](#einkorn-gingerbread-cookies)
 - [Frostings](#frostings)
   - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
+- [Dairy](#dairy)
+  - [Easy Homemade Raw Milk Cottage Cheese](#easy-homemade-raw-milk-cottage-cheese)
 - [Sauces](#sauces)
   - [Homemade Maple BBQ Sauce Recipe](#homemade-maple-bbq-sauce-recipe)
 - [Spice Blends](#spice-blends)
@@ -503,6 +505,35 @@ Light, silky and less sweet than traditional buttercream. No powdered sugar or e
 - Runny frosting: Refrigerate for 15 minutes, then whip again.
 - Curdled frosting: Gently warm the mixing bowl and continue whipping.
 - Storage: Refrigerate in an airtight container and bring to room temperature before rewhipping.
+
+## Dairy
+
+### Easy Homemade Raw Milk Cottage Cheese
+
+This soft, creamy cheese is rich in protein and incredibly versatile.
+
+**Prep time:** 10 minutes · **Fermenting + draining:** 2 days · **Total time:** 2 days 10 minutes · **Servings:** 5
+
+**Equipment:** Glass jar or another large container · Colander · Cheesecloth
+
+#### Ingredients
+
+- 6 cups (1500 ml) raw whole milk
+- ½ tsp unrefined salt
+
+#### Instructions
+
+1. Pour the milk into a large jar, leaving some space at the top as it will expand while souring. Seal the jar and place it in a warm spot, out of direct sunlight. In a cooler kitchen, this can take up to 48 hours to thicken and separate.
+2. Once ready, the milk will be thick with a yogurt-like consistency, and the whey will have separated from the curds, appearing clear and slightly yellow. The cream will rise to the top. Your soured milk is now ready.
+3. Line a colander with cheesecloth and place it over a large bowl or pot. Slowly ladle in the soured milk, being gentle to keep the curds large. Let it drain for several hours, or overnight if needed. The longer it drains, the drier your cottage cheese will be.
+4. After 30–60 minutes, you can gently tip the colander from side to side or gather the cheesecloth to help release more whey.
+5. If the cheese is still too runny, you can tie up the cheesecloth and hang it to drain further. This step is optional and depends on your desired texture.
+6. Once thick and creamy, transfer the cheese to a bowl. Stir in about ½ teaspoon of unrefined salt, then taste and adjust. Salting is optional but enhances flavor and helps preserve the cheese. Skip the salt if you plan to use it in sweet dishes.
+7. Place your homemade cottage cheese in the fridge to chill before serving. If you plan to use it in a recipe right away, chilling is not necessary.
+
+#### Notes
+
+**Storage:** Store your raw milk cottage cheese in an airtight container in the fridge for up to 5–7 days. For best flavor and texture, enjoy it fresh within the first few days.
 
 ## Sauces
 
