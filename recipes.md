@@ -17,6 +17,7 @@
   - [Easy Homemade Raw Milk Cottage Cheese](#easy-homemade-raw-milk-cottage-cheese)
 - [Sauces](#sauces)
   - [Homemade Maple BBQ Sauce Recipe](#homemade-maple-bbq-sauce-recipe)
+  - [Bacon Mayonnaise](#bacon-mayonnaise)
 - [Spice Blends](#spice-blends)
   - [Old Bay Seasoning](#old-bay-seasoning)
 
@@ -561,6 +562,29 @@ This soft, creamy cheese is rich in protein and incredibly versatile.
 1. Combine all ingredients in a medium saucepan, and bring to a simmer over medium heat.
 2. Continue to mix and simmer for 10-15 minutes so all the ingredients can meld together.
 3. Transfer to a jar and store in the refrigerator for up to several weeks. You can also freeze it for longer storage.
+
+### Bacon Mayonnaise
+
+By Maria. A thick, savory mayonnaise made with leftover bacon fat.
+
+#### Ingredients
+
+- 1 whole egg (organic or pasture-raised if preferred)
+- ½ teaspoon Dijon or regular mustard
+- ¼–½ teaspoon salt (Redmond Real Salt preferred)
+- 2 teaspoons lemon juice or apple cider vinegar
+- 1 cup leftover bacon fat (top off with avocado oil or olive oil if a little short)
+
+#### Instructions
+
+1. Gather the leftover bacon grease. If you have none, cook about a pound of bacon; depending on how fatty it is, you may need more slices.
+2. If the bacon grease is solid, melt it in a cast-iron pan until liquid. Pour the rendered fat into a tall wide-mouth mason jar or 2-cup measuring cup.
+3. Add the egg, mustard, salt and lemon juice or apple cider vinegar on top of the fat.
+4. Put an immersion blender at the bottom of the jar and start blending. As the fat at the bottom mixes with the other ingredients, slowly move the blender upward to incorporate the rest. Continue until fully mixed and thick.
+
+#### Notes
+
+Do not raise the immersion blender too soon or too quickly. Incorporating too much fat at once can prevent the mayonnaise from thickening.
 
 ## Spice Blends
 

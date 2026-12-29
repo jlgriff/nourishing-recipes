@@ -101,7 +101,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 2.8in;
+  min-height: 2.7in;
   display: flex;
   align-items: center;
   padding: 0.2in 40% 0.28in 0.34in;
@@ -174,7 +174,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: 29% 1fr;
   align-items: baseline;
-  padding-block: 4pt;
+  padding-block: 3pt;
   margin: 0;
   border-top: 0.6pt solid var(--rule);
 }
