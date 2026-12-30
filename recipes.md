@@ -5,6 +5,7 @@
 - [Main Dishes](#main-dishes)
   - [Sloppy Joes without Ketchup](#sloppy-joes-without-ketchup)
   - [Beef Stock and Vegetable Soup](#beef-stock-and-vegetable-soup)
+  - [Beef Bone Broth (Stove or Slow Cooker)](#beef-bone-broth-stove-or-slow-cooker)
   - [Beef Goulash](#beef-goulash)
   - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
 - [Breads and Baked Goods](#breads-and-baked-goods)
@@ -148,6 +149,49 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 3. Add the homemade stock, meat, potatoes and seasonings.
 4. Bring to a boil, (add the flour slurry if wanting a thicker soup), gently simmer for 20–30 minutes, until the vegetables are tender.
 5. Adjust salt and seasonings to taste.
+
+### Beef Bone Broth (Stove or Slow Cooker)
+
+Roasting the bones in advance gives a deep, rich flavor to this homemade beef bone broth. We recommend ditching the apple cider vinegar you find in most recipes and using red wine instead. The wine provides the necessary acidity that vinegar offers, but with a greater depth of flavor. Black peppercorns, bay leaf and thyme round out the broth for something both nourishing and delicious.
+
+**Prep time:** 1 hour · **Cook time:** 12 hours · **Total time:** 13 hours
+
+**Equipment:** Rimmed baking sheet · Parchment paper · Stockpot or slow cooker · Fine-mesh strainer
+
+#### Ingredients
+
+- 5 pounds beef soup bones (such as neck, shin, and knuckle bones)
+- 1 medium yellow onion, quartered
+- 4 ribs celery, coarsely chopped
+- 12 cups water
+- ½ cup red wine
+- 2 bay leaves
+- 1 tablespoon black peppercorns
+- 1 bunch fresh thyme
+
+#### Instructions
+
+##### Roast the bones
+
+1. Heat the oven to 400°F and line a rimmed sheet pan with parchment paper.
+2. Arrange the beef bones, onion and celery on the prepared sheet pan. Transfer them to the oven and roast for 1 hour or until the fat is rendered and the bones are well-browned.
+
+##### Stove method
+
+1. Using kitchen tongs, transfer the roasted bones, onion and celery into a stockpot. Pour in the water and red wine, then add the black peppercorns. Bring to a boil over medium-high heat, then immediately turn the heat down to medium-low. Simmer uncovered for 6–8 hours, skimming off any foam that rises to the surface. Add the bay leaves and thyme, and continue simmering another 30 minutes.
+
+##### Slow cooker method
+
+1. Using kitchen tongs, arrange the roasted bones, onion and celery in the slow cooker. Pour in the water and red wine, then add the peppercorns. Cook on low for 6–8 hours. Add the bay leaves and thyme, and continue cooking for another 30 minutes.
+
+##### Store the broth
+
+1. Strain the broth through a fine-mesh sieve and pour it into mason jars. Seal tightly and store in the fridge for up to 1 week.
+
+#### Variations
+
+- Rub a little tomato paste on the bones when you roast them. It adds a little more acidity and notes of umami.
+- Swap the herbs and aromatics for other flavors you prefer. Skip the celery and add ginger and garlic to the roasting pan.
 
 ### Beef Goulash
 

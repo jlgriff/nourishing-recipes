@@ -147,6 +147,29 @@ h3 {
   padding-block: 5pt;
   margin-bottom: 8pt;
 }
+#beef-bone-broth-stove-or-slow-cooker > h3 { font-size: 32pt; }
+#beef-bone-broth-stove-or-slow-cooker > p:not(:has(> strong:first-child)) {
+  margin-bottom: 8pt;
+  font: italic 12pt/1.25 var(--display);
+}
+#beef-bone-broth-stove-or-slow-cooker > p:has(> strong:first-child) {
+  padding-block: 5pt;
+  margin-bottom: 8pt;
+  font: 9.5pt/1.35 var(--sans);
+}
+#beef-bone-broth-stove-or-slow-cooker > section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding-block: 8pt;
+  font: 10.8pt/1.3 var(--text);
+}
+#beef-bone-broth-stove-or-slow-cooker > section:is([id="instructions"], [id^="instructions-"]) {
+  padding-top: 7pt;
+  font: 11pt/1.27 var(--text);
+}
+#beef-bone-broth-stove-or-slow-cooker section.level5 > h5 {
+  margin: 4pt 0 2pt;
+  font: 700 10.7pt/1.25 var(--text);
+}
+#beef-bone-broth-stove-or-slow-cooker section.level5 ol > li { margin-bottom: 3pt; }
 section[id^="stage-"] > h4 {
   margin: 2pt 0 10pt;
   font: 23pt/1.1 var(--display);
@@ -187,7 +210,7 @@ a { color: inherit; }
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0 0 3pt; font: 14pt/1.2 var(--display); }
+#table-of-contents ul ul li { margin: 0 0 2pt; font: 14pt/1.2 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;
