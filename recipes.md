@@ -30,6 +30,8 @@
   - [Cottage Cheese from Raw Milk](#cottage-cheese-from-raw-milk)
   - [Yogurt from Raw Milk (24 Hours, No Preheating)](#yogurt-from-raw-milk-24-hours-no-preheating)
   - [Sour Cream with Yogurt Culture](#sour-cream-with-yogurt-culture)
+- [Cooking Fats](#cooking-fats)
+  - [Lard (Rendered from Pork Fat)](#lard-rendered-from-pork-fat)
 - [Sauces and Spreads](#sauces-and-spreads)
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
@@ -903,7 +905,7 @@ A flaky, light pie crust made with cold lard and butter.
 
 - 1¾ cups pastry or all-purpose flour
 - 1 teaspoon salt
-- ⅓ cup lard, cold
+- ⅓ cup [lard](#lard-rendered-from-pork-fat), cold
 - ⅓ cup butter, cold
 - ⅓ cup ice water
 
@@ -1059,6 +1061,28 @@ An easy homemade sour cream cultured with plain yogurt.
 3. Put the jar in a warm place for around 24 hours. The time will vary depending on the temperature.
 4. When the cream has thickened, it is ready to use. The sour cream will thicken more when chilled.
 5. Store in the refrigerator.
+
+## Cooking Fats
+
+### Lard (Rendered from Pork Fat)
+
+Slowly rendered pork fat for cooking and baking.
+
+**Cook time:** 4–5 hours
+
+#### Ingredients
+
+- 3–5 pounds chilled raw pork fat (preferably leaf lard from the kidney region)
+- 1 cup water
+- Salt for the cracklings (optional)
+
+#### Instructions
+
+1. Working in batches, cut, grate or grind the chilled fat into small pieces. If it begins to soften in your hands, return it to the refrigerator until firm.
+2. Place the fat in a heavy-bottomed pot over very low heat. Add 1 cup water and leave it on the stove until the fat is completely melted, 4–5 hours.
+3. As the fat renders, crispy cracklings will form and rise to the surface. Remove them with a slotted spoon to a paper towel-lined plate. Sprinkle with salt, if desired.
+4. Strain the rendered lard through a fine sieve and pour it into jars.
+5. Store the lard at room temperature, as you would olive oil, or refrigerate it. Refrigeration does not change its flavor or texture.
 
 ## Sauces and Spreads
 

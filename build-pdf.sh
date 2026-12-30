@@ -78,6 +78,10 @@ cat > "$build_dir/print.css" <<'CSS'
     font: 9pt Georgia, serif;
   }
 }
+@page :first {
+  margin-top: 0.35in;
+  margin-bottom: 0.55in;
+}
 :root {
   --ink: #202f2b;
   --forest: #174c45;
