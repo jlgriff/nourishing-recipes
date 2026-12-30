@@ -28,6 +28,7 @@
 - [Sauces](#sauces)
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
+  - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
 - [Spice Blends](#spice-blends)
   - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
@@ -988,6 +989,28 @@ By Maria. A thick, savory mayonnaise made with leftover bacon fat.
 #### Notes
 
 Do not raise the immersion blender too soon or too quickly. Incorporating too much fat at once can prevent the mayonnaise from thickening.
+
+### Mayonnaise with Olive Oil
+
+An easy mayonnaise made with an immersion blender.
+
+#### Ingredients
+
+- 1 large egg
+- 1 tablespoon Dijon mustard
+- 1 tablespoon apple cider vinegar
+- ¼ teaspoon salt
+- ¾–1 cup mild-flavored olive oil (taste it first to make sure it is not bitter; half may be avocado oil)
+- Optional additions: ½ garlic clove, 1–2 tablespoons fresh herbs (such as basil or tarragon), lemon zest, or a splash of lemon juice
+
+#### Instructions
+
+1. Place the egg, mustard, vinegar and salt in a 2-cup jar. Blend with an immersion blender on low speed for 20 seconds, until frothy. Alternatively, use a food processor or a bowl and whisk by hand.
+2. Add the olive oil 1 teaspoon at a time. Blend the first addition for 15 seconds on the lowest speed, then blend for 10–15 seconds between additions. Be patient with the first ¼ cup; this is when the mayonnaise begins to emulsify and thicken.
+3. Once creamy, add the remaining oil 1 tablespoon at a time, blending or vigorously whisking between additions. The mayonnaise should thicken as you go.
+4. If the mayonnaise is not thickening, cool it in the freezer for a few minutes, then try again.
+5. Scrape down the sides and blend until thick and creamy. Taste and adjust the salt and acid; add an optional splash of lemon juice if desired.
+6. Cover the jar and refrigerate for up to 2 weeks.
 
 ## Spice Blends
 
