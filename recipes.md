@@ -38,6 +38,7 @@
   - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
   - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
   - [Nut Butter from Fermented Nuts](#nut-butter-from-fermented-nuts)
+  - [Ranch Dressing with Kefir or Yogurt](#ranch-dressing-with-kefir-or-yogurt)
 - [Spice Blends](#spice-blends)
   - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
@@ -1201,6 +1202,29 @@ Nut butter made from nuts fermented with whey.
 3. Blend until the nuts begin to take on a butter consistency.
 4. Add 2–3 spoonfuls of coconut oil to make the nut butter smoother. Add mineral salt to taste, if desired.
 5. Continue blending, scraping down the sides with a spatula, until the nut butter is smooth.
+
+### Ranch Dressing with Kefir or Yogurt
+
+With only a few ingredients, this creamy ranch dressing is a breeze to put together and is practically a guaranteed hit at dinnertime.
+
+**Rest time:** 2 hours
+
+#### Ingredients
+
+- 2 cups homemade kefir or yogurt
+- 1 teaspoon garlic powder
+- 1 teaspoon onion powder
+- 2–3 teaspoons of a blend of thyme, sage, parsley or chives
+- Salt and pepper, to taste
+
+#### Instructions
+
+1. Add all the ingredients to a bowl and whisk until combined.
+2. Let sit for 2 hours before serving.
+
+#### Notes
+
+For a thicker ranch dip, replace the 2 cups kefir or yogurt with 1 cup sour cream and 1 cup mayonnaise.
 
 ## Spice Blends
 
