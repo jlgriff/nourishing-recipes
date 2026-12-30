@@ -21,6 +21,7 @@
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
   - [Flourless Cookies with Fermented Nut Butter](#flourless-cookies-with-fermented-nut-butter)
+  - [Pie Crust with Lard](#pie-crust-with-lard)
 - [Breakfast](#breakfast)
   - [Granola in a Crock Pot](#granola-in-a-crock-pot)
 - [Frostings](#frostings)
@@ -891,6 +892,29 @@ A grain-free cookie made with fermented nut butter.
 3. Roll the dough into balls and place them on a baking sheet. If desired, press the tops with a fork to make a crisscross pattern.
 4. Bake for 12 minutes.
 5. Let the cookies cool completely on the pan before handling them so they hold their shape.
+
+### Pie Crust with Lard
+
+A flaky, light pie crust made with cold lard and butter.
+
+**Prep:** 10 minutes · **Chill:** 1 hour · **Bake:** About 40 minutes (fruit pie) · **Total:** 1 hour 50 minutes
+
+#### Ingredients
+
+- 1¾ cups pastry or all-purpose flour
+- 1 teaspoon salt
+- ⅓ cup lard, cold
+- ⅓ cup butter, cold
+- ⅓ cup ice water
+
+#### Instructions
+
+1. In a food processor, combine the flour and salt.
+2. Add the cold lard and butter. Pulse until the mixture resembles coarse meal.
+3. Gradually add the ice water, 1 tablespoon at a time, until the dough forms a ball.
+4. Refrigerate the dough for 1 hour.
+5. Roll out for the desired use.
+6. For a fruit pie with top and bottom crusts, bake at 425°F for about 40 minutes.
 
 ## Breakfast
 
