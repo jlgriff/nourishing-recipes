@@ -8,6 +8,7 @@
   - [Beef Bone Broth (Stove or Slow Cooker)](#beef-bone-broth-stove-or-slow-cooker)
   - [Beef Goulash](#beef-goulash)
   - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
+  - [Beef and Pork Stew (Farmhouse Style)](#beef-and-pork-stew-farmhouse-style)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -239,6 +240,64 @@ Heirloom einkorn wheat spaetzle to serve beneath [Beef Goulash](#beef-goulash).
 1. Dump the flour into a large mixing bowl and stir in the salt. Make a well in the center of the flour, and crack the eggs into the well. Beat the eggs into the flour, and as you beat the eggs, alternately beat in the water and the melted butter. Continue beating the batter until thoroughly mixed, and fine bubbles begin to appear.
 2. Heat a stockpot full of water to a boil, then transfer the spaetzle batter to a colander or spaetzle press and press the batter through into the boiling water. Drain the spaetzle in another colander.
 3. Melt a few tablespoons additional butter in a cast-iron pan. Toss the spaetzle into the hot butter and warm it through.
+
+### Beef and Pork Stew (Farmhouse Style)
+
+Adapted from Nourished Kitchen's Beef and Bacon Stew, using fresh, uncured pork instead of bacon.
+
+**Servings:** 8 · **Oven temperature:** 300°F · **Cooking time:** 2½–3½ hours
+
+#### Ingredients
+
+##### Choose one fresh pork cut
+
+- Pork belly — 4–6 oz; dice and render slowly
+- Pork jowl — 4–6 oz; dice and render slowly
+- Pork shoulder — 6 oz; dice and brown
+- Ham hock — 1 small hock; brown whole and slow-cook
+- Spare ribs — 2–3 ribs; brown and slow-cook
+
+##### Remaining ingredients
+
+- 3 pounds beef chuck roast, cubed
+- ¼ cup all-purpose einkorn flour
+- 2 teaspoons fine sea salt
+- ½ teaspoon black pepper
+- ½–1 teaspoon smoked paprika (optional)
+- 1 tablespoon lard or olive oil, as needed
+- 2 cups red wine
+- 2 cups beef bone broth
+- 1 tablespoon tomato paste
+- 2 bay leaves
+- 2 tablespoons fresh thyme leaves (or 2 teaspoons dried)
+- 4 medium carrots, chopped
+- 1 pound Yukon Gold potatoes, chopped
+- 1½ cups frozen pearl onions
+- 1 tablespoon gelatin (optional with ham hock or ribs)
+- 1 cup water, for blooming gelatin
+
+#### Instructions
+
+1. **Prepare the beef.** Preheat the oven to 300°F. Toss the cubed beef with einkorn flour, salt, pepper and smoked paprika.
+2. **Prepare your chosen pork cut.**
+    - **Pork belly or jowl:** Dice and cook over medium-low heat for 8–12 minutes to render the fat and lightly brown the meat.
+    - **Pork shoulder:** Dice into small pieces and brown in a tablespoon of lard or olive oil.
+    - **Ham hock or spare ribs:** Brown on all sides in lard or olive oil, then temporarily remove from the pot.
+3. **Brown the beef.** Sear the beef in the same Dutch oven, using the rendered pork fat or additional lard as needed. Work in batches if necessary.
+4. **Assemble the stew.** Add the wine, scraping up the browned bits from the bottom of the pot. Add the bone broth, tomato paste, bay leaves, thyme and all the browned meat.
+5. **Slow-cook the meat.** Transfer the Dutch oven to the oven and cook uncovered for approximately 90 minutes. If using a ham hock or ribs, continue cooking until the meat is approaching tenderness before adding the vegetables. Cover if the liquid reduces too much.
+6. **Add the vegetables.** Stir in the carrots, potatoes and pearl onions. Cook for another 30–45 minutes, or until the vegetables and meat are tender.
+7. **Finish the gravy.** If using a ham hock or ribs, remove the bones and shred the pork into the stew. If additional gelatin is needed, sprinkle it over 1 cup of water and allow it to bloom for 5 minutes. Return the stew to the stovetop, stir in the gelatin and simmer until slightly thickened.
+8. **Serve.** Remove the bay leaves, taste and adjust the seasoning.
+
+#### Notes
+
+- Pork belly or jowl: Closest substitute for traditional bacon.
+- Pork shoulder: Best for a meatier, less fatty stew.
+- Ham hock: Best for a rich, gelatinous broth.
+- Spare ribs: Excellent for adding richness and flavor from the bones.
+- Smoked paprika: Adds some of the smoky flavor that fresh pork lacks.
+- Without wine: Substitute 2 additional cups of beef bone broth and 1–2 tablespoons of red wine vinegar.
 
 ## Breads and Baked Goods
 

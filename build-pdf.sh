@@ -210,7 +210,7 @@ a { color: inherit; }
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0 0 2pt; font: 14pt/1.2 var(--display); }
+#table-of-contents ul ul li { margin: 0 0 1pt; font: 13.5pt/1.2 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;
@@ -348,6 +348,17 @@ li:last-child { margin-bottom: 0; }
 #granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
+#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding-block: 8pt;
+  break-inside: avoid;
+  font: 10.7pt/1.25 var(--text);
+}
+#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+  margin-top: 5pt;
+}
+#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) li {
+  margin-bottom: 1.5pt;
+}
 #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
 #cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
 #cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
@@ -372,6 +383,7 @@ li:last-child { margin-bottom: 0; }
   #fruit-muffins-with-maple-and-cinnamon,
   #cheddar-drop-biscuits-with-einkorn,
   #granola-in-a-crock-pot,
+  #beef-and-pork-stew-farmhouse-style,
   #cottage-cheese-from-raw-milk { display: block; }
 }
 @media print {
@@ -381,6 +393,9 @@ li:last-child { margin-bottom: 0; }
   section.level4[id^="stage-"] + section.level4[id^="stage-"] { break-before: page; }
   #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
     break-before: auto;
+  }
+  #beef-and-pork-stew-farmhouse-style > section:is([id="instructions"], [id^="instructions-"]) {
+    break-before: page;
   }
   h1, h2, h3, h4, h5 { break-after: avoid; }
   li { break-inside: avoid; }
