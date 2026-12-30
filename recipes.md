@@ -11,6 +11,7 @@
   - [Beef and Pork Stew (Farmhouse Style)](#beef-and-pork-stew-farmhouse-style)
   - [Lentil Stew with Beef or Pork (Slow Cooker)](#lentil-stew-with-beef-or-pork-slow-cooker)
   - [Beef Pot Roast with Winter Root Vegetables](#beef-pot-roast-with-winter-root-vegetables)
+  - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -388,6 +389,74 @@ Beef round roast and winter roots bake together in red wine and broth. Adapted f
 3. Add the carrots, parsnips and turnips to the pot. Set the roast back over the vegetables and add the bay leaves, thyme and whole peppercorns.
 4. Pour in the wine and bone broth. Cover the pot and bake for 3–4 hours.
 5. Remove from the oven and finish with the chopped parsley.
+
+### White Bean Soup with Pork or Beef (Slow Cooker)
+
+Adapted from Nourished Kitchen's White Bean Soup, with a generous amount of fresh meat replacing the bacon.
+
+**Servings:** 6–8 · **Prep time:** 15–20 minutes · **Cook time:** LOW 7–9 hours or HIGH 4–6 hours
+
+#### Ingredients
+
+Choose one of the following fresh, uncured cuts.
+
+##### Pork cuts
+
+- Pork stew meat — 1½–2 lbs
+- Pork shoulder (Boston butt) — 1½–2 lbs
+- Fresh ham hock — 2½–3 lbs bone-in
+- Pork belly — ½ lb plus 1½ lbs stew meat
+- Pork jowl — ½ lb plus 1½ lbs stew meat
+
+##### Beef cuts
+
+- Beef stew meat — 1½–2 lbs
+- Chuck roast — 1½–2 lbs
+- Beef shank — 2½ lbs bone-in
+
+##### Remaining ingredients
+
+- 2 tablespoons olive oil, lard or tallow
+- 2 shallots, thinly sliced
+- 4 celery stalks, chopped
+- 4 garlic cloves, minced
+- 2 tablespoons fresh sage (or 2 teaspoons dried)
+- ½ teaspoon smoked paprika (optional)
+- 1 teaspoon fine sea salt, or to taste
+- ½ teaspoon black pepper
+- ½ cup white wine
+- 5 cups chicken or beef bone broth
+- 2 cans (15 oz each) cannellini beans, drained and rinsed
+- 2 sprigs fresh rosemary (or 1 teaspoon dried)
+- 2 bay leaves
+
+##### Optional additions
+
+- Parmesan rind
+- Chopped kale or spinach
+- Additional white beans
+- Fresh lemon juice
+
+#### Instructions
+
+1. **Brown the meat.** Cut the thawed boneless meat into bite-sized chunks. Heat the cooking fat in a skillet and brown the meat in batches. If using bone-in cuts, brown them whole. Transfer to the slow cooker.
+2. **Sauté the vegetables.** In the same skillet, sauté the shallots, celery, garlic, sage and smoked paprika for approximately 5 minutes.
+3. **Deglaze the skillet.** Add the white wine, scraping up the browned bits. Simmer for 2–3 minutes and transfer everything to the slow cooker.
+4. **Assemble the soup.** Add the bone broth, rosemary, bay leaves, salt, pepper and optional Parmesan rind. Reserve the beans for later.
+5. **Slow-cook.** Cover and cook until the meat is fork-tender: LOW for 7–9 hours or HIGH for 4–6 hours.
+6. **Add the beans.** Add the drained and rinsed white beans during the final 45–60 minutes.
+7. **Make the soup creamy.** Remove the bay leaves, rosemary stems, Parmesan rind and any bones. Scoop approximately 2 cups of beans, vegetables and broth into a separate container. Blend with an immersion blender and return to the slow cooker. Leave the meat intact or shred it, depending on your preference.
+8. **Finish and serve.** If using kale or spinach, add during the final 15–30 minutes. Taste and adjust the seasoning.
+
+#### Recommended meat combinations
+
+| Combination | Result |
+| :--- | :--- |
+| 2 lbs pork shoulder | Tender and hearty |
+| 1½ lbs pork shoulder + ½ lb pork belly | High-protein and high-fat |
+| 1½ lbs beef stew meat + ½ lb pork jowl | Rich and savory |
+| 2½ lbs beef shank | Gelatin-rich broth |
+| 2½–3 lbs fresh ham hock | Traditional pork and bean flavor |
 
 ## Breads and Baked Goods
 

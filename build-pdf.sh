@@ -224,7 +224,7 @@ a { color: inherit; }
 }
 #table-of-contents ul ul li:last-child { margin-bottom: 0; }
 #table-of-contents > p {
-  margin: 11pt 0 5pt;
+  margin: 7pt 0 3pt;
   color: var(--forest);
   font: 700 9pt/1.2 var(--sans);
   letter-spacing: 0.04em;
@@ -236,7 +236,7 @@ a { color: inherit; }
 }
 #table-of-contents > table th,
 #table-of-contents > table td {
-  padding: 2.5pt 0;
+  padding: 1.5pt 0;
   border-top: 0.5pt solid var(--rule);
   text-align: left;
   font: 9.5pt/1.2 var(--sans);
@@ -348,15 +348,15 @@ li:last-child { margin-bottom: 0; }
 #granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
-:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker, #white-bean-soup-with-pork-or-beef-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) {
   padding-block: 8pt;
   break-inside: avoid;
   font: 10.7pt/1.25 var(--text);
 }
-:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker, #white-bean-soup-with-pork-or-beef-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
   margin-top: 5pt;
 }
-:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) li {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker, #white-bean-soup-with-pork-or-beef-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) li {
   margin-bottom: 1.5pt;
 }
 #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
@@ -385,6 +385,7 @@ li:last-child { margin-bottom: 0; }
   #granola-in-a-crock-pot,
   #beef-and-pork-stew-farmhouse-style,
   #lentil-stew-with-beef-or-pork-slow-cooker,
+  #white-bean-soup-with-pork-or-beef-slow-cooker,
   #cottage-cheese-from-raw-milk { display: block; }
 }
 @media print {
@@ -395,7 +396,7 @@ li:last-child { margin-bottom: 0; }
   #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
     break-before: auto;
   }
-  :is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="instructions"], [id^="instructions-"]) {
+  :is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker, #white-bean-soup-with-pork-or-beef-slow-cooker) > section:is([id="instructions"], [id^="instructions-"]) {
     break-before: page;
   }
   h1, h2, h3, h4, h5 { break-after: avoid; }
