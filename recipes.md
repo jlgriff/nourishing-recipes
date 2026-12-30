@@ -12,6 +12,7 @@
   - [Lentil Stew with Beef or Pork (Slow Cooker)](#lentil-stew-with-beef-or-pork-slow-cooker)
   - [Beef Pot Roast with Root Vegetables (Slow Cooker)](#beef-pot-roast-with-root-vegetables-slow-cooker)
   - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
+  - [Beef Short Ribs with Carrots and Tomatoes (Slow Cooker)](#beef-short-ribs-with-carrots-and-tomatoes-slow-cooker)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -477,6 +478,35 @@ Choose one of the following fresh, uncured cuts.
 | 1½ lbs beef stew meat + ½ lb pork jowl | Rich and savory |
 | 2½ lbs beef shank | Gelatin-rich broth |
 | 2½–3 lbs fresh ham hock | Traditional pork and bean flavor |
+
+### Beef Short Ribs with Carrots and Tomatoes (Slow Cooker)
+
+Short ribs cook slowly with carrots, onion and tomatoes in a red wine sauce.
+
+**Prep time:** 15 minutes · **Cook time:** LOW 6–8 hours · **Total time:** Up to 8 hours 15 minutes
+
+#### Ingredients
+
+- ¼ cup beef tallow (plus 1–2 tablespoons if needed)
+- Beef short ribs
+- Yellow onion, coarsely chopped
+- 4 cloves garlic, diced
+- 9 carrots, coarsely chopped
+- A generous splash of dry red wine
+- 1 can organic crushed tomatoes
+- Salt and pepper, to taste
+- 3–4 bay leaves
+- Water, as needed
+
+#### Instructions
+
+1. Melt some of the tallow in a Dutch oven or skillet over medium-high heat. If it begins to smoke, lower the heat to medium.
+2. Brown the short ribs for a few minutes per side, then remove them to a plate.
+3. Add the onion and carrots to the pan and stir for 3–5 minutes. Add another tablespoon or two of tallow if needed.
+4. Add the garlic, salt, pepper, wine and crushed tomatoes. Stir to combine.
+5. Add enough water to cover the vegetables. Increase the heat to high and let the liquid reduce for 5–10 minutes.
+6. Transfer the vegetables and cooking liquid to the slow cooker. Add the bay leaves and nestle the ribs into the vegetables. The liquid should come about halfway up the ribs, leaving their tops exposed; add water if needed.
+7. Cover and cook on LOW for 6–8 hours.
 
 ## Breads and Baked Goods
 
