@@ -20,6 +20,7 @@
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
+  - [Flourless Cookies with Fermented Nut Butter](#flourless-cookies-with-fermented-nut-butter)
 - [Breakfast](#breakfast)
   - [Granola in a Crock Pot](#granola-in-a-crock-pot)
 - [Frostings](#frostings)
@@ -867,6 +868,29 @@ Ginger and maple pair beautifully together in these gingerbread cookies with ein
 4. Turn the dough out onto a piece of parchment paper or plastic wrap, wrap the dough well and refrigerate it for 1 hour.
 5. Heat the oven to 350°F and line two baking sheets with parchment paper.
 6. Turn the chilled dough out onto a floured work surface, and roll it out until it's about ¼-inch thick. Cut out the cookies, and place them on the lined baking sheets. Bake the cookies about 10 minutes. Allow the cookies to cool for 5 minutes on their baking sheets, and then transfer them to a wire rack to cool completely before serving.
+
+### Flourless Cookies with Fermented Nut Butter
+
+A grain-free cookie made with fermented nut butter.
+
+**Prep time:** 5 minutes · **Bake time:** 12 minutes · **Total time:** 17 minutes · **Temperature:** 350°F
+
+#### Ingredients
+
+- 28 oz (about 3 cups) [fermented nut butter](#nut-butter-from-fermented-nuts)
+- 1 cup date syrup or honey
+- 1 teaspoon vanilla extract
+- 3 eggs
+- 1½ teaspoons baking soda
+- 1½ teaspoons salt
+
+#### Instructions
+
+1. Preheat the oven to 350°F.
+2. Add all ingredients to a mixing bowl and stir with a wooden spoon until a cookie dough forms.
+3. Roll the dough into balls and place them on a baking sheet. If desired, press the tops with a fork to make a crisscross pattern.
+4. Bake for 12 minutes.
+5. Let the cookies cool completely on the pan before handling them so they hold their shape.
 
 ## Breakfast
 
