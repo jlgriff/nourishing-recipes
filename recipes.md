@@ -10,7 +10,7 @@
   - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
   - [Beef and Pork Stew (Farmhouse Style)](#beef-and-pork-stew-farmhouse-style)
   - [Lentil Stew with Beef or Pork (Slow Cooker)](#lentil-stew-with-beef-or-pork-slow-cooker)
-  - [Beef Pot Roast with Winter Root Vegetables](#beef-pot-roast-with-winter-root-vegetables)
+  - [Beef Pot Roast with Root Vegetables (Slow Cooker)](#beef-pot-roast-with-root-vegetables-slow-cooker)
   - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
@@ -362,33 +362,48 @@ Choose one of the following fresh, uncured cuts.
 - French green lentils hold their shape better than ordinary green or brown lentils.
 - For firmer lentils and vegetables, add them during the final 3–4 hours on LOW rather than at the beginning, allowing extra time if necessary.
 
-### Beef Pot Roast with Winter Root Vegetables
+### Beef Pot Roast with Root Vegetables (Slow Cooker)
 
-Beef round roast and winter roots bake together in red wine and broth. Adapted from [Nourished Kitchen](https://nourishedkitchen.com/beef-pot-roast/).
+Beef round roast and root vegetables cook together in red wine and broth. Adapted from [Nourished Kitchen](https://nourishedkitchen.com/beef-pot-roast/).
 
-**Prep time:** 5 minutes · **Cook time:** 4 hours · **Total time:** 4 hours 5 minutes
+**Prep:** Salt the beef the day before · **Cook:** Slow-cook until fork-tender
 
 #### Ingredients
 
 - 2 tablespoons salted butter
 - 2½–3 pounds beef round roast
+- Salt, for seasoning the beef
+- Ground black pepper, for seasoning the beef
+- Paprika, for seasoning the beef
 - 5 carrots, peeled and cut into bite-sized pieces
 - 3 medium parsnips, peeled and cut into bite-sized pieces
 - 2 medium turnips, peeled and cut into bite-sized pieces
-- 2 tablespoons whole black peppercorns
+- Baby Yukon Gold potatoes
+- 4 celery ribs, chopped
+- 1 yellow onion, chopped
+- 2 leeks, white and yellow parts only, thinly sliced and rinsed (or green onions)
+- 4 garlic cloves
+- 2 tablespoons tomato paste
 - 2 bay leaves
 - 1 bunch thyme
 - 1½ cups red wine, preferably Cabernet Sauvignon
 - 1 cup bone broth, preferably homemade
 - 1 bunch fresh parsley, finely chopped
 
+##### Gravy
+
+- Softened butter and flour
+- 1 tablespoon red wine vinegar
+- Worcestershire sauce
+
 #### Instructions
 
-1. Preheat the oven to 325°F.
-2. Melt the butter in a heavy oven-safe Dutch oven or clay baker. Brown the roast on every side, then lift it out of the pot.
-3. Add the carrots, parsnips and turnips to the pot. Set the roast back over the vegetables and add the bay leaves, thyme and whole peppercorns.
-4. Pour in the wine and bone broth. Cover the pot and bake for 3–4 hours.
-5. Remove from the oven and finish with the chopped parsley.
+1. **The day before:** Salt the roast on all sides. Place it on a rack over a tray and refrigerate overnight.
+2. **Sear the beef:** The next day, season the beef with ground black pepper and paprika. Melt the 2 tablespoons of salted butter in a skillet and sear the roast on all sides. Transfer it to the slow cooker.
+3. **Add the vegetables:** Add the carrots, parsnips, turnips, potatoes, celery, onion, leeks or green onions, and garlic to the slow cooker. Stir the tomato paste into the red wine and pour it in with the bone broth. Add the bay leaves and thyme.
+4. **Slow-cook:** Cover and cook until the beef is fork-tender.
+5. **Make the gravy:** Transfer the beef and vegetables to a platter. Pour the cooking liquid into a saucepan and bring it to a simmer. Mix the softened butter and flour into a smooth paste, then whisk it into the simmering liquid until the gravy thickens. Stir in the red wine vinegar and Worcestershire sauce.
+6. **Serve:** Spoon the gravy over the roast and vegetables, then finish with the chopped parsley.
 
 ### White Bean Soup with Pork or Beef (Slow Cooker)
 

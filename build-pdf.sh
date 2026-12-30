@@ -348,6 +348,16 @@ li:last-child { margin-bottom: 0; }
 #granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
+#beef-pot-roast-with-root-vegetables-slow-cooker > section:is([id="ingredients"], [id^="ingredients-"]) {
+  padding-block: 8pt;
+  font: 10.7pt/1.25 var(--text);
+}
+#beef-pot-roast-with-root-vegetables-slow-cooker > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
+  margin-top: 5pt;
+}
+#beef-pot-roast-with-root-vegetables-slow-cooker > section:is([id="ingredients"], [id^="ingredients-"]) li {
+  margin-bottom: 1.5pt;
+}
 :is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker, #white-bean-soup-with-pork-or-beef-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) {
   padding-block: 8pt;
   break-inside: avoid;
@@ -374,6 +384,9 @@ li:last-child { margin-bottom: 0; }
   }
   section.level3:has(> section:is([id="instructions"], [id^="instructions-"]) > ol > li:only-child) {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+  #beef-pot-roast-with-root-vegetables-slow-cooker {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   }
   section:is(.level3, .level4) > * { grid-column: 1 / -1; }
   section:is(.level3, .level4) > section:is([id="ingredients"], [id^="ingredients-"]) +
