@@ -5,9 +5,10 @@
 - [Main Dishes](#main-dishes)
   - [Sloppy Joes without Ketchup](#sloppy-joes-without-ketchup)
   - [Beef Stock and Vegetable Soup](#beef-stock-and-vegetable-soup)
-- [Baked Goods](#baked-goods)
+- [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
+  - [Tortillas with Einkorn and Instant Yeast](#tortillas-with-einkorn-and-instant-yeast)
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
@@ -146,7 +147,7 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 4. Bring to a boil, (add the flour slurry if wanting a thicker soup), gently simmer for 20–30 minutes, until the vegetables are tender.
 5. Adjust salt and seasonings to taste.
 
-## Baked Goods
+## Breads and Baked Goods
 
 ### Fruit Muffins with Maple and Cinnamon
 
@@ -221,6 +222,40 @@ By Jennifer Hall.
 7. **Freeze:** Place in freezer for 5-10 minutes prior to baking, this ensures the biscuit structure will set before the butter begins to melt.
 8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
+
+### Tortillas with Einkorn and Instant Yeast
+
+Soft tortillas with same-day or overnight fermentation options.
+
+**Yield:** 16 tortillas
+
+#### Ingredients
+
+- 600 g all-purpose einkorn flour (5 cups)
+- 355 g warm water (1½ cups)
+- ¾ teaspoon instant yeast
+- 13 g fine sea salt (2 teaspoons)
+- 3 tablespoons olive oil
+
+#### Instructions
+
+1. **Mix:** Combine the flour, instant yeast and salt in your stand mixer bowl.
+2. **Add water:** Using the paddle attachment on low speed, gradually add the warm water. Mix for 1–2 minutes.
+3. **Add oil:** Mix in the olive oil until fully incorporated.
+4. **Shape:** Briefly knead by hand and form into a ball. The dough should be soft and slightly sticky.
+5. **Ferment:** Cover and let rise using one of the methods below.
+6. **Divide:** Separate into 16 portions, approximately 63 g each.
+7. **Rest:** Shape into balls, cover and rest for 15–20 minutes.
+8. **Roll:** Roll thinly on a lightly floured surface, lifting and flipping the dough between passes.
+9. **Cook:** Place in a preheated cast-iron skillet over medium heat. Flip when bubbles and golden spots appear. Flip again to encourage puffing.
+10. **Steam:** Stack immediately under a clean kitchen towel to maintain softness.
+
+#### Fermentation options
+
+| Method | Resting time | Expected result |
+| :--- | :--- | :--- |
+| Same day | 1–2 hours | Mild flavor, soft texture |
+| Overnight refrigerator | 8–16 hours | More developed flavor and hydrated dough |
 
 ### Vanilla Cake with Einkorn
 
