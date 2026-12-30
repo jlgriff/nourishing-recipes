@@ -29,6 +29,7 @@
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
   - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
+  - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
 - [Spice Blends](#spice-blends)
   - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
@@ -1011,6 +1012,30 @@ An easy mayonnaise made with an immersion blender.
 4. If the mayonnaise is not thickening, cool it in the freezer for a few minutes, then try again.
 5. Scrape down the sides and blend until thick and creamy. Taste and adjust the salt and acid; add an optional splash of lemon juice if desired.
 6. Cover the jar and refrigerate for up to 2 weeks.
+
+### Mayonnaise with Olive and Coconut Oils
+
+An immersion blender mayonnaise made with egg yolks and honey.
+
+**Prep time:** 5 minutes · **Total time:** 5 minutes
+
+#### Ingredients
+
+- 3 raw egg yolks
+- ½ teaspoon salt
+- 1 tablespoon apple cider vinegar or lemon juice
+- 2 teaspoons raw honey
+- ½ cup olive oil
+- ½ cup melted coconut oil
+- 1 teaspoon mustard powder or prepared mustard
+- Optional: ⅓ cup homemade pickle juice or ⅓ cup whey (probiotic liquid)
+
+#### Instructions
+
+1. Add the egg yolks, salt, mustard, vinegar or lemon juice, and honey to a wide-mouth quart mason jar. Carefully pour the olive oil and melted coconut oil over the other ingredients.
+2. Submerge the immersion blender all the way into the jar so the blade rests on the bottom.
+3. Pulse a few times, then turn on the blender while slowly lifting it up and down. Blend for a few minutes, until the ingredients emulsify, then blend throughout until completely combined.
+4. Optional: Add the pickle juice or whey and blend. Let the mayonnaise sit on the counter for a few hours to ferment before refrigerating.
 
 ## Spice Blends
 

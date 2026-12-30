@@ -186,7 +186,7 @@ li::marker { color: var(--forest); }
 a { color: inherit; }
 #table-of-contents { margin-top: 0.2in; }
 #table-of-contents > h2 {
-  margin-bottom: 9pt;
+  margin-bottom: 6pt;
   font: italic 23pt/1.2 var(--display);
   color: var(--forest);
   letter-spacing: normal;
@@ -197,7 +197,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: 31% 1fr;
   align-items: baseline;
-  padding-block: 2pt;
+  padding-block: 1pt;
   margin: 0;
   border-top: 0.6pt solid var(--rule);
 }
@@ -224,7 +224,7 @@ a { color: inherit; }
 }
 #table-of-contents ul ul li:last-child { margin-bottom: 0; }
 #table-of-contents > p {
-  margin: 7pt 0 3pt;
+  margin: 5pt 0 3pt;
   color: var(--forest);
   font: 700 9pt/1.2 var(--sans);
   letter-spacing: 0.04em;
