@@ -25,6 +25,7 @@
   - [Ermine Frosting with Vanilla and Einkorn](#ermine-frosting-with-vanilla-and-einkorn)
 - [Dairy](#dairy)
   - [Cottage Cheese from Raw Milk](#cottage-cheese-from-raw-milk)
+  - [Yogurt from Raw Milk (24 Hours, No Preheating)](#yogurt-from-raw-milk-24-hours-no-preheating)
 - [Sauces](#sauces)
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
@@ -940,6 +941,25 @@ This soft, creamy cheese is rich in protein and incredibly versatile.
 #### Notes
 
 **Storage:** Store your raw milk cottage cheese in an airtight container in the fridge for up to 5–7 days. For best flavor and texture, enjoy it fresh within the first few days.
+
+### Yogurt from Raw Milk (24 Hours, No Preheating)
+
+Make raw milk yogurt in a mason jar yogurt maker without heating the milk first.
+
+**Prep time:** 5 minutes · **Incubation:** 24 hours · **Total time:** 1 day 5 minutes
+
+#### Ingredients
+
+- 8 oz plain yogurt with no additives (for the first batch; use ½ cup yogurt from the previous batch thereafter)
+- ½ gallon raw milk
+
+#### Instructions
+
+1. Pour the raw milk into one or more clean mason jars that fit the yogurt maker, leaving room for the yogurt starter. Add the plain yogurt for the first batch, dividing it among the jars if needed. For later batches, use ½ cup yogurt reserved from the previous batch.
+2. Mix well with a clean spoon and close the jars. Place them in the mason jar yogurt maker, adding water if the maker requires it.
+3. Close the yogurt maker, plug it in and leave it on the kitchen counter for 24 hours.
+4. Remove the jars and refrigerate the yogurt.
+5. To start the next batch, transfer ½ cup of the finished yogurt to a new, clean mason jar. Add fresh raw milk, mix with a clean spoon and repeat the 24-hour incubation. Use additional jars if needed to hold the full ½-gallon batch. Keep the jars and utensils clean.
 
 ## Sauces
 
