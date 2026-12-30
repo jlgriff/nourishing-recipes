@@ -187,7 +187,7 @@ a { color: inherit; }
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0 0 4pt; font: 15pt/1.25 var(--display); }
+#table-of-contents ul ul li { margin: 0 0 3pt; font: 14pt/1.2 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;

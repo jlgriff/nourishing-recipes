@@ -5,6 +5,8 @@
 - [Main Dishes](#main-dishes)
   - [Sloppy Joes without Ketchup](#sloppy-joes-without-ketchup)
   - [Beef Stock and Vegetable Soup](#beef-stock-and-vegetable-soup)
+  - [Beef Goulash](#beef-goulash)
+  - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -146,6 +148,53 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 3. Add the homemade stock, meat, potatoes and seasonings.
 4. Bring to a boil, (add the flour slurry if wanting a thicker soup), gently simmer for 20–30 minutes, until the vegetables are tender.
 5. Adjust salt and seasonings to taste.
+
+### Beef Goulash
+
+A traditional, slowly simmered stew of paprika and beef is spiked with caraway seeds and served over heirloom einkorn wheat spaetzle. See [Spaetzle with Einkorn](#spaetzle-with-einkorn).
+
+**Prep time:** 30 minutes · **Cook time:** 2 hours 30 minutes · **Total time:** 3 hours
+
+#### Ingredients
+
+- 3 tablespoons lard
+- 3 yellow onions, chopped fine
+- ¼ cup sweet paprika
+- 2 tablespoons caraway seeds
+- 2 pounds beef chuck roast
+- 1 cup beef bone broth
+- 1 tablespoon red wine vinegar
+- A dash of heavy cream, to finish
+- Chopped flat-leaf parsley, to serve
+
+#### Instructions
+
+1. Heat the oven to 275°F.
+2. Melt the lard in a Dutch oven over medium-high heat. Toss in the chopped onion and let it sizzle in the hot fat until it releases its fragrance and turns translucent, about 4 minutes. Turn down the heat to medium-low and continue cooking the onion, stirring from time to time, until the onion browns and begins to caramelize at its edges, about 20 minutes further.
+3. Stir the paprika and caraway seeds into the onion, and then stir in the cubed beef, stirring constantly to prevent the paprika from burning. Cook the beef in the onions and spices about 4 minutes, then stir in the beef bone broth and vinegar.
+4. Cover the pot and transfer it to the oven. Allow it to cook in the oven until the beef is tender, about 2½ to 3 hours.
+5. Remove the goulash from the oven and stir in a dash of heavy cream. Plate the [spaetzle](#spaetzle-with-einkorn), serve the goulash over it, sprinkle with chopped parsley and serve.
+
+### Spaetzle with Einkorn
+
+Heirloom einkorn wheat spaetzle to serve beneath [Beef Goulash](#beef-goulash).
+
+**Equipment:** Spaetzle press or colander
+
+#### Ingredients
+
+- 3 cups all-purpose einkorn flour
+- ¼ teaspoon fine sea salt
+- 2 eggs
+- 1 cup water
+- 2 tablespoons salted butter
+- A few tablespoons additional butter, for the skillet
+
+#### Instructions
+
+1. Dump the flour into a large mixing bowl and stir in the salt. Make a well in the center of the flour, and crack the eggs into the well. Beat the eggs into the flour, and as you beat the eggs, alternately beat in the water and the melted butter. Continue beating the batter until thoroughly mixed, and fine bubbles begin to appear.
+2. Heat a stockpot full of water to a boil, then transfer the spaetzle batter to a colander or spaetzle press and press the batter through into the boiling water. Drain the spaetzle in another colander.
+3. Melt a few tablespoons additional butter in a cast-iron pan. Toss the spaetzle into the hot butter and warm it through.
 
 ## Breads and Baked Goods
 
