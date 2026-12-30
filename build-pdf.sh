@@ -134,16 +134,16 @@ h3 {
   font: 10pt/1.45 var(--sans);
 }
 .level3 > p > strong { color: var(--forest); }
-#einkorn-cheddar-drop-biscuits > h3 { margin-bottom: 4pt; }
-#einkorn-cheddar-drop-biscuits > p { margin-bottom: 5pt; }
-#einkorn-cheddar-drop-biscuits > p:has(> strong:first-child) {
+#cheddar-drop-biscuits-with-einkorn > h3 { margin-bottom: 4pt; }
+#cheddar-drop-biscuits-with-einkorn > p { margin-bottom: 5pt; }
+#cheddar-drop-biscuits-with-einkorn > p:has(> strong:first-child) {
   padding: 0;
   border: 0;
   margin: 0 0 4pt;
   font: 10pt/1.3 var(--sans);
 }
-#einkorn-cheddar-drop-biscuits > p:last-of-type { margin-bottom: 12pt; }
-#easy-homemade-raw-milk-cottage-cheese > p:has(> strong:first-child) {
+#cheddar-drop-biscuits-with-einkorn > p:last-of-type { margin-bottom: 12pt; }
+#cottage-cheese-from-raw-milk > p:has(> strong:first-child) {
   padding-block: 5pt;
   margin-bottom: 8pt;
 }
@@ -238,19 +238,19 @@ section:is([id="ingredients"], [id^="ingredients-"], [id="instructions"], [id^="
 }
 section:is([id="ingredients"], [id^="ingredients-"]) > .level5 > h5 { font: 700 10.7pt/1.25 var(--text); margin: 0 0 3pt; }
 section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 { margin-top: 8pt; }
-#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
+#cinnamon-rolls-with-einkorn > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 {
   break-inside: avoid;
 }
-#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) {
+#cinnamon-rolls-with-einkorn > section:is([id="ingredients"], [id^="ingredients-"]) {
   padding-block: 8pt;
 }
-#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+#cinnamon-rolls-with-einkorn > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
   margin-top: 5pt;
 }
-#gooey-einkorn-cinnamon-rolls > section:is([id="ingredients"], [id^="ingredients-"]) li {
+#cinnamon-rolls-with-einkorn > section:is([id="ingredients"], [id^="ingredients-"]) li {
   margin-bottom: 1.5pt;
 }
-#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) {
+#cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) {
   font: 11.3pt/1.32 var(--text);
 }
 section:is([id="ingredients"], [id^="ingredients-"]) ul { padding-inline-start: 10pt; }
@@ -288,48 +288,48 @@ section.level3:has(> section.level4 > table) > section.level4:has(> ol) {
   padding-top: 6pt;
 }
 section.level3:has(> section.level4 > table) > section.level4:has(> ol) li { margin-bottom: 3pt; }
-#einkorn-cheddar-drop-biscuits > section.level4:has(> ol) ol {
+#cheddar-drop-biscuits-with-einkorn > section.level4:has(> ol) ol {
   font: 11pt/1.25 var(--text);
 }
 ol { padding-inline-start: 1.55em; }
 ol > li { margin-bottom: 6pt; padding-left: 2pt; }
 ol > li::marker { font: 700 10pt var(--sans); }
 li:last-child { margin-bottom: 0; }
-#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) {
+#cottage-cheese-from-raw-milk > section:is([id="instructions"], [id^="instructions-"]) {
   padding-top: 7pt;
   font: 11.2pt/1.3 var(--text);
 }
-#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) > h4 {
+#cottage-cheese-from-raw-milk > section:is([id="instructions"], [id^="instructions-"]) > h4 {
   margin-bottom: 6pt;
 }
-#easy-homemade-raw-milk-cottage-cheese > section:is([id="instructions"], [id^="instructions-"]) ol > li {
+#cottage-cheese-from-raw-milk > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
-#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) {
+#granola-in-a-crock-pot > section:is([id="ingredients"], [id^="ingredients-"]) {
   padding-block: 8pt;
   font: 10.7pt/1.25 var(--text);
 }
-#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+#granola-in-a-crock-pot > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
   margin-top: 5pt;
 }
-#crock-pot-soft-granola > section:is([id="ingredients"], [id^="ingredients-"]) li {
+#granola-in-a-crock-pot > section:is([id="ingredients"], [id^="ingredients-"]) li {
   margin-bottom: 1pt;
 }
-#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) {
+#granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) {
   padding-top: 7pt;
   font: 11.2pt/1.3 var(--text);
 }
-#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) > h4 {
+#granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) > h4 {
   margin-bottom: 6pt;
 }
-#crock-pot-soft-granola > section:is([id="instructions"], [id^="instructions-"]) ol > li {
+#granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
-#gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
-#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
-#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
-#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) ol > li { margin-bottom: 3pt; }
-#gooey-einkorn-cinnamon-rolls section:is([id="instructions"], [id^="instructions-"]) ol > li:last-child { margin-bottom: 0; }
+#cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
+#cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) { padding-top: 6pt; }
+#cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) > h5 { margin-bottom: 6pt; }
+#cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) ol > li { margin-bottom: 3pt; }
+#cinnamon-rolls-with-einkorn section:is([id="instructions"], [id^="instructions-"]) ol > li:last-child { margin-bottom: 0; }
 @media (min-width: 6in) {
   section:is(.level3, .level4):has(> section:is([id="ingredients"], [id^="ingredients-"]) +
                        section:is([id="instructions"], [id^="instructions-"])) {
@@ -346,17 +346,17 @@ li:last-child { margin-bottom: 0; }
     section:is([id="instructions"], [id^="instructions-"]) { grid-column: 2; }
   section:is(.level3, .level4) > section:is([id="ingredients"], [id^="ingredients-"]):has(+
     section:is([id="instructions"], [id^="instructions-"])) { grid-column: 1; }
-  #gluten-free-maple-cinnamon-fruit-muffins,
-  #einkorn-cheddar-drop-biscuits,
-  #crock-pot-soft-granola,
-  #easy-homemade-raw-milk-cottage-cheese { display: block; }
+  #fruit-muffins-with-maple-and-cinnamon,
+  #cheddar-drop-biscuits-with-einkorn,
+  #granola-in-a-crock-pot,
+  #cottage-cheese-from-raw-milk { display: block; }
 }
 @media print {
   body { max-width: none; margin: 0; padding: 0; }
   section.level2 + section.level2,
   section.level3 + section.level3,
   section.level4[id^="stage-"] + section.level4[id^="stage-"] { break-before: page; }
-  #gooey-einkorn-cinnamon-rolls > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
+  #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
     break-before: auto;
   }
   h1, h2, h3, h4, h5 { break-after: avoid; }

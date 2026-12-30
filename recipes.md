@@ -3,25 +3,25 @@
 ## Table of Contents
 
 - [Main Dishes](#main-dishes)
-  - [Homemade Sloppy Joes (No Ketchup)](#homemade-sloppy-joes-no-ketchup)
-  - [Beef Stock & Beef Soup](#beef-stock--beef-soup)
+  - [Sloppy Joes without Ketchup](#sloppy-joes-without-ketchup)
+  - [Beef Stock and Vegetable Soup](#beef-stock-and-vegetable-soup)
 - [Baked Goods](#baked-goods)
-  - [Gluten-Free Maple Cinnamon Fruit Muffins](#gluten-free-maple-cinnamon-fruit-muffins)
-  - [Einkorn Cheddar Drop Biscuits](#einkorn-cheddar-drop-biscuits)
-  - [Vanilla Einkorn Cake](#vanilla-einkorn-cake)
-  - [Gooey Einkorn Cinnamon Rolls](#gooey-einkorn-cinnamon-rolls)
-  - [Einkorn Gingerbread Cookies](#einkorn-gingerbread-cookies)
+  - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
+  - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
+  - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
+  - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
+  - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
 - [Breakfast](#breakfast)
-  - [Crock Pot Soft Granola](#crock-pot-soft-granola)
+  - [Granola in a Crock Pot](#granola-in-a-crock-pot)
 - [Frostings](#frostings)
-  - [Vanilla Einkorn Ermine Frosting](#vanilla-einkorn-ermine-frosting)
+  - [Ermine Frosting with Vanilla and Einkorn](#ermine-frosting-with-vanilla-and-einkorn)
 - [Dairy](#dairy)
-  - [Easy Homemade Raw Milk Cottage Cheese](#easy-homemade-raw-milk-cottage-cheese)
+  - [Cottage Cheese from Raw Milk](#cottage-cheese-from-raw-milk)
 - [Sauces](#sauces)
-  - [Homemade Maple BBQ Sauce Recipe](#homemade-maple-bbq-sauce-recipe)
-  - [Bacon Mayonnaise](#bacon-mayonnaise)
+  - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
+  - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
 - [Spice Blends](#spice-blends)
-  - [Old Bay Seasoning](#old-bay-seasoning)
+  - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
 **Quick kitchen conversions · U.S. measures; metric values rounded**
 
@@ -36,7 +36,7 @@
 
 ## Main Dishes
 
-### Homemade Sloppy Joes (No Ketchup)
+### Sloppy Joes without Ketchup
 
 Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli mustard and natural sweetness. No ketchup or tomato paste.
 
@@ -82,7 +82,7 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 6. **Taste and adjust:** Adjust salt, sweetness and acidity as needed.
 7. **Serve:** Spoon onto toasted, buttered burger buns.
 
-### Beef Stock & Beef Soup
+### Beef Stock and Vegetable Soup
 
 **Prep time:** 20 minutes · **Cook time:** 3–4 hours · **Servings:** 6–8
 
@@ -148,9 +148,9 @@ Beef-forward sloppy joes with homemade beef stock, mild tomato flavor, deli must
 
 ## Baked Goods
 
-### Gluten-Free Maple Cinnamon Fruit Muffins
+### Fruit Muffins with Maple and Cinnamon
 
-Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pear or other fruit.
+Gluten-free. Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh pear or other fruit.
 
 **Prep time:** 15 minutes · **Bake time:** 15 minutes · **Temperature:** 375°F · **Yield:** 12 muffins (1×) or 24 muffins (2×)
 
@@ -184,7 +184,7 @@ Naturally sweetened with maple syrup, made with oat flour, sour cream and fresh 
 8. Bake for 15 minutes, or until a toothpick comes out without wet batter.
 9. Cool in the pan for 15 minutes before removing.
 
-### Einkorn Cheddar Drop Biscuits
+### Cheddar Drop Biscuits with Einkorn
 
 By Jennifer Hall.
 
@@ -222,7 +222,7 @@ By Jennifer Hall.
 8. **Bake:** At 425°F for 13 minutes, or until the tops are golden and the edges are crispy and the knife inserted into the center comes out clean.
 9. **Serve warm:** Enjoy your soft, fluffy Einkorn cheddar drop Biscuits, perfect for breakfast, brunch or side dish for dinner.
 
-### Vanilla Einkorn Cake
+### Vanilla Cake with Einkorn
 
 **Bake time:** 40–45 minutes · **Temperature:** 350°F
 
@@ -252,7 +252,7 @@ By Jennifer Hall.
 9. Pour the batter evenly into your pans. Bang the cake firmly on the counter (keep pan flat) to make sure there are no air pockets.
 10. Bake for 40 to 45 minutes or until a toothpick cake comes out clean.
 
-### Gooey Einkorn Cinnamon Rolls
+### Cinnamon Rolls with Einkorn
 
 Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and slow-fermented einkorn dough. Baked ahead, gently reheated with heavy cream the next day, and finished with a generous layer of vanilla cream cheese icing.
 
@@ -442,9 +442,9 @@ Buttery, melt-in-your-mouth cinnamon rolls made with orange juice, panela and sl
 
     Serve immediately.
 
-### Einkorn Gingerbread Cookies
+### Gingerbread Cookies with Einkorn
 
-Ginger and maple pair beautifully together in this easy recipe for Einkorn Gingerbread Cookies. A touch of orange extract complements the powdered ginger, cinnamon and nutmeg. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
+Ginger and maple pair beautifully together in these gingerbread cookies with einkorn. A touch of orange extract complements the powdered ginger, cinnamon and nutmeg. They will keep in an airtight container up to two weeks after baking, and, because they store well, you can give them to friends, family and neighbors as gifts.
 
 **Prep time:** 20 minutes · **Cook time:** 10 minutes · **Total time:** 1 hour 30 minutes
 
@@ -474,7 +474,7 @@ Ginger and maple pair beautifully together in this easy recipe for Einkorn Ginge
 
 ## Breakfast
 
-### Crock Pot Soft Granola
+### Granola in a Crock Pot
 
 By Kathleen Pope. Soft, hearty and chewy granola, delicious with milk or in a yogurt bowl or parfait. Easily customizable to your tastes.
 
@@ -514,7 +514,7 @@ By Kathleen Pope. Soft, hearty and chewy granola, delicious with milk or in a yo
 
 ## Frostings
 
-### Vanilla Einkorn Ermine Frosting
+### Ermine Frosting with Vanilla and Einkorn
 
 Light, silky and less sweet than traditional buttercream. No powdered sugar or eggs required.
 
@@ -551,7 +551,7 @@ Light, silky and less sweet than traditional buttercream. No powdered sugar or e
 
 ## Dairy
 
-### Easy Homemade Raw Milk Cottage Cheese
+### Cottage Cheese from Raw Milk
 
 This soft, creamy cheese is rich in protein and incredibly versatile.
 
@@ -580,7 +580,7 @@ This soft, creamy cheese is rich in protein and incredibly versatile.
 
 ## Sauces
 
-### Homemade Maple BBQ Sauce Recipe
+### BBQ Sauce with Maple
 
 #### Ingredients
 
@@ -605,7 +605,7 @@ This soft, creamy cheese is rich in protein and incredibly versatile.
 2. Continue to mix and simmer for 10-15 minutes so all the ingredients can meld together.
 3. Transfer to a jar and store in the refrigerator for up to several weeks. You can also freeze it for longer storage.
 
-### Bacon Mayonnaise
+### Mayonnaise with Bacon Fat
 
 By Maria. A thick, savory mayonnaise made with leftover bacon fat.
 
@@ -630,7 +630,7 @@ Do not raise the immersion blender too soon or too quickly. Incorporating too mu
 
 ## Spice Blends
 
-### Old Bay Seasoning
+### Seasoning Blend (Old Bay Style)
 
 #### Ingredients
 
