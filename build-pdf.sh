@@ -101,7 +101,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 2.1in;
+  min-height: 1.9in;
   display: flex;
   align-items: center;
   padding: 0.2in 40% 0.28in 0.34in;
@@ -184,7 +184,7 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.25in; }
+#table-of-contents { margin-top: 0.2in; }
 #table-of-contents > h2 {
   margin-bottom: 9pt;
   font: italic 23pt/1.2 var(--display);
@@ -348,15 +348,15 @@ li:last-child { margin-bottom: 0; }
 #granola-in-a-crock-pot > section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 3pt;
 }
-#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) {
   padding-block: 8pt;
   break-inside: avoid;
   font: 10.7pt/1.25 var(--text);
 }
-#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) > .level5 + .level5 {
   margin-top: 5pt;
 }
-#beef-and-pork-stew-farmhouse-style > section:is([id="ingredients"], [id^="ingredients-"]) li {
+:is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="ingredients"], [id^="ingredients-"]) li {
   margin-bottom: 1.5pt;
 }
 #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] > h4 { margin-bottom: 6pt; }
@@ -384,6 +384,7 @@ li:last-child { margin-bottom: 0; }
   #cheddar-drop-biscuits-with-einkorn,
   #granola-in-a-crock-pot,
   #beef-and-pork-stew-farmhouse-style,
+  #lentil-stew-with-beef-or-pork-slow-cooker,
   #cottage-cheese-from-raw-milk { display: block; }
 }
 @media print {
@@ -394,7 +395,7 @@ li:last-child { margin-bottom: 0; }
   #cinnamon-rolls-with-einkorn > section.level4[id^="stage-"] + section.level4[id^="stage-"] {
     break-before: auto;
   }
-  #beef-and-pork-stew-farmhouse-style > section:is([id="instructions"], [id^="instructions-"]) {
+  :is(#beef-and-pork-stew-farmhouse-style, #lentil-stew-with-beef-or-pork-slow-cooker) > section:is([id="instructions"], [id^="instructions-"]) {
     break-before: page;
   }
   h1, h2, h3, h4, h5 { break-after: avoid; }

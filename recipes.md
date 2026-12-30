@@ -9,6 +9,7 @@
   - [Beef Goulash](#beef-goulash)
   - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
   - [Beef and Pork Stew (Farmhouse Style)](#beef-and-pork-stew-farmhouse-style)
+  - [Lentil Stew with Beef or Pork (Slow Cooker)](#lentil-stew-with-beef-or-pork-slow-cooker)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -298,6 +299,66 @@ Adapted from Nourished Kitchen's Beef and Bacon Stew, using fresh, uncured pork 
 - Spare ribs: Excellent for adding richness and flavor from the bones.
 - Smoked paprika: Adds some of the smoky flavor that fresh pork lacks.
 - Without wine: Substitute 2 additional cups of beef bone broth and 1–2 tablespoons of red wine vinegar.
+
+### Lentil Stew with Beef or Pork (Slow Cooker)
+
+Adapted from Nourished Kitchen's Lentil Stew.
+
+**Servings:** 8 · **Prep time:** 15–20 minutes · **Cook time:** LOW 7–9 hours or HIGH 4–5 hours · **Slow cooker size:** 6 quarts or larger
+
+#### Ingredients
+
+Choose one of the following fresh, uncured cuts.
+
+##### Beef cuts
+
+- Beef stew meat — 1½–2 lbs
+- Chuck roast — 1½–2 lbs
+- Beef neck meat — 1½–2 lbs
+- Beef shank — 2½ lbs bone-in
+- Beef cheek — 1½–2 lbs
+- Brisket — 1½–2 lbs
+- Short ribs — 2½ lbs bone-in
+- Oxtail — 2½–3 lbs
+
+##### Pork cuts
+
+- Pork stew meat — 1½–2 lbs
+- Pork shoulder — 1½–2 lbs
+- Picnic shoulder — 1½–2 lbs boneless
+- Pork neck meat — 1½–2 lbs
+- Fresh ham hock — 2–3 lbs bone-in
+- Pork belly or jowl — ½ lb combined with 1–1½ lbs of leaner stew meat
+
+##### Remaining ingredients
+
+- 2 cups dry French green lentils
+- 7–8 cups bone broth
+- 1–2 tablespoons lard, tallow or olive oil
+- 1 yellow onion, diced
+- 1 medium celeriac, peeled and diced (or 3 celery stalks)
+- 2 medium carrots, diced
+- 2 medium parsnips, diced
+- 1 bunch mustard greens, kale or spinach, chopped
+- 2 bay leaves
+- ½–1 teaspoon smoked paprika
+- 1 teaspoon fine sea salt, or to taste
+- ½ teaspoon black pepper
+- Crushed red pepper flakes, optional
+
+#### Instructions
+
+1. **Brown the meat.** Heat lard, tallow or olive oil in a skillet. Brown the thawed meat on all sides and transfer to the slow cooker.
+2. **Sauté the onion.** Cook in the same skillet until softened. Add the smoked paprika and a splash of broth, scraping up the browned bits. Transfer everything to the slow cooker.
+3. **Add the remaining ingredients.** Add the rinsed dry lentils, root vegetables, broth, bay leaves, salt and pepper. Reserve the leafy greens.
+4. **Slow-cook.** Cover and cook on LOW for 7–9 hours or HIGH for 4–5 hours, until the meat is fork-tender and the lentils are soft. Oxtail and ham hocks may require longer.
+5. **Remove bones.** If using bone-in cuts, remove the bones and return the shredded meat to the stew.
+6. **Finish.** Stir in the leafy greens during the last 15–30 minutes. Remove the bay leaves and adjust the seasoning.
+
+#### Notes
+
+- French green lentils hold their shape better than ordinary green or brown lentils.
+- For firmer lentils and vegetables, add them during the final 3–4 hours on LOW rather than at the beginning, allowing extra time if necessary.
 
 ## Breads and Baked Goods
 
