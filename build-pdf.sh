@@ -79,8 +79,8 @@ cat > "$build_dir/print.css" <<'CSS'
   }
 }
 @page :first {
-  margin-top: 0.35in;
-  margin-bottom: 0.55in;
+  margin-top: 0.25in;
+  margin-bottom: 0.45in;
 }
 :root {
   --ink: #202f2b;

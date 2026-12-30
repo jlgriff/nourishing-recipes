@@ -13,6 +13,8 @@
   - [Beef Pot Roast with Root Vegetables (Slow Cooker)](#beef-pot-roast-with-root-vegetables-slow-cooker)
   - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
   - [Beef Short Ribs with Carrots and Tomatoes (Slow Cooker)](#beef-short-ribs-with-carrots-and-tomatoes-slow-cooker)
+- [Side Dishes](#side-dishes)
+  - [French Fries in Beef Tallow](#french-fries-in-beef-tallow)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -512,6 +514,29 @@ Short ribs cook slowly with carrots, onion and tomatoes in a red wine sauce.
 5. Add enough water to cover the vegetables. Increase the heat to high and let the liquid reduce for 5–10 minutes.
 6. Transfer the vegetables and cooking liquid to the slow cooker. Add the bay leaves and nestle the ribs into the vegetables. The liquid should come about halfway up the ribs, leaving their tops exposed; add water if needed.
 7. Cover and cook on LOW for 6–8 hours.
+
+## Side Dishes
+
+### French Fries in Beef Tallow
+
+Golden, crisp fries cooked in beef tallow.
+
+**Prep time:** 20 minutes · **Cook time:** 15 minutes · **Total time:** 35 minutes · **Temperature:** 350–360°F
+
+#### Ingredients
+
+- 4–6 potatoes
+- Several cups grass-fed beef tallow, enough to reach 2 inches in the pan
+- Sea salt, pink Himalayan salt or Redmond Real Salt, to taste
+
+#### Instructions
+
+1. Heat the tallow in a deep-fat fryer or a tall-sided pan on the stove to 350–360°F.
+2. While the tallow heats, peel the potatoes and cut them into fry-sized sticks.
+3. Once the tallow reaches 350–360°F, carefully lower about a handful of potato pieces into the hot fat.
+4. Stir the fries once or twice as they cook so they fry evenly.
+5. When golden brown, remove the fries from the tallow and drain them on a flour sack towel or paper towels. Immediately season with salt to taste.
+6. Repeat until all the potatoes are fried. Serve immediately; the fries are best eaten right away.
 
 ## Breads and Baked Goods
 
