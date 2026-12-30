@@ -10,6 +10,7 @@
   - [Spaetzle with Einkorn](#spaetzle-with-einkorn)
   - [Beef and Pork Stew (Farmhouse Style)](#beef-and-pork-stew-farmhouse-style)
   - [Lentil Stew with Beef or Pork (Slow Cooker)](#lentil-stew-with-beef-or-pork-slow-cooker)
+  - [Beef Pot Roast with Winter Root Vegetables](#beef-pot-roast-with-winter-root-vegetables)
 - [Breads and Baked Goods](#breads-and-baked-goods)
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
@@ -359,6 +360,34 @@ Choose one of the following fresh, uncured cuts.
 
 - French green lentils hold their shape better than ordinary green or brown lentils.
 - For firmer lentils and vegetables, add them during the final 3–4 hours on LOW rather than at the beginning, allowing extra time if necessary.
+
+### Beef Pot Roast with Winter Root Vegetables
+
+Beef round roast and winter roots bake together in red wine and broth. Adapted from [Nourished Kitchen](https://nourishedkitchen.com/beef-pot-roast/).
+
+**Prep time:** 5 minutes · **Cook time:** 4 hours · **Total time:** 4 hours 5 minutes
+
+#### Ingredients
+
+- 2 tablespoons salted butter
+- 2½–3 pounds beef round roast
+- 5 carrots, peeled and cut into bite-sized pieces
+- 3 medium parsnips, peeled and cut into bite-sized pieces
+- 2 medium turnips, peeled and cut into bite-sized pieces
+- 2 tablespoons whole black peppercorns
+- 2 bay leaves
+- 1 bunch thyme
+- 1½ cups red wine, preferably Cabernet Sauvignon
+- 1 cup bone broth, preferably homemade
+- 1 bunch fresh parsley, finely chopped
+
+#### Instructions
+
+1. Preheat the oven to 325°F.
+2. Melt the butter in a heavy oven-safe Dutch oven or clay baker. Brown the roast on every side, then lift it out of the pot.
+3. Add the carrots, parsnips and turnips to the pot. Set the roast back over the vegetables and add the bay leaves, thyme and whole peppercorns.
+4. Pour in the wine and bone broth. Cover the pot and bake for 3–4 hours.
+5. Remove from the oven and finish with the chopped parsley.
 
 ## Breads and Baked Goods
 
