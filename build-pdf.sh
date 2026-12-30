@@ -210,7 +210,7 @@ a { color: inherit; }
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0 0 0.5pt; font: 13pt/1.12 var(--display); }
+#table-of-contents ul ul li { margin: 0 0 0.25pt; font: 12.5pt/1.12 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;

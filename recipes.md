@@ -26,6 +26,7 @@
 - [Dairy](#dairy)
   - [Cottage Cheese from Raw Milk](#cottage-cheese-from-raw-milk)
   - [Yogurt from Raw Milk (24 Hours, No Preheating)](#yogurt-from-raw-milk-24-hours-no-preheating)
+  - [Sour Cream with Yogurt Culture](#sour-cream-with-yogurt-culture)
 - [Sauces](#sauces)
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
@@ -960,6 +961,25 @@ Make raw milk yogurt in a mason jar yogurt maker without heating the milk first.
 3. Close the yogurt maker, plug it in and leave it on the kitchen counter for 24 hours.
 4. Remove the jars and refrigerate the yogurt.
 5. To start the next batch, transfer ½ cup of the finished yogurt to a new, clean mason jar. Add fresh raw milk, mix with a clean spoon and repeat the 24-hour incubation. Use additional jars if needed to hold the full ½-gallon batch. Keep the jars and utensils clean.
+
+### Sour Cream with Yogurt Culture
+
+An easy homemade sour cream cultured with plain yogurt.
+
+**Prep time:** 5 minutes · **Culturing time:** 1 day · **Total time:** 1 day 5 minutes
+
+#### Ingredients
+
+- 1 pint cream
+- ¼ cup plain yogurt with live, active cultures
+
+#### Instructions
+
+1. Stir the yogurt into the jar of cream.
+2. Top the jar with a cloth or paper towel secured with a rubber band.
+3. Put the jar in a warm place for around 24 hours. The time will vary depending on the temperature.
+4. When the cream has thickened, it is ready to use. The sour cream will thicken more when chilled.
+5. Store in the refrigerator.
 
 ## Sauces
 
