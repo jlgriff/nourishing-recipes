@@ -184,9 +184,9 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.2in; }
+#table-of-contents { margin-top: 0.15in; }
 #table-of-contents > h2 {
-  margin-bottom: 6pt;
+  margin-bottom: 4pt;
   font: italic 23pt/1.2 var(--display);
   color: var(--forest);
   letter-spacing: normal;
@@ -210,7 +210,7 @@ a { color: inherit; }
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0 0 0.25pt; font: 12.5pt/1.12 var(--display); }
+#table-of-contents ul ul li { margin: 0; font: 12.5pt/1.1 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;

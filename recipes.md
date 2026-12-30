@@ -27,11 +27,12 @@
   - [Cottage Cheese from Raw Milk](#cottage-cheese-from-raw-milk)
   - [Yogurt from Raw Milk (24 Hours, No Preheating)](#yogurt-from-raw-milk-24-hours-no-preheating)
   - [Sour Cream with Yogurt Culture](#sour-cream-with-yogurt-culture)
-- [Sauces](#sauces)
+- [Sauces and Spreads](#sauces-and-spreads)
   - [BBQ Sauce with Maple](#bbq-sauce-with-maple)
   - [Mayonnaise with Bacon Fat](#mayonnaise-with-bacon-fat)
   - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
   - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
+  - [Nut Butter from Fermented Nuts](#nut-butter-from-fermented-nuts)
 - [Spice Blends](#spice-blends)
   - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
@@ -981,7 +982,7 @@ An easy homemade sour cream cultured with plain yogurt.
 4. When the cream has thickened, it is ready to use. The sour cream will thicken more when chilled.
 5. Store in the refrigerator.
 
-## Sauces
+## Sauces and Spreads
 
 ### BBQ Sauce with Maple
 
@@ -1076,6 +1077,28 @@ An immersion blender mayonnaise made with egg yolks and honey.
 2. Submerge the immersion blender all the way into the jar so the blade rests on the bottom.
 3. Pulse a few times, then turn on the blender while slowly lifting it up and down. Blend for a few minutes, until the ingredients emulsify, then blend throughout until completely combined.
 4. Optional: Add the pickle juice or whey and blend. Let the mayonnaise sit on the counter for a few hours to ferment before refrigerating.
+
+### Nut Butter from Fermented Nuts
+
+Nut butter made from nuts fermented with whey.
+
+**Prep time:** 15 minutes · **Fermentation:** 48 hours (12 hours minimum) · **Total time:** About 2 days 15 minutes
+
+#### Ingredients
+
+- Nuts (enough to yield 2 cups fermented nuts)
+- A few tablespoons whey
+- Filtered water
+- 2–3 spoonfuls coconut oil
+- Mineral salt, to taste
+
+#### Instructions
+
+1. Add the nuts, whey and filtered water to a bowl. Cover with a dish towel and leave at room temperature for 48 hours (12 hours minimum) to ferment.
+2. Drain the nuts. Measure 2 cups of fermented nuts and add them to a food processor.
+3. Blend until the nuts begin to take on a butter consistency.
+4. Add 2–3 spoonfuls of coconut oil to make the nut butter smoother. Add mineral salt to taste, if desired.
+5. Continue blending, scraping down the sides with a spatula, until the nut butter is smooth.
 
 ## Spice Blends
 
