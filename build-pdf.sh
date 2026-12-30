@@ -197,28 +197,33 @@ a { color: inherit; }
   text-transform: none;
 }
 #table-of-contents ul { list-style: none; padding: 0; }
+#table-of-contents > ul {
+  columns: 2;
+  column-gap: 0.38in;
+  column-fill: balance;
+}
 #table-of-contents > ul > li {
-  display: grid;
-  grid-template-columns: 31% 1fr;
-  align-items: baseline;
-  padding-block: 1pt;
-  margin: 0;
+  display: block;
+  break-inside: avoid-column;
+  padding-top: 3pt;
+  margin: 0 0 6pt;
   border-top: 0.6pt solid var(--rule);
 }
-#table-of-contents > ul > li:last-child { border-bottom: 0.6pt solid var(--rule); }
 #table-of-contents a { text-decoration: none; }
 #table-of-contents a:hover { text-decoration: underline; }
 #table-of-contents > ul > li > a {
+  display: block;
+  margin-bottom: 3pt;
   font: 700 9pt/1.4 var(--sans);
   color: var(--moss);
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
-#table-of-contents ul ul li { margin: 0; font: 12pt/1.1 var(--display); }
+#table-of-contents ul ul li { margin: 0 0 2pt; font: 12pt/1.3 var(--display); }
 #table-of-contents ul ul a {
   display: block;
   position: relative;
-  padding-right: 2.5em;
+  padding-right: 1.8em;
 }
 #table-of-contents ul ul a::after {
   position: absolute;
