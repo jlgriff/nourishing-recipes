@@ -26,6 +26,8 @@
   - [Pie Crust with Lard](#pie-crust-with-lard)
 - [Breakfast](#breakfast)
   - [Granola in a Crock Pot](#granola-in-a-crock-pot)
+- [Desserts](#desserts)
+  - [Cheesecake Bowls (High Protein, High Fat)](#cheesecake-bowls-high-protein-high-fat)
 - [Frostings](#frostings)
   - [Ermine Frosting with Vanilla and Einkorn](#ermine-frosting-with-vanilla-and-einkorn)
 - [Dairy](#dairy)
@@ -983,6 +985,38 @@ By Kathleen Pope. Soft, hearty and chewy granola, delicious with milk or in a yo
 #### Notes
 
 **Storage:** Store soft granola in an airtight container at room temperature for up to 1 week, or in the fridge for up to 2 weeks. For longer storage, freeze in a sealed bag or container for up to 3 months; thaw at room temperature before serving.
+
+## Desserts
+
+### Cheesecake Bowls (High Protein, High Fat)
+
+Creamy no-bake bowls with cottage cheese, Greek yogurt, hemp hearts and chia seeds.
+
+**Yield:** Two meals for 2 adults and 2 children · **Prep:** 10 minutes · **Chill:** 30 minutes or overnight
+
+#### Ingredients
+
+- 3 cups full-fat cottage cheese
+- 3 cups full-fat Greek yogurt (5% milkfat)
+- ¾ cup softened cream cheese
+- 6 tablespoons heavy whipping cream
+- ¾ cup hemp hearts
+- 6 tablespoons chia seeds
+- 2–4 tablespoons Sucanat, to taste
+- 1 tablespoon vanilla extract
+- 1 tablespoon lemon juice (optional)
+- ¾ cup homemade einkorn graham cracker crumble
+- Fresh strawberries or blueberries (optional)
+- Whole milk or additional heavy cream, if needed to thin
+
+#### Instructions
+
+1. In a large, deep mixing bowl, combine the cottage cheese, Greek yogurt, softened cream cheese, heavy cream, Sucanat, vanilla and optional lemon juice.
+2. Using an immersion blender, blend until completely smooth and creamy.
+3. Add the hemp hearts and chia seeds. Blend again until evenly incorporated.
+4. Cover and refrigerate for at least 30 minutes or overnight to allow the chia seeds to soften and thicken the mixture.
+5. Stir before serving. If the filling becomes too thick, add a splash of whole milk or heavy cream.
+6. Spoon into individual bowls and top with einkorn graham cracker crumble and optional berries.
 
 ## Frostings
 
