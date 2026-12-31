@@ -731,9 +731,9 @@ Recipe from Modern Homestead.
 5. Add dry ingredients to the wet mix, and mix with a dough hook until just combined. Add butter and mix again until smooth.
 6. Pour batter into a greased bowl and cover. Let rise for about 60 minutes.
 7. Flour a surface and remove dough from bowl. Using wet hands, pull the 4 sides of the bread and fold it over on itself. (This is the same technique I use for my einkorn sourdough sandwich bread.)
-8. Wet hands again and scoop bread up gently, place in a greased bread pan. I use an 8½ × 4½-inch USA pan.
+8. Wet hands again and scoop bread up gently. Place it in a greased or parchment-lined 8½ × 4½-inch glass loaf pan.
 9. Cover with a towel and let rise for another 30–40 minutes. Be careful not to over rise. If the dough top is starting to look dry, stop rising and go ahead and bake it!
-10. Bake at 350°F for 30–35 minutes, or until the top is a deep golden brown.
+10. Preheat the oven to 325°F. Bake for approximately 40–45 minutes, or until the top is deep golden brown and the center reaches 190–195°F.
 11. Remove from oven and butter the top of the bread. Remove from pan and cool for 30 minutes to an hour before slicing.
 12. Store in a bread bag for 3–5 days on the counter, or up to 6 months in the freezer.
 
@@ -756,13 +756,14 @@ Recipe by [Jovial Foods](https://jovialfoods.com/blogs/recipes/softest-einkorn-s
 
 1. Stir the warm milk, water, sugar, melted butter, olive oil and yeast together in a large bowl.
 2. Add the flour and sprinkle the salt over it. Mix until all the flour is moistened. The dough will be wet and sticky; do not add extra flour. Cover the bowl with plastic wrap and let it rise for 45 minutes.
-3. Dust the dough and work surface with a few tablespoons of flour. Shape a loaf and set it in a buttered 8½ × 4½-inch loaf pan. Cover with buttered plastic wrap and let it rise for 30 minutes.
-4. Preheat the oven to 400°F. Uncover the loaf, put it in the oven, then reduce the heat to 375°F. Bake for 40 minutes, until browned on top.
+3. Dust the dough and work surface with a few tablespoons of flour. Shape a loaf and set it in a greased or parchment-lined 8½ × 4½-inch glass loaf pan. Cover with buttered plastic wrap and let it rise for 30 minutes.
+4. Preheat the oven to 375°F. Uncover the loaf, put it in the oven, then reduce the heat to 350°F. Bake for approximately 45–50 minutes, checking from 40 minutes, until browned on top and the center reaches 190–195°F.
 5. Leave the loaf in its pan for 15 minutes. Transfer it to a rack and let it cool completely before slicing.
 
 #### Notes
 
 - Jovial developed this recipe for all-purpose einkorn flour; freshly milled whole-grain flour was not tested.
+- The oven temperatures and baking time above are adapted for a glass loaf pan.
 
 ### Vanilla Cake with Einkorn
 
