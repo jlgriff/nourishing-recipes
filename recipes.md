@@ -21,6 +21,7 @@
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
   - [Tortillas with Einkorn and Instant Yeast](#tortillas-with-einkorn-and-instant-yeast)
+  - [White Bread with Einkorn (Sliceable)](#white-bread-with-einkorn-sliceable)
   - [Einkorn Sandwich Bread](#einkorn-sandwich-bread)
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
@@ -697,9 +698,9 @@ Soft tortillas with same-day or overnight fermentation options.
 | Same day | 1–2 hours | Mild flavor, soft texture |
 | Overnight refrigerator | 8–16 hours | More developed flavor and hydrated dough |
 
-### Einkorn Sandwich Bread
+### White Bread with Einkorn (Sliceable)
 
-Recipe by Jovial.
+Recipe from Modern Homestead.
 
 #### Ingredients
 
@@ -735,6 +736,33 @@ Recipe by Jovial.
 10. Bake at 350°F for 30–35 minutes, or until the top is a deep golden brown.
 11. Remove from oven and butter the top of the bread. Remove from pan and cool for 30 minutes to an hour before slicing.
 12. Store in a bread bag for 3–5 days on the counter, or up to 6 months in the freezer.
+
+### Einkorn Sandwich Bread
+
+Recipe by [Jovial Foods](https://jovialfoods.com/blogs/recipes/softest-einkorn-sandwich-bread-recipe).
+
+#### Ingredients
+
+- ¾ cup (195 g) milk, warmed
+- ½ cup (118 g) water, warmed
+- 2 tablespoons sugar
+- 2 tablespoons butter, melted
+- 1 tablespoon Jovial extra virgin olive oil
+- 1½ teaspoons active dry yeast
+- 4 cups (480 g) Jovial all-purpose einkorn flour, plus more for dusting
+- 1¼ teaspoons sea salt
+
+#### Instructions
+
+1. Stir the warm milk, water, sugar, melted butter, olive oil and yeast together in a large bowl.
+2. Add the flour and sprinkle the salt over it. Mix until all the flour is moistened. The dough will be wet and sticky; do not add extra flour. Cover the bowl with plastic wrap and let it rise for 45 minutes.
+3. Dust the dough and work surface with a few tablespoons of flour. Shape a loaf and set it in a buttered 8½ × 4½-inch loaf pan. Cover with buttered plastic wrap and let it rise for 30 minutes.
+4. Preheat the oven to 400°F. Uncover the loaf, put it in the oven, then reduce the heat to 375°F. Bake for 40 minutes, until browned on top.
+5. Leave the loaf in its pan for 15 minutes. Transfer it to a rack and let it cool completely before slicing.
+
+#### Notes
+
+- Jovial developed this recipe for all-purpose einkorn flour; freshly milled whole-grain flour was not tested.
 
 ### Vanilla Cake with Einkorn
 

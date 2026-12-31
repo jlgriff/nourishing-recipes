@@ -105,7 +105,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 1.1in;
+  min-height: 0.82in;
   display: flex;
   align-items: center;
   padding: 0.1in 40% 0.12in 0.34in;
@@ -151,15 +151,15 @@ h3 {
   padding-block: 5pt;
   margin-bottom: 8pt;
 }
-#einkorn-sandwich-bread > h3 { margin-bottom: 4pt; }
-#einkorn-sandwich-bread > p {
+#white-bread-with-einkorn-sliceable > h3 { margin-bottom: 4pt; }
+#white-bread-with-einkorn-sliceable > p {
   margin-bottom: 6pt;
   font: italic 11.5pt/1.2 var(--display);
 }
-#einkorn-sandwich-bread > section:is([id="instructions"], [id^="instructions-"]) {
+#white-bread-with-einkorn-sliceable > section:is([id="instructions"], [id^="instructions-"]) {
   font: 11.3pt/1.32 var(--text);
 }
-#einkorn-sandwich-bread section:is([id="instructions"], [id^="instructions-"]) ol > li {
+#white-bread-with-einkorn-sliceable section:is([id="instructions"], [id^="instructions-"]) ol > li {
   margin-bottom: 2pt;
 }
 #beef-bone-broth-stove-or-slow-cooker > h3 { font-size: 32pt; }
@@ -199,7 +199,7 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.1in; }
+#table-of-contents { margin-top: 0.05in; }
 #table-of-contents > h2 {
   margin-bottom: 4pt;
   font: italic 23pt/1.2 var(--display);
@@ -256,7 +256,7 @@ a { color: inherit; }
 }
 #table-of-contents > table th,
 #table-of-contents > table td {
-  padding: 1.5pt 0;
+  padding: 1pt 0;
   border-top: 0.5pt solid var(--rule);
   text-align: left;
   font: 9.5pt/1.2 var(--sans);
