@@ -105,13 +105,13 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 1.7in;
+  min-height: 1.35in;
   display: flex;
   align-items: center;
-  padding: 0.16in 40% 0.18in 0.34in;
+  padding: 0.1in 40% 0.12in 0.34in;
   border-block: 1pt solid var(--forest);
   background: #f3f4e9 url(pear.png) no-repeat right 0.28in center / auto 86%;
-  font: 52pt/0.93 var(--display);
+  font: 44pt/0.93 var(--display);
   letter-spacing: -0.045em;
 }
 h2 {

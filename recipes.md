@@ -43,6 +43,9 @@
   - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
   - [Nut Butter from Fermented Nuts](#nut-butter-from-fermented-nuts)
   - [Ranch Dressing with Kefir or Yogurt](#ranch-dressing-with-kefir-or-yogurt)
+  - [Ranch Dip (High Protein)](#ranch-dip-high-protein)
+  - [Peanut Butter Dip (Creamy)](#peanut-butter-dip-creamy)
+  - [White Bean Dip (Cheesy)](#white-bean-dip-cheesy)
 - [Spice Blends](#spice-blends)
   - [Seasoning Blend (Old Bay Style)](#seasoning-blend-old-bay-style)
 
@@ -1284,6 +1287,53 @@ With only a few ingredients, this creamy ranch dressing is a breeze to put toget
 #### Notes
 
 For a thicker ranch dip, replace the 2 cups kefir or yogurt with 1 cup sour cream and 1 cup mayonnaise.
+
+### Ranch Dip (High Protein)
+
+A creamy cottage cheese and sour cream dip with dill.
+
+#### Ingredients
+
+- 1 cup full-fat cottage cheese
+- ¼ cup sour cream
+- ½ teaspoon garlic powder
+- ½ teaspoon onion powder
+- Dill and salt, to taste
+
+#### Instructions
+
+1. Blend all ingredients until smooth.
+
+### Peanut Butter Dip (Creamy)
+
+A Greek yogurt and peanut butter dip sweetened with maple syrup.
+
+#### Ingredients
+
+- 1 cup full-fat Greek yogurt
+- ¼ cup peanut butter
+- 1 teaspoon vanilla
+- Maple syrup, to taste
+
+#### Instructions
+
+1. Blend all ingredients until smooth.
+
+### White Bean Dip (Cheesy)
+
+A creamy white bean and cottage cheese dip with nutritional yeast.
+
+#### Ingredients
+
+- 1 cup cooked white beans
+- ½ cup cottage cheese
+- 2 tablespoons olive oil
+- 2 tablespoons nutritional yeast
+- Garlic powder and salt, to taste
+
+#### Instructions
+
+1. Blend all ingredients until smooth.
 
 ## Spice Blends
 
