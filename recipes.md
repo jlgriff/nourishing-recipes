@@ -14,7 +14,7 @@
   - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
   - [Beef Short Ribs with Carrots and Tomatoes (Slow Cooker)](#beef-short-ribs-with-carrots-and-tomatoes-slow-cooker)
   - [Grilled Cheese with Protein Spread](#grilled-cheese-with-protein-spread)
-  - [Pizza Toast with Protein Spread](#pizza-toast-with-protein-spread)
+  - [Pizza Toast with Creamy Protein Sauce](#pizza-toast-with-creamy-protein-sauce)
 - [Side Dishes](#side-dishes)
   - [French Fries in Beef Tallow](#french-fries-in-beef-tallow)
 - [Breads and Baked Goods](#breads-and-baked-goods)
@@ -44,7 +44,6 @@
   - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
   - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
   - [Nut Butter from Fermented Nuts](#nut-butter-from-fermented-nuts)
-  - [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
   - [Ranch Dressing with Kefir or Yogurt](#ranch-dressing-with-kefir-or-yogurt)
   - [Ranch Dip (High Protein)](#ranch-dip-high-protein)
   - [Peanut Butter Dip (Creamy)](#peanut-butter-dip-creamy)
@@ -525,31 +524,44 @@ Short ribs cook slowly with carrots, onion and tomatoes in a red wine sauce.
 
 ### Grilled Cheese with Protein Spread
 
+The protein spread makes enough for two days of grilled cheese. Keep it refrigerated for grilled cheese and quesadillas.
+
 #### Ingredients
 
+- 2 cups full-fat cottage cheese
+- ½ cup hemp hearts
+- 2 tablespoons + 2 teaspoons nutritional yeast
 - Bread
-- [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
 - Cheese
 
 #### Instructions
 
-1. Spread the protein spread on the bread and add the cheese. Close the sandwich with another slice of bread.
-2. Cook in a skillet, turning once, until the bread is golden and the cheese melts.
+1. Combine the cottage cheese, hemp hearts and nutritional yeast in a deep mixing bowl.
+2. Blend with an immersion blender until completely smooth and creamy.
+3. Transfer the protein spread to an airtight container and refrigerate for up to 3 days.
+4. Spread the protein spread on the bread and add the cheese. Close the sandwich with another slice of bread.
+5. Cook in a skillet, turning once, until the bread is golden and the cheese melts.
 
-### Pizza Toast with Protein Spread
+### Pizza Toast with Creamy Protein Sauce
+
+The creamy pizza sauce makes enough for two days.
 
 #### Ingredients
 
+- 1 cup cottage cheese
+- 1 cup pizza sauce or marinara
+- 2 tablespoons nutritional yeast
+- ½ teaspoon garlic powder
+- ½ teaspoon Italian seasoning
+- Optional: 2 pinches onion powder
 - Bread
-- [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
-- Tomato sauce
-- Shredded cheese
+- Shredded mozzarella
 
 #### Instructions
 
-1. Toast the bread.
-2. Spread the protein spread on the toast, add tomato sauce, and top with shredded cheese.
-3. Heat until the cheese melts.
+1. Blend the cottage cheese, pizza sauce or marinara, nutritional yeast, garlic powder, Italian seasoning and optional onion powder until completely smooth.
+2. Lightly toast the bread. Spread with the creamy pizza sauce and top with shredded mozzarella.
+3. Bake or air fry until bubbly.
 
 ## Side Dishes
 
@@ -1295,24 +1307,6 @@ Nut butter made from nuts fermented with whey.
 3. Blend until the nuts begin to take on a butter consistency.
 4. Add 2–3 spoonfuls of coconut oil to make the nut butter smoother. Add mineral salt to taste, if desired.
 5. Continue blending, scraping down the sides with a spatula, until the nut butter is smooth.
-
-### Protein Spread (Two-Day Batch)
-
-Keep this in the refrigerator for grilled cheese, pizza toast and quesadillas.
-
-**Yield:** Two days' worth
-
-#### Ingredients
-
-- 2 cups full-fat cottage cheese
-- ½ cup hemp hearts
-- 2 tablespoons + 2 teaspoons nutritional yeast
-
-#### Instructions
-
-1. Combine all ingredients in a deep mixing bowl.
-2. Blend with an immersion blender until completely smooth and creamy.
-3. Transfer to an airtight container and refrigerate for up to 3 days.
 
 ### Ranch Dressing with Kefir or Yogurt
 
