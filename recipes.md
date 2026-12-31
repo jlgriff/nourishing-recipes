@@ -23,6 +23,7 @@
   - [Tortillas with Einkorn and Instant Yeast](#tortillas-with-einkorn-and-instant-yeast)
   - [White Bread with Einkorn (Sliceable)](#white-bread-with-einkorn-sliceable)
   - [Einkorn Sandwich Bread](#einkorn-sandwich-bread)
+  - [No Knead Einkorn Sandwich Bread](#no-knead-einkorn-sandwich-bread)
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
@@ -764,6 +765,34 @@ Recipe by [Jovial Foods](https://jovialfoods.com/blogs/recipes/softest-einkorn-s
 
 - Jovial developed this recipe for all-purpose einkorn flour; freshly milled whole-grain flour was not tested.
 - The oven temperatures and baking time above are adapted for a glass loaf pan.
+
+### No Knead Einkorn Sandwich Bread
+
+A beginner-friendly einkorn sandwich loaf made without hand kneading.
+
+**Prep time:** 45 minutes · **Bake time (glass pan):** Approximately 45–50 minutes · **Yield:** 16 slices · **Oven temperature:** 325°F
+
+#### Ingredients
+
+- 4¼ cups all-purpose einkorn flour (500g)
+- 1½ cups warm water
+- 1 packet active dry yeast (2¼ teaspoons)
+- 1 tablespoon honey (optional)
+- 1 teaspoon salt
+- ¼ teaspoon powdered ginger (optional, but highly recommended)
+
+#### Instructions
+
+1. Add the flour, salt, ginger and yeast to the bowl of an electric mixer. Attach a bread hook, if available.
+2. Heat the water to 100–115°F; hotter water can kill the yeast. Mix in the honey, if using.
+3. Slowly add the water mixture to the flour mixture. Mix for 10 minutes with the bread hook, if possible.
+4. Remove the hook, scrape down the sides of the bowl and cover with cling wrap.
+5. Let the dough rise in a warm place for 25 minutes.
+6. Butter or parchment-line a glass loaf pan and transfer the dough to it.
+7. Cover with buttered cling wrap and let rise for another 20 minutes.
+8. Preheat the oven to 325°F. Bake for approximately 45–50 minutes, checking from 40 minutes, until golden brown and the center reaches 190–195°F.
+9. Cool for a few minutes, then turn the bread out of the pan onto a cooling rack.
+10. Slice from the bottom side to avoid crushing the loaf.
 
 ### Vanilla Cake with Einkorn
 

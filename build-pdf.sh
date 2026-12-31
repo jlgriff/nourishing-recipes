@@ -79,7 +79,7 @@ cat > "$build_dir/print.css" <<'CSS'
   }
 }
 @page :first {
-  margin-top: 0.25in;
+  margin-top: 0.15in;
   margin-bottom: 0.45in;
 }
 :root {
@@ -105,7 +105,7 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 0.82in;
+  min-height: 0.72in;
   display: flex;
   align-items: center;
   padding: 0.1in 40% 0.12in 0.34in;
@@ -199,7 +199,7 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.05in; }
+#table-of-contents { margin-top: 0; }
 #table-of-contents > h2 {
   margin-bottom: 4pt;
   font: italic 23pt/1.2 var(--display);
