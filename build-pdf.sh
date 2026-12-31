@@ -151,6 +151,17 @@ h3 {
   padding-block: 5pt;
   margin-bottom: 8pt;
 }
+#einkorn-sandwich-bread > h3 { margin-bottom: 4pt; }
+#einkorn-sandwich-bread > p {
+  margin-bottom: 6pt;
+  font: italic 11.5pt/1.2 var(--display);
+}
+#einkorn-sandwich-bread > section:is([id="instructions"], [id^="instructions-"]) {
+  font: 11.3pt/1.32 var(--text);
+}
+#einkorn-sandwich-bread section:is([id="instructions"], [id^="instructions-"]) ol > li {
+  margin-bottom: 2pt;
+}
 #beef-bone-broth-stove-or-slow-cooker > h3 { font-size: 32pt; }
 #beef-bone-broth-stove-or-slow-cooker > p:not(:has(> strong:first-child)) {
   margin-bottom: 8pt;

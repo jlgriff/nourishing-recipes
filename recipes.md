@@ -21,7 +21,7 @@
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
   - [Tortillas with Einkorn and Instant Yeast](#tortillas-with-einkorn-and-instant-yeast)
-  - [White Bread with Einkorn (Sliceable)](#white-bread-with-einkorn-sliceable)
+  - [Einkorn Sandwich Bread](#einkorn-sandwich-bread)
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
@@ -697,7 +697,9 @@ Soft tortillas with same-day or overnight fermentation options.
 | Same day | 1–2 hours | Mild flavor, soft texture |
 | Overnight refrigerator | 8–16 hours | More developed flavor and hydrated dough |
 
-### White Bread with Einkorn (Sliceable)
+### Einkorn Sandwich Bread
+
+Recipe by Jovial.
 
 #### Ingredients
 
