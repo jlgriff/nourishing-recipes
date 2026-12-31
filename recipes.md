@@ -21,6 +21,7 @@
   - [Fruit Muffins with Maple and Cinnamon](#fruit-muffins-with-maple-and-cinnamon)
   - [Cheddar Drop Biscuits with Einkorn](#cheddar-drop-biscuits-with-einkorn)
   - [Tortillas with Einkorn and Instant Yeast](#tortillas-with-einkorn-and-instant-yeast)
+  - [White Bread with Einkorn (Sliceable)](#white-bread-with-einkorn-sliceable)
   - [Vanilla Cake with Einkorn](#vanilla-cake-with-einkorn)
   - [Cinnamon Rolls with Einkorn](#cinnamon-rolls-with-einkorn)
   - [Gingerbread Cookies with Einkorn](#gingerbread-cookies-with-einkorn)
@@ -695,6 +696,43 @@ Soft tortillas with same-day or overnight fermentation options.
 | :--- | :--- | :--- |
 | Same day | 1–2 hours | Mild flavor, soft texture |
 | Overnight refrigerator | 8–16 hours | More developed flavor and hydrated dough |
+
+### White Bread with Einkorn (Sliceable)
+
+#### Ingredients
+
+##### Tangzhong
+
+- ⅓ cup all-purpose einkorn flour (40g)
+- 1 cup water
+
+##### For the Bread
+
+- 2½ cups all-purpose einkorn flour (300g)
+- 2 tablespoons honey (or less to taste)
+- ½ teaspoon salt
+- 1 packet instant yeast (2¼ teaspoons)
+- 2 eggs
+- 6.5 tablespoons milk
+- 120 g tangzhong, measured
+- 3 tablespoons butter, room temperature
+- Butter or oil for the rising bowl
+- Butter for the top of the baked bread
+
+#### Instructions
+
+1. **Tangzhong:** Place water and flour in a heavy bottom pan, whisk thoroughly until there are no more lumps.
+2. Continue whisking constantly over medium heat until the mixture thickens and reaches 165°F. This happens very quickly, so be aware!
+3. Pour tangzhong into a bowl and let it cool, covered, at room temperature for about 2 hours.
+4. **Making the bread:** Add all wet ingredients (except butter) to the bowl of an electric mixer and whisk until smooth (I do this by hand).
+5. Add dry ingredients to the wet mix, and mix with a dough hook until just combined. Add butter and mix again until smooth.
+6. Pour batter into a greased bowl and cover. Let rise for about 60 minutes.
+7. Flour a surface and remove dough from bowl. Using wet hands, pull the 4 sides of the bread and fold it over on itself. (This is the same technique I use for my einkorn sourdough sandwich bread.)
+8. Wet hands again and scoop bread up gently, place in a greased bread pan. I use an 8½ × 4½-inch USA pan.
+9. Cover with a towel and let rise for another 30–40 minutes. Be careful not to over rise. If the dough top is starting to look dry, stop rising and go ahead and bake it!
+10. Bake at 350°F for 30–35 minutes, or until the top is a deep golden brown.
+11. Remove from oven and butter the top of the bread. Remove from pan and cool for 30 minutes to an hour before slicing.
+12. Store in a bread bag for 3–5 days on the counter, or up to 6 months in the freezer.
 
 ### Vanilla Cake with Einkorn
 
