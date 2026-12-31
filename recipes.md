@@ -13,6 +13,8 @@
   - [Beef Pot Roast with Root Vegetables (Slow Cooker)](#beef-pot-roast-with-root-vegetables-slow-cooker)
   - [White Bean Soup with Pork or Beef (Slow Cooker)](#white-bean-soup-with-pork-or-beef-slow-cooker)
   - [Beef Short Ribs with Carrots and Tomatoes (Slow Cooker)](#beef-short-ribs-with-carrots-and-tomatoes-slow-cooker)
+  - [Grilled Cheese with Protein Spread](#grilled-cheese-with-protein-spread)
+  - [Pizza Toast with Protein Spread](#pizza-toast-with-protein-spread)
 - [Side Dishes](#side-dishes)
   - [French Fries in Beef Tallow](#french-fries-in-beef-tallow)
 - [Breads and Baked Goods](#breads-and-baked-goods)
@@ -42,6 +44,7 @@
   - [Mayonnaise with Olive Oil](#mayonnaise-with-olive-oil)
   - [Mayonnaise with Olive and Coconut Oils](#mayonnaise-with-olive-and-coconut-oils)
   - [Nut Butter from Fermented Nuts](#nut-butter-from-fermented-nuts)
+  - [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
   - [Ranch Dressing with Kefir or Yogurt](#ranch-dressing-with-kefir-or-yogurt)
   - [Ranch Dip (High Protein)](#ranch-dip-high-protein)
   - [Peanut Butter Dip (Creamy)](#peanut-butter-dip-creamy)
@@ -519,6 +522,34 @@ Short ribs cook slowly with carrots, onion and tomatoes in a red wine sauce.
 5. Add enough water to cover the vegetables. Increase the heat to high and let the liquid reduce for 5–10 minutes.
 6. Transfer the vegetables and cooking liquid to the slow cooker. Add the bay leaves and nestle the ribs into the vegetables. The liquid should come about halfway up the ribs, leaving their tops exposed; add water if needed.
 7. Cover and cook on LOW for 6–8 hours.
+
+### Grilled Cheese with Protein Spread
+
+#### Ingredients
+
+- Bread
+- [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
+- Cheese
+
+#### Instructions
+
+1. Spread the protein spread on the bread and add the cheese. Close the sandwich with another slice of bread.
+2. Cook in a skillet, turning once, until the bread is golden and the cheese melts.
+
+### Pizza Toast with Protein Spread
+
+#### Ingredients
+
+- Bread
+- [Protein Spread (Two-Day Batch)](#protein-spread-two-day-batch)
+- Tomato sauce
+- Shredded cheese
+
+#### Instructions
+
+1. Toast the bread.
+2. Spread the protein spread on the toast, add tomato sauce, and top with shredded cheese.
+3. Heat until the cheese melts.
 
 ## Side Dishes
 
@@ -1264,6 +1295,24 @@ Nut butter made from nuts fermented with whey.
 3. Blend until the nuts begin to take on a butter consistency.
 4. Add 2–3 spoonfuls of coconut oil to make the nut butter smoother. Add mineral salt to taste, if desired.
 5. Continue blending, scraping down the sides with a spatula, until the nut butter is smooth.
+
+### Protein Spread (Two-Day Batch)
+
+Keep this in the refrigerator for grilled cheese, pizza toast and quesadillas.
+
+**Yield:** Two days' worth
+
+#### Ingredients
+
+- 2 cups full-fat cottage cheese
+- ½ cup hemp hearts
+- 2 tablespoons + 2 teaspoons nutritional yeast
+
+#### Instructions
+
+1. Combine all ingredients in a deep mixing bowl.
+2. Blend with an immersion blender until completely smooth and creamy.
+3. Transfer to an airtight container and refrigerate for up to 3 days.
 
 ### Ranch Dressing with Kefir or Yogurt
 

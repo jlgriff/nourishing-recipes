@@ -105,13 +105,13 @@ h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
 h1, h3, h4, h5 { color: var(--forest); }
 h1 {
   box-sizing: border-box;
-  min-height: 1.35in;
+  min-height: 1.1in;
   display: flex;
   align-items: center;
   padding: 0.1in 40% 0.12in 0.34in;
   border-block: 1pt solid var(--forest);
   background: #f3f4e9 url(pear.png) no-repeat right 0.28in center / auto 86%;
-  font: 44pt/0.93 var(--display);
+  font: 40pt/0.93 var(--display);
   letter-spacing: -0.045em;
 }
 h2 {
@@ -188,7 +188,7 @@ ul, ol { padding-inline-start: 1.15em; }
 li { margin-bottom: 3pt; }
 li::marker { color: var(--forest); }
 a { color: inherit; }
-#table-of-contents { margin-top: 0.15in; }
+#table-of-contents { margin-top: 0.1in; }
 #table-of-contents > h2 {
   margin-bottom: 4pt;
   font: italic 23pt/1.2 var(--display);
